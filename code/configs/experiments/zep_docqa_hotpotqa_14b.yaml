@@ -1,0 +1,18 @@
+name: zep_docqa__hotpotqa__qwen25-14b-instruct
+description: Zep/Graphiti Document-QA on HotpotQA with Qwen2.5-14B-Instruct.
+method:
+  ref: configs/methods/zep_docqa.yaml
+  overrides:
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+    memory_llm_base_url: http://localhost:8007/v1
+    memory_embedding_base_url: http://localhost:8011/v1
+    ingest_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+    neo4j_uri: bolt://localhost:7705
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8007/v1}
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

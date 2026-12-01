@@ -1,0 +1,7 @@
+name: 2wikimultihopqa-dev
+description: 2WikiMultihopQA development split; each question carries ten Wikipedia paragraphs.
+config:
+  loader: twowiki
+  path: /raid5/zhiyangli/benchmark/2WikiMultihopQA/dev.parquet
+  # Match the existing main-RAG artifacts: deterministic first 1,000 dev rows.
+  n_samples: 1000

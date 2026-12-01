@@ -1,0 +1,32 @@
+name: zep
+description: Zep (Graphiti) temporal knowledge graph memory adapter.
+class: ragbench.methods.memory.zep:ZepMemoryMethod
+config:
+  # Graphiti SearchConfig.limit, applied independently to edges/nodes/
+  # episodes/communities (not a global total across the four scopes).
+  top_k: 10
+  method_name: zep
+  maintenance_policy: native
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8007/v1
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_base_url: http://localhost:7999/v1
+  memory_embedding_api_key: EMPTY
+  memory_embedding_dim: 384
+  # graph database driver (choose one; default: falkordb_embedded)
+  falkordb_embedded: false
+  neo4j_enabled: true
+  neo4j_uri: bolt://localhost:7687   # container: neo4j-zep-7b
+  neo4j_user: neo4j
+  neo4j_password: neo4jneo4j
+  neo4j_database: neo4j
+  reset_on_init: true
+  use_bulk: true
+  skip_community: true
+  memory_llm_temperature: 0.0
+  # Optional cap on Graphiti's primary extraction request input. When enabled,
+  # retain the current episode unchanged and trim only its previous-message context.
+  extraction_input_budget_tokens: null
+  answer_max_tokens: 128
+  temperature: 0.0

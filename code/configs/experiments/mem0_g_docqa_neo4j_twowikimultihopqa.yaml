@@ -1,0 +1,13 @@
+name: mem0_g_docqa_neo4j__2wikimultihopqa-dev
+description: Mem0-G document-QA variant with isolated Neo4j on 2WikiMultihopQA dev's per-question corpus.
+method:
+  ref: configs/methods/mem0_g_docqa_neo4j.yaml
+dataset:
+  ref: configs/datasets/twowikimultihopqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: 2wikimultihopqa-dev
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

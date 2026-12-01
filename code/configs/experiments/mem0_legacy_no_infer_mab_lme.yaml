@@ -1,0 +1,20 @@
+name: mem0_legacy_no_infer__mab_lme__qwen25-7b-instruct
+description: Official legacy Mem0 with infer disabled on the MemoryAgentBench LongMemEval-S subset.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/mem0_legacy_no_infer.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8004/v1
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8004/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

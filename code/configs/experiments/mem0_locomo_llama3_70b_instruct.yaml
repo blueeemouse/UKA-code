@@ -1,0 +1,15 @@
+name: mem0__locomo__llama3-70b-instruct
+description: Mem0 on LOCOMO with answer and memory LLMs set to Meta-Llama-3-70B-Instruct.
+method:
+  ref: configs/methods/mem0.yaml
+  overrides:
+    memory_llm_model: /raid5/zhiyangli/model/Meta-Llama-3-70B-Instruct
+    memory_llm_base_url: http://localhost:8010/v1
+dataset: {ref: configs/datasets/locomo.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

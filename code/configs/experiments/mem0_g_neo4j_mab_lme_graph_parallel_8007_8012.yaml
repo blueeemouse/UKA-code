@@ -1,0 +1,18 @@
+name: mem0_g_neo4j__mab_lme__qwen25-7b__graph-parallel-8007-8012
+description: Dedicated parallel Mem0-G Neo4j graph build for MAB-LME reuse.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/mem0_g_neo4j.yaml
+  overrides:
+    method_name: mem0_g_neo4j
+    memory_llm_base_url: http://localhost:8007/v1
+    neo4j_url: bolt://localhost:7741
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8007/v1}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

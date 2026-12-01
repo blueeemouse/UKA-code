@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/parthsarthi03/raptor",
+  "commit": "7da1d48a7e1d7dec61a63c9d9aae84e2dfaa5767",
+  "sha256": {
+    "LICENSE.txt": "96134f372fd6a571d669593efdfc5f3a7ecc488b360b6ed425e7347fb278e194",
+    "raptor/EmbeddingModels.py": "287683879dad00be56ae84cba687e6eb448a137b2124da0437d5d258b7ca5044",
+    "raptor/FaissRetriever.py": "13b3cb73332a71d72697bad75744b1acf7d67e4760b37f58fc642832546169b2",
+    "raptor/QAModels.py": "ab6e35dff31602dcc3ccefca457f01d3aec8c28784af21783e5e25397b7744d9",
+    "raptor/RetrievalAugmentation.py": "3b599c6dbef4a8c2b25167aab29ece1d953ced4bb3a5f6540c8372ceadf339af",
+    "raptor/Retrievers.py": "0e2e5c1e0409881f1450c9280f2443aee8a9b7864d0cf8489a4bf7ab9163a253",
+    "raptor/SummarizationModels.py": "24b0cc706f703cba8e131b9e01171d8896fc531201d440e694fb07f344437d16",
+    "raptor/__init__.py": "e9c21669f490ba4297732e1f65ff92a61579137561a7a5e3a2b2553fcdaa0954",
+    "raptor/cluster_tree_builder.py": "99bdb5f0c0c383a1c600f16922ab1336e0bc60fa0647305c6d18e39e6cb49b99",
+    "raptor/cluster_utils.py": "bfe3fa5c5ddf6741b3d1fa1747203d6899c1520aa6d3d167cbab34445de78317",
+    "raptor/tree_builder.py": "644e1fc2e8bdad559ec7e7578de7dbe1b5e0ca17af909e5627dc7aa85d2138e0",
+    "raptor/tree_retriever.py": "e7e7184f4222c735762eabd217d527ec37bafc782c5f0cb3c1a1a9f576f617d4",
+    "raptor/tree_structures.py": "2e5f0514e2d1e16ed044d17b9290f941f687cf4ab27d54b94b80c900d634718e",
+    "raptor/utils.py": "ba750c304c3b4763da47092f39daec00b26a4ff1c1a38c65ef86c08432e46044"
+  }
+}

@@ -1,0 +1,17 @@
+name: stepsearch__mab_lme__qwen25-7b-instruct
+description: StepSearch Qwen2.5-7B-Instruct on MemoryAgentBench LongMemEval-S with memory-adapted prompt and unified MiniLM retrieval.
+method:
+  ref: configs/methods/stepsearch.yaml
+  overrides:
+    memory_mode: true
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/stepsearch-qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 3
+seed: 42
+dataset_name: mab_lme
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

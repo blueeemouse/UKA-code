@@ -1,0 +1,15 @@
+name: zep_docqa__graphrag_bench_medical__qwen25-7b-instruct
+description: Zep/Graphiti with one shared medical GraphRAG-Bench corpus.
+method:
+  ref: configs/methods/zep_docqa.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8006/v1
+    memory_embedding_base_url: http://localhost:7993/v1
+    neo4j_uri: bolt://localhost:7703
+dataset: {ref: configs/datasets/graphrag_bench_medical.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8006/v1}
+seed: 42
+dataset_name: graphrag_bench_medical
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

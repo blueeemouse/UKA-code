@@ -1,0 +1,17 @@
+name: amem_no_link_temporal_docqa__nq_rear__qwen25-7b-instruct
+description: "A-MEM no-link temporal DocQA on NQ-REAR; direct cap matches the original mean link expansion."
+method:
+  ref: configs/methods/amem_no_link_temporal_docqa.yaml
+  overrides:
+    direct_candidate_limit: 14
+    memory_snapshot_mode: "save"
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/nq_rear/qwen25-7b-instruct-temporal-docqa
+dataset:
+  ref: configs/datasets/nq_rear.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: nq_rear
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

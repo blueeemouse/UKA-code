@@ -1,0 +1,18 @@
+name: memorybank_docqa_fixed_top_m__msrs_story__qwen25-7b-instruct
+description: Fixed top-4 evidence budget, rounded MB-SR mean selected evidence (3.72).
+method:
+  ref: configs/methods/memorybank_docqa_fixed_top_m.yaml
+  overrides:
+    fixed_evidence_k: 4
+    top_k: 5
+    raw_top_k: 5
+    max_evidence_k: 5
+    answer_max_tokens: 1024
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/artifacts/memorybank_score_pruning/msrs_story
+dataset: {ref: configs/datasets/msrs_story.yaml}
+llm: {ref: configs/models/qwen25-7b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: msrs_story
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

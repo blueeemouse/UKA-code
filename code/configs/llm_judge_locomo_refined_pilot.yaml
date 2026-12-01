@@ -1,0 +1,14 @@
+# Paired baseline for the same rows used by llm_judge_locomo_mem0_pilot.yaml.
+benchmarks:
+  - benchmark: locomo
+    judge_protocol: locomo_refined_style
+    methods:
+      - name: naive_rag
+        family: RAG Systems
+        predictions: /raid5/zhiyangli/LLM-KnowledgeArena-Results/predictions/naive_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921.jsonl
+      - name: mem0
+        family: Memory Systems
+        predictions: /raid5/zhiyangli/LLM-KnowledgeArena-Results/predictions/mem0__locomo__qwen2.5-7b-instruct__seed42__top10__20260708-1132.jsonl
+      - name: zep
+        family: Memory Systems
+        predictions: /raid5/zhiyangli/LLM-KnowledgeArena-Results/predictions/zep__locomo__qwen2.5-7b-instruct__seed42__top10__20260822-1717.jsonl

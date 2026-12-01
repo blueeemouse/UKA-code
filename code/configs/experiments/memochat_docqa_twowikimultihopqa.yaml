@@ -1,0 +1,11 @@
+name: memochat_docqa__2wikimultihopqa-dev__qwen25-7b-instruct
+description: MemoChat document-QA variant on 2WikiMultihopQA dev's per-question paragraph corpus.
+method:
+  ref: configs/methods/memochat_docqa.yaml
+dataset:
+  ref: configs/datasets/twowikimultihopqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+seed: 42
+dataset_name: 2wikimultihopqa-dev
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

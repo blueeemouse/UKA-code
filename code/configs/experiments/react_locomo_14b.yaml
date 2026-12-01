@@ -1,0 +1,15 @@
+name: react__locomo__qwen25-14b-instruct
+description: Full ReAct run on LOCOMO using local Qwen2.5-14B-Instruct vLLM.
+dataset_name: locomo
+method:
+  ref: configs/methods/react.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8006/v1
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

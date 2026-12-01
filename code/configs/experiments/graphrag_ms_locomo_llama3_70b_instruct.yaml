@@ -1,0 +1,13 @@
+name: graphrag_ms__locomo__llama3-70b-instruct
+description: Microsoft GraphRAG on LOCOMO using Meta-Llama-3-70B-Instruct and the shared embedding API.
+dataset_name: locomo
+method: {ref: configs/methods/graphrag_ms.yaml}
+dataset: {ref: configs/datasets/locomo.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+  overrides: {base_url: http://localhost:7999/v1}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

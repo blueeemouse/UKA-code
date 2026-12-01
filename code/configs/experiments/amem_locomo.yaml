@@ -1,0 +1,16 @@
+name: amem__locomo__qwen25-7b-instruct
+description: A-MEM run on LOCOMO using local Qwen2.5-7B-Instruct and all-MiniLM-L6-v2 embeddings.
+method:
+  ref: configs/methods/amem.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

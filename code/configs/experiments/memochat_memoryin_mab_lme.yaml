@@ -1,0 +1,16 @@
+name: memochat_memoryin__mab_lme__qwen25-7b-instruct
+description: MemoChat Memory-in style on the MemoryAgentBench LongMemEval-S subset.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/memochat_memoryin.yaml
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8010/v1
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

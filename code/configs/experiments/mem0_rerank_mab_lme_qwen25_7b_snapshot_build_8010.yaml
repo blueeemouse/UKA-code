@@ -1,0 +1,18 @@
+name: mem0_rerank__mab_lme__qwen25-7b__snapshot-build__8010
+description: Build reusable MAB-LME Mem0 rerank snapshots; per-speaker dense top-10, rerank top-6, Qwen2.5-7B answer/memory LLM at port 8010.
+method:
+  ref: configs/methods/mem0_rerank.yaml
+  overrides:
+    state_mode: build
+    state_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/mem0_rerank_snapshots/mab_lme/qwen25-7b-instruct
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+    memory_llm_base_url: http://localhost:8010/v1
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8010/v1}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+seed: 42
+dataset_name: mab_lme
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

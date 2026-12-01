@@ -1,0 +1,16 @@
+name: memorybank_score_pruning_docqa__nq_rear__qwen25-7b-instruct
+description: Score-distribution-aware MemoryBank Document-QA on NQ-REAR.
+method:
+  ref: configs/methods/memorybank_score_pruning_docqa.yaml
+  # NQ-REAR's MemoryBank DocQA baseline is fixed top-5.  This is the raw
+  # candidate budget; the score selector may only prune this prefix.
+  overrides:
+    top_k: 5
+    raw_top_k: 5
+    max_evidence_k: 5
+dataset: {ref: configs/datasets/nq_rear.yaml}
+llm: {ref: configs/models/qwen25-7b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: nq_rear
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

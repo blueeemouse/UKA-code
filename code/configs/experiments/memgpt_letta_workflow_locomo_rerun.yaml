@@ -1,0 +1,25 @@
+name: memgpt_letta_wf__locomo__qwen25-7b-instruct-rerun
+description: Workflow + answer-input-budget Letta rerun on LOCOMO with Qwen2.5-7B-Instruct.
+method:
+  ref: configs/methods/memgpt_letta.yaml
+  overrides:
+    method_name: memgpt_letta_wf
+    agent_name_prefix: memgpt_letta_wf_7b_rerun
+    answer_mode: workflow
+    archival_insert_sleep_s: 1.0
+    letta_base_url: http://127.0.0.1:8284
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+    memory_llm_base_url: http://localhost:8005/v1
+    memory_llm_context_window: 32768
+    memory_embedding_base_url: http://localhost:7999/v1
+    answer_request_input_budget_tokens: 32000
+dataset: {ref: configs/datasets/locomo.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8005/v1}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

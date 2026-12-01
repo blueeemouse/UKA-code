@@ -1,0 +1,8 @@
+name: qwen25-7b-instruct-vllm
+description: Local vLLM serving Qwen2.5-7B-Instruct on port 8000.
+client: ragbench.llm.local_vllm:LocalVLLMClient
+config:
+  model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  base_url: http://localhost:8000/v1
+  api_key: EMPTY
+  timeout: 120.0

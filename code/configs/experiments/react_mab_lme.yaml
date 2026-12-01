@@ -1,0 +1,14 @@
+name: react__mab_lme__qwen25-7b-instruct
+description: ReAct on the MemoryAgentBench LongMemEval-S subset using its internal text action protocol.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/react.yaml
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8010/v1
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

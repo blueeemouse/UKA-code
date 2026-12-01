@@ -1,0 +1,17 @@
+name: mem0_g_docqa__2wikimultihopqa-dev__qwen35-27b__reuse-7b-graph-27b-vector-7717
+description: Qwen3.5-27B answers using the repaired complete 7B Mem0-G 2Wiki graph on 7717 and 27B vector artifact.
+method:
+  ref: configs/methods/mem0_g_docqa_neo4j_2wiki_7717.yaml
+  overrides:
+    vector_state_mode: load
+    vector_state_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/mem0_snapshots/2wikimultihopqa_dev/qwen35-27b
+    vector_state_collection_name: mem0_docqa
+    memory_llm_model: qwen35-27b
+    memory_llm_base_url: http://localhost:8013/v1
+    memory_llm_extra_body: {chat_template_kwargs: {enable_thinking: false}}
+dataset: {ref: configs/datasets/twowikimultihopqa.yaml}
+llm: {ref: configs/models/qwen35-27b-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: 2wikimultihopqa-dev
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

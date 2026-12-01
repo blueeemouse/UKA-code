@@ -1,0 +1,29 @@
+name: amem_no_link_temporal
+description: "A-MEM no-link read plus Zep-style temporal extraction and answer-side temporal metadata; no link read or temporal filtering."
+class: ragbench.methods.memory.amem_temporal:AMemNoLinkTemporalMethod
+config_class: ragbench.methods.memory.amem_temporal:AMemNoLinkTemporalConfig
+config:
+  top_k: 10
+  retriever_type: dense
+  method_name: amem_no_link_temporal
+  source_path: third_party/a-mem
+  memory_llm_backend: openai
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8000/v1
+  memory_llm_temperature: 0.7
+  memory_llm_max_tokens: 2000
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  answer_max_tokens: 128
+  temperature: 0.0
+  reset_on_init: true
+  expand_linked_neighbors: false
+  # Benchmark-calibrated dense candidate limit for this no-link reader.
+  direct_candidate_limit: null
+  max_linked_neighbors: 10
+  suppress_amem_stdout: true
+  temporal_extraction_enabled: true
+  temporal_extraction_max_tokens: 256
+  temporal_extraction_retries: 1
+  memory_snapshot_mode: "off"
+  memory_snapshot_dir: null

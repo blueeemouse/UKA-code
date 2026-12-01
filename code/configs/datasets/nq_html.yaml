@@ -1,0 +1,8 @@
+name: nq_html
+description: Natural Questions validation subset with one local full-HTML corpus per question.
+config:
+  loader: nq_html
+  path: /raid5/zhiyangli/benchmark/NaturalQuestions/nq-dev-all.jsonl
+  # Match the current main-worktree NQ formal runs.
+  n_samples: 1000
+  skip_empty: true

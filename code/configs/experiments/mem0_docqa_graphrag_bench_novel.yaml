@@ -1,0 +1,9 @@
+name: mem0_docqa__graphrag_bench_novel__qwen25-7b-instruct
+description: Mem0 document-QA adapter on the GraphRAG-Bench novel subset.
+method: {ref: configs/methods/mem0_docqa.yaml}
+dataset: {ref: configs/datasets/graphrag_bench_novel.yaml}
+llm: {ref: configs/models/qwen25-7b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: graphrag_bench_novel
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

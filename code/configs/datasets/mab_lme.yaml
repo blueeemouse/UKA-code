@@ -1,0 +1,6 @@
+name: mab_lme
+description: MemoryAgentBench LongMemEval-S subset with one context and multiple queries per sample.
+loader: ragbench.data.loaders.memoryagentbench_longmemeval_s:load_memoryagentbench_longmemeval_s
+config:
+  path: /raid5/zhiyangli/benchmark/MemoryAgentBench/data/longmemeval_s.jsonl
+  n_samples: null

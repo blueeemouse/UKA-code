@@ -1,0 +1,15 @@
+name: zep_docqa__2wikimultihopqa-dev
+description: Zep/Graphiti document-QA variant on 2WikiMultihopQA dev's per-question paragraph corpus.
+method:
+  ref: configs/methods/zep_docqa.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8007/v1
+    memory_embedding_base_url: http://localhost:7999/v1
+    neo4j_uri: bolt://localhost:7706
+dataset: {ref: configs/datasets/twowikimultihopqa.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8007/v1}
+seed: 42
+dataset_name: 2wikimultihopqa-dev
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

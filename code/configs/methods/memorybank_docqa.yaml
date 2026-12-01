@@ -1,0 +1,20 @@
+name: memorybank_docqa
+description: MemoryBank over per-question QA documents; original documents and factual summaries compete in top-k.
+class: ragbench.methods.memory.memorybank_document_qa:MemoryBankDocumentQAMethod
+config_class: ragbench.methods.memory.memorybank_document_qa:MemoryBankDocumentQAConfig
+config:
+  top_k: 5
+  method_name: memorybank_docqa
+  memory_llm_provider: vllm
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8000/v1
+  memory_llm_temperature: 0.7
+  # Keep the original MemoryBank summary-call budget.
+  summary_max_tokens: 400
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0
+  ingest_document_token_budget: 28000
+  ingest_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct

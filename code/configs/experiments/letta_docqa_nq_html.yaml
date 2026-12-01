@@ -1,0 +1,19 @@
+name: letta_docqa__nq_html__qwen25-7b-instruct
+description: Letta workflow document-QA configuration for main-aligned NQ-HTML.
+method:
+  ref: configs/methods/letta_docqa.yaml
+  overrides:
+    letta_base_url: http://127.0.0.1:8284
+    memory_llm_base_url: http://localhost:8006/v1
+    memory_embedding_base_url: http://localhost:7995/v1
+dataset:
+  ref: configs/datasets/nq_html.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8006/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: nq_html
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

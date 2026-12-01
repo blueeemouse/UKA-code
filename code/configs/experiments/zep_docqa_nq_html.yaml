@@ -1,0 +1,17 @@
+name: zep_docqa__nq_html__qwen25-7b-instruct
+description: Zep/Graphiti document-QA configuration for main-aligned NQ-HTML.
+method:
+  ref: configs/methods/zep_docqa.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8006/v1
+    memory_embedding_base_url: http://localhost:7994/v1
+    neo4j_uri: bolt://localhost:7708
+dataset:
+  ref: configs/datasets/nq_html.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8006/v1
+seed: 42
+dataset_name: nq_html
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

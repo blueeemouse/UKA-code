@@ -1,0 +1,11 @@
+name: memory_r2_docqa__twowikimultihopqa__memory-r2-7b
+method:
+  ref: configs/methods/memory_r2_docqa.yaml
+  overrides:
+    memory_snapshot_mode: save
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/cache/memory-r2/twowikimultihopqa
+dataset: {ref: configs/datasets/twowikimultihopqa.yaml}
+llm: {ref: configs/models/memory-r2-vllm.yaml}
+seed: 42
+dataset_name: twowikimultihopqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

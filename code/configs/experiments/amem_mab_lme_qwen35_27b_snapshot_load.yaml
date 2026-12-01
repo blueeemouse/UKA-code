@@ -1,0 +1,16 @@
+name: amem__mab_lme__qwen35-27b__baseline-7b-snapshot-load
+description: A-MEM MAB-LME reader using fixed Qwen2.5-7B baseline snapshots and Qwen3.5-27B for answers.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/amem.yaml
+  overrides:
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/mab_lme/qwen25-7b-instruct-baseline
+    memory_llm_model: qwen35-27b
+    memory_llm_base_url: http://localhost:8013/v1
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/qwen35-27b-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

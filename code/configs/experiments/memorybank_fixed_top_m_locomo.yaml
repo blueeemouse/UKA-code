@@ -1,0 +1,19 @@
+name: memorybank_fixed_top_m__locomo__qwen25-7b-instruct
+description: Fixed top-7 MemoryBank evidence budget, matched to rounded MB-SR mean selected evidence (6.56).
+method:
+  ref: configs/methods/memorybank_fixed_top_m.yaml
+  overrides:
+    fixed_evidence_k: 7
+    raw_top_k: 10
+    top_k: 10
+    max_evidence_k: 10
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/artifacts/memorybank_score_pruning/locomo
+dataset: {ref: configs/datasets/locomo.yaml}
+llm: {ref: configs/models/qwen25-7b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

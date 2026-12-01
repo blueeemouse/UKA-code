@@ -1,0 +1,9 @@
+name: adaptive_rag
+description: Adaptive RAG baseline for memory benchmarks. Classify question complexity, route to no-retrieval / single-step / multi-step retrieval.
+class: ragbench.methods.process.adaptive_rag:AdaptiveRAG
+config:
+  method_name: adaptive_rag
+  top_k: 10
+  chunk_mode: paragraph
+  max_tokens: 128
+  temperature: 0.0

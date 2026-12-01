@@ -1,0 +1,20 @@
+name: mem0_docqa_snapshot_build__graphrag_bench_medical__qwen25-7b
+description: Build a reusable Mem0 DocQA memory snapshot for the GraphRAG-Bench medical shared corpus.
+method:
+  ref: configs/methods/mem0_docqa.yaml
+  overrides:
+    state_mode: build
+    state_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/mem0_snapshots/graphrag_bench_medical/qwen25-7b-instruct
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+    memory_llm_base_url: http://localhost:8008/v1
+dataset:
+  ref: configs/datasets/graphrag_bench_medical.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8008/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: graphrag_bench_medical
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

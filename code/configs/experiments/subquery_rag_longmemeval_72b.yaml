@@ -1,0 +1,19 @@
+name: subquery_rag__longmemeval__qwen25-72b-instruct
+description: Full run for SubQuery RAG on LongMemEval using local Qwen2.5-72B-Instruct vLLM and local embedding.
+dataset_name: longmemeval
+method:
+  ref: configs/methods/subquery_rag.yaml
+dataset:
+  ref: configs/datasets/longmemeval.yaml
+llm:
+  ref: configs/models/qwen25-72b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8010/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+  rerank_top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

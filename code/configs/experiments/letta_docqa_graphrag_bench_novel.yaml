@@ -1,0 +1,16 @@
+name: letta_docqa__graphrag_bench_novel__qwen25-7b-instruct
+description: Letta workflow document-QA adapter on the GraphRAG-Bench novel subset.
+method:
+  ref: configs/methods/letta_docqa.yaml
+  overrides:
+    letta_base_url: http://127.0.0.1:8289
+    memory_llm_base_url: http://localhost:8006/v1
+    memory_embedding_base_url: http://localhost:8025/v1
+dataset: {ref: configs/datasets/graphrag_bench_novel.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8006/v1}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: graphrag_bench_novel
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

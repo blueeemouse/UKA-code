@@ -1,0 +1,20 @@
+name: zep_i04_docqa_fact_only__hotpotqa__qwen25-7b__8008
+description: "I04 Zep Fact-Only Document-QA on HotpotQA, reusing the complete graph-v3-8006 snapshot."
+method:
+  ref: configs/methods/zep_i04_docqa_fact_only.yaml
+  overrides:
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+    memory_llm_base_url: http://localhost:8008/v1
+    memory_embedding_base_url: http://localhost:8016/v1
+    neo4j_uri: bolt://127.0.0.1:7725
+    neo4j_database: neo4j
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+    base_url: http://localhost:8008/v1
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

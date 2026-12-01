@@ -1,0 +1,17 @@
+name: mem0_docqa__nq_rear__qwen35-27b__build
+description: Full Mem0 NQ-REAR run with Qwen3.5-27B for both document ingestion and answering; persist 27B states.
+method:
+  ref: configs/methods/mem0_docqa.yaml
+  overrides:
+    state_mode: build
+    state_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/mem0_snapshots/nq_rear/qwen35-27b
+    memory_llm_model: qwen35-27b
+    memory_llm_base_url: http://localhost:8013/v1
+    memory_llm_extra_body: {chat_template_kwargs: {enable_thinking: false}}
+    ingest_tokenizer_model: /raid5/zhiyangli/model/Qwen3.5-27B
+dataset: {ref: configs/datasets/nq_rear.yaml}
+llm: {ref: configs/models/qwen35-27b-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: nq_rear
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

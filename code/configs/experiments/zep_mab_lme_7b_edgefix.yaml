@@ -1,0 +1,27 @@
+name: zep__mab_lme__qwen25-7b-instruct-edgefix
+description: Zep MAB LongMemEval-S rerun after Graphiti 0.29 name-based edge schema fix.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/zep.yaml
+  overrides:
+    method_name: zep
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+    memory_llm_base_url: http://localhost:8009/v1
+    memory_embedding_base_url: http://localhost:7994/v1
+    neo4j_uri: bolt://localhost:7700
+    neo4j_database: neo4j
+    extraction_input_budget_tokens: 28000
+    memory_llm_max_tokens: 2048
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8009/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

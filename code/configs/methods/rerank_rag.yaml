@@ -1,0 +1,10 @@
+name: rerank_rag
+description: Dense retrieval + cross-encoder reranking baseline for memory benchmarks.
+class: ragbench.methods.process.rerank_rag:RerankRAG
+config:
+  method_name: rerank_rag
+  retrieve_top_k: 20
+  rerank_top_k: 10
+  chunk_mode: paragraph
+  max_tokens: 128
+  temperature: 0.0

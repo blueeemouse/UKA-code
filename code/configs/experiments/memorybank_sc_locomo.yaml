@@ -1,0 +1,21 @@
+name: memorybank_sc__locomo__qwen25-7b-instruct
+description: >-
+  MemoryBank self-contained variant on LOCOMO (Qwen2.5-7B-Instruct). Tests
+  whether construct-time context self-sufficiency (pronoun resolution, relative
+  -> absolute time conversion, inline anchors in summary/personality units)
+  reduces the "retrieved gold but cannot interpret" failure. Compare against
+  the vanilla memorybank run (20260708-1814).
+method:
+  ref: configs/methods/memorybank_sc.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

@@ -1,0 +1,22 @@
+name: mem0__mab_lme__qwen35-27b
+description: Mem0 on MemoryAgentBench LongMemEval-S using Qwen3.5-27B.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/mem0.yaml
+  overrides:
+    memory_llm_model: qwen35-27b
+    memory_llm_base_url: http://localhost:8013/v1
+    memory_llm_extra_body:
+      chat_template_kwargs:
+        enable_thinking: false
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen35-27b-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

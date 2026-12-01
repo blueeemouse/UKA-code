@@ -1,0 +1,14 @@
+name: amem__mab_lme__qwen25-14b-instruct
+dataset_name: mab_lme
+method:
+  ref: configs/methods/amem.yaml
+  overrides:
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+    memory_llm_base_url: http://localhost:8006/v1
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/qwen25-14b-instruct-vllm.yaml, overrides: {base_url: http://localhost:8006/v1}}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

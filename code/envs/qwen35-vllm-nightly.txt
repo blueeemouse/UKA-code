@@ -1,0 +1,16 @@
+# Qwen3.5 serving environment
+# Created at /raid5/lhz/venv/qwen35-vllm; repository symlink: .venv-qwen35-vllm
+# Installation source: https://wheels.vllm.ai/nightly
+# The nightly index tracks wheels built from the latest vLLM main commit.
+
+vllm==0.30.1rc1.dev144+g5ff3bbfb0
+transformers==5.17.0
+torch==2.13.0+cu130
+torchvision==0.28.0+cu130
+torchaudio==2.11.0+cu130
+flashinfer-python==0.7.0
+
+# Runtime setup used on this host:
+# CUDA_HOME=.venv-qwen35-vllm/lib/python3.11/site-packages/nvidia/cu13
+# The pip CUDA layout was completed with cu13/lib64 -> lib and
+# cu13/lib/libcudart.so -> libcudart.so.13 for FlashInfer's JIT linker.

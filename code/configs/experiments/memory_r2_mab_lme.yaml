@@ -1,0 +1,17 @@
+name: memory_r2__mab_lme__memory-r2-7b
+description: Memory-R2 manager uses port 8006; the separately trained answer agent uses port 8015 on MemoryAgentBench LongMemEval-S.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/memory_r2.yaml
+  overrides:
+    memory_snapshot_mode: save
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/cache/memory-r2/mab-lme
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/memory-r2-vllm.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

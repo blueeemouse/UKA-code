@@ -1,0 +1,180 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.installed.cfg
+*.egg
+
+# Virtual envs
+.venv/
+.venv-drag/
+.venv-arm/
+venv/
+env/
+ENV/
+
+# Test / lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Data — large, downloaded artifacts; never commit
+data/raw/**
+data/processed/**
+data/corpus/**
+data/indices/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/corpus/.gitkeep
+!data/indices/.gitkeep
+.raptor_tree_cache
+
+# Results — predictions/traces/logs are large; keep metrics & reports
+results/predictions/**
+results/traces/**
+results/logs/**
+!results/predictions/.gitkeep
+!results/traces/.gitkeep
+!results/logs/.gitkeep
+results/*.db
+results/*.db-journal
+
+# Model checkpoints
+*.ckpt
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Conda envs
+envs/*/lib/
+envs/*/bin/
+envs/*/include/
+
+# Misc
+*.log
+*.tmp
+.cache/
+
+workspaces/**
+runs/**
+logs/**.raptor_tree_cache/
+
+.reference_deps/
+.reference_models/
+.raptor_reference_cache/
+
+# ETC smoke environment
+.venv-etc/
+
+# Memory benchmark and local artifacts
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.installed.cfg
+*.egg
+
+# Virtual envs
+.venv/
+/.venv
+.venv-*/
+.venv-*
+venv/
+env/
+ENV/
+
+# Test / lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Data — large, downloaded artifacts; never commit
+data/raw/**
+data/processed/**
+data/corpus/**
+data/indices/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/corpus/.gitkeep
+!data/indices/.gitkeep
+
+# Experiment outputs are kept outside the source repository.
+/results/
+
+# Model checkpoints
+*.ckpt
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Conda envs
+envs/*/lib/
+envs/*/bin/
+envs/*/include/
+
+# Misc
+*.log
+*.tmp
+.cache/
+.omo/
+/.qoder/settings.local.json
+/MEMORY_SUMMARY.tmp.md
+/MEMORYOS_QA_RERUN_20260921.md
+/openapi_letta.json
+/third_party/ama/
+workspaces/
+
+/RAG_Survey_and_Evaluation_Design.md
+skills/

@@ -1,0 +1,10 @@
+name: frames_localwiki
+description: FRAMES test split with the main RAG runner's local Wikipedia article cache; one question-local article set per sample.
+config:
+  loader: frames
+  root: /raid5/zhiyangli/benchmark/frames-benchmark
+  split: test
+  article_cache: /raid5/zhiyangli/benchmark/frames-benchmark/wiki_articles.local_qa_parquet.jsonl
+  # Match the existing local-wiki RAG results: only fully cached questions.
+  n_samples: 172
+  skip_missing_articles: true

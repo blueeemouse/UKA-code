@@ -1,0 +1,11 @@
+name: nq_rear
+description: HippoRAG2/REAR NQ setting with 1000 questions and 9633 shared passages.
+config:
+  loader: nq_rear
+  # Released HippoRAG2/REAR query file: a fixed 1000-question sample from NQ.
+  path: /raid5/zhiyangli/benchmark/HippoRAG2/nq_rear.json
+  # Released shared corpus; contexts in the query file are labels only.
+  corpus_path: /raid5/zhiyangli/benchmark/HippoRAG2/nq_rear_corpus.json
+  n_samples: 1000
+  skip_empty: true
+  corpus_max_docs: null

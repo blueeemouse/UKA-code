@@ -1,0 +1,15 @@
+name: reasonrag__docqa__hotpotqa__qwen25-7b-instruct-dpo
+description: ReasonRAG DPO policy on HotpotQA with unified MiniLM retrieval.
+method:
+  ref: configs/methods/reasonrag.yaml
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/reasonrag-qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 3
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

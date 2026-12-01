@@ -1,0 +1,23 @@
+name: mem0_g_docqa__msrs_story__qwen25-7b-instruct__longform
+description: Mem0-G MSRS-Story long-form DocQA using a reused Neo4j graph and a larger vector extraction budget.
+method:
+  ref: configs/methods/mem0_g_docqa_neo4j.yaml
+  overrides:
+    method_name: mem0_g_docqa_msrs_story_longform
+    answer_max_tokens: 1024
+    neo4j_url: bolt://localhost:7738
+    neo4j_database: neo4j
+    memory_llm_base_url: http://localhost:8010/v1
+    memory_llm_max_tokens: 4096
+    graph_llm_max_tokens: 2000
+dataset:
+  ref: configs/datasets/msrs_story.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8010/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: msrs_story
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

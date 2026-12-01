@@ -1,0 +1,16 @@
+name: memochat_docqa__2wikimultihopqa-dev__qwen25-14b-instruct
+description: MemoChat Document-QA on 2WikiMultihopQA dev with Qwen2.5-14B-Instruct.
+method:
+  ref: configs/methods/memochat_docqa.yaml
+  overrides:
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+    ingest_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+    answer_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+dataset:
+  ref: configs/datasets/twowikimultihopqa.yaml
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8007/v1}
+seed: 42
+dataset_name: 2wikimultihopqa-dev
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

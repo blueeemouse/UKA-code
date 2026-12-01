@@ -1,0 +1,44 @@
+name: letta_retrieval
+description: >-
+  Letta-as-memory baseline (Memory-in-the-LLM-Era style): Letta is used only as an
+  archival memory + embedding-search backend, while QA is organised by this adapter
+  (fixed retrieval + external answer LLM). This is NOT a MemGPT reproduction; the
+  MemGPT paper-aligned identity is `memgpt_letta` with `answer_mode=agent_loop`.
+class: ragbench.methods.memory.letta:MemGPTLettaMemoryMethod
+config:
+  method_name: letta_retrieval
+  letta_base_url: http://127.0.0.1:8283
+  letta_token:
+  top_k: 10
+  # Historical `memgpt_letta` runs used answer_mode=retrieval_prompt; the identity
+  # split keeps the same behaviour but under an explicit, non-MemGPT name.
+  answer_mode: retrieval_prompt
+  # The Letta agent loop is never messaged in this mode, so agent_type/max_steps
+  # and `additional_tools` do not affect answers. They are left at defaults.
+  agent_type: memgpt_agent
+  max_steps: 10
+  delete_agent_on_finish: true
+  request_timeout_s: 120.0
+  tool_return_max_chars: 2000
+  archival_insert_sleep_s: 0.0
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_base_url: http://localhost:8000/v1
+  memory_llm_endpoint_type: openai
+  memory_llm_context_window: 32768
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_base_url: http://localhost:7999/v1
+  memory_embedding_endpoint_type: openai
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0
+  # ---- Tier 2: ingestion / retrieval fidelity ----
+  # Chunk-level ingestion avoids the silent per-session 8192-token truncation and
+  # gives turn-level source ids; rank scoring replaces the always-0.0 pgvector
+  # score so traces are analysable. Both change future run outputs vs. the
+  # historical per-session / raw-score `memgpt_letta__...` runs.
+  # Chunking restores the archival chunking Letta removed in 0.14.0
+  # (commit fd7c8193f), so it also ports the behaviour Memory-in relied on;
+  # 2048 follows MemoryData's `agent_chunk_size`.
+  ingestion_granularity: chunk
+  ingestion_chunk_tokens: 2048
+  retrieval_score_mode: rank

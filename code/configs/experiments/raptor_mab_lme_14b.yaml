@@ -1,0 +1,12 @@
+name: raptor__mab_lme__qwen25-14b-instruct
+dataset_name: mab_lme
+method:
+  ref: configs/methods/raptor.yaml
+  overrides: {preselect_top_docs: null}
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/qwen25-14b-instruct-vllm.yaml, overrides: {base_url: http://localhost:8007/v1}}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 0}
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

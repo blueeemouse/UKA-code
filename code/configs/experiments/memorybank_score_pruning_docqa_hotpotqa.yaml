@@ -1,0 +1,20 @@
+name: memorybank_score_pruning_docqa__hotpotqa__qwen25-7b-instruct
+description: Score-distribution-aware MemoryBank Document-QA on HotpotQA.
+method:
+  ref: configs/methods/memorybank_score_pruning_docqa.yaml
+  # Align the existing MemoryBank DocQA baseline: select only within its
+  # fixed top-5 candidate prefix.
+  overrides:
+    top_k: 5
+    raw_top_k: 5
+    min_evidence_k: 1
+    max_evidence_k: 5
+    selection_method: cumulative
+    cumulative_mass: 0.85
+    score_temperature: 0.05
+dataset: {ref: configs/datasets/hotpotqa.yaml}
+llm: {ref: configs/models/qwen25-7b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

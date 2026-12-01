@@ -1,0 +1,32 @@
+Create an original publication-quality academic framework figure for a computer science paper titled "A Unified Framework for External Knowledge Management and Utilization". This is a new design, inspired only by the general idea of color-coded process regions in a GraphRAG overview; do not reproduce an existing figure. Use case: infographic-diagram. English labels, impeccably readable sans-serif typography, flat vector-like illustration, white background, thin precise arrows, restrained pastel blue/teal/amber/lavender, no logos, no photorealism, no shadows, no decorative title banner. Landscape 3:2 composition, high resolution. Main headings larger than labels; concise text and generous whitespace, aligned rounded rectangles. Scientific correctness is essential.
+
+Organize TWO CLEAR HORIZONTAL LAYERS and a separate control band. Visually communicate three things: knowledge organization, Agent access, persistent Memory maintenance. Do not segregate RAG, Agent, Memory into three mutually exclusive pipelines.
+
+TOP region: pale teal, heading "Layer 1 · Knowledge Management", with small top-right tag "Persistent state".
+A left-to-right pipeline:
+(1) compact input area "External Sources", with three clean line icons labeled "Documents", "Dialogue", "Tool traces".
+arrow to (2) card "K1 · Construction", subtitle "What is stored?" with three small illustrated records labeled "Raw text", "Semantic notes", "Structured facts".
+arrow to (3) card "K2 · Maintenance", subtitle "How knowledge changes", five short rows: "Merge", "Resolve conflicts", "Update", "Version", "Forget".
+arrow to (4) card "K1 · Organization", subtitle "How records are linked", four miniature diagrams in a 2 by 2 grid with labels "Chunks", "Graph", "Tree", "Hybrid". Graph and tree motifs must be visibly different.
+arrow to (5) storage cylinder or stacked archive icon "Knowledge snapshot" with smaller "K_t".
+Show ONE neatly routed green feedback arrow FROM snapshot K_t back into Maintenance, above the cards, labeled "Previous records". This represents persistent updates across observations, not answer feedback. Allow sufficient top padding and route away from labels. New observations enter ONLY through External Sources and Construction. Construction, Maintenance, Organization are distinct cards. The shared K1 prefix on construction and organization is intentional.
+
+MIDDLE separation: route a clear teal arrow from the snapshot down and left, then into R Retrieval in bottom region, with label "Read selected snapshot". It must point into R, not Q or G, and not run through text. Small note beside it "Frozen during a query". No arrow from answer or generation into persistent memory.
+
+BOTTOM region: pale blue, heading "Layer 2 · Retrieval & Utilization", small tag "Query-local state".
+Left to right one clean pipeline:
+small query bubble labeled "User query" ->
+card "Q · Query" with lines "Preserve / rewrite", "Decompose / plan" and a question/list line icon ->
+card "R · Retrieval" with lines "Sparse / dense", "Hybrid / structure-aware" and a magnifier over documents/network icon ->
+card "E · Evidence" with lines "Rerank / filter", "Fuse / compress / verify" and a small funnel with selected document snippets icon ->
+card "G · Generation" with lines "Answer / synthesize", "Revise" and a simple LLM chip plus answer sheet icon ->
+small final output box labeled "Response".
+Label the three inter-module solid arrows in small type "Queries", "Candidates", "Evidence", respectively. Keep all module cards visually similar, text inside margins.
+
+LOWEST CONTROL BAND below the bottom cards: light lavender rounded band, centered, label "Execution policy π" and beneath "Fixed schedule or feedback-driven control". Three compact action labels "Choose next step · Use feedback · Stop". A dashed purple arrow comes down FROM G to the right end of this band, label "Feedback". A dashed purple arrow goes from its left end back UP into Q, label "Follow-up query". These dashed paths form a loop entirely within query-time work. Small center note below band: "Agent control spans modules; it is not another pipeline stage."
+
+BOTTOM FOOTER, unobtrusive and correctly separated: three short takeaways separated by vertical dividers:
+"Representation ≠ organization" | "Persistent memory ≠ query-local evidence" | "Agentic control ≠ fixed multi-step execution"
+Optional tiny legend on bottom edge: solid teal/blue arrow "Data flow"; dashed purple arrow "Control flow".
+
+Avoid excess tiny text, illegible pseudo-math, swapped arrows, duplicated modules, connecting generated answers into K2, and company model logos. Aim for a clean conference paper figure with clearly recognizable record, graph, tree, memory, search and generation icons, with visual hierarchy more important than ornament.

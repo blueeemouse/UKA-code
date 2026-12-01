@@ -1,0 +1,17 @@
+name: memgpt_letta__locomo__qwen25-14b-instruct
+description: MemGPT/Letta run on LOCOMO using local Qwen2.5-14B-Instruct vLLM.
+method:
+  ref: configs/methods/memgpt_letta_14b.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+dataset_name: locomo
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

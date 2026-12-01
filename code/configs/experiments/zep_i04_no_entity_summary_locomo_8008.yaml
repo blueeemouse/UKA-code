@@ -1,0 +1,22 @@
+name: zep_i04_no_entity_summary__locomo__qwen25-7b__8008
+description: "I04 Zep edge-plus-episode reader on LoCoMo, reusing the complete 8008/8012 graph."
+method:
+  ref: configs/methods/zep_i04_no_entity_summary.yaml
+  overrides:
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+    memory_llm_base_url: http://localhost:8008/v1
+    memory_embedding_base_url: http://localhost:8016/v1
+    neo4j_uri: bolt://localhost:7743
+    neo4j_database: neo4j
+    reset_on_init: false
+    skip_community: true
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+    base_url: http://localhost:8008/v1
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

@@ -1,0 +1,16 @@
+name: search_r1__locomo__qwen25-7b-it-v0.3-grpo
+description: Search-R1 v0.3 Instruct GRPO on LOCOMO memory benchmark with unified MiniLM retrieval.
+method:
+  ref: configs/methods/search_r1.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/search-r1-qwen25-7b-it-v0.3-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 3
+seed: 42
+dataset_name: locomo
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

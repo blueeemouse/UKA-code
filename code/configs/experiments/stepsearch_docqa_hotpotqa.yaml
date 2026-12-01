@@ -1,0 +1,15 @@
+name: stepsearch__docqa__hotpotqa__qwen25-7b-instruct
+description: StepSearch Qwen2.5-7B-Instruct on HotpotQA with unified MiniLM retrieval.
+method:
+  ref: configs/methods/stepsearch.yaml
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/stepsearch-qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 3
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

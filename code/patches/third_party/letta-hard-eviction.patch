@@ -1,0 +1,281 @@
+diff --git a/letta/constants.py b/letta/constants.py
+index c79eac76c..08d786aec 100644
+--- a/letta/constants.py
++++ b/letta/constants.py
+@@ -455,7 +455,17 @@ REQ_HEARTBEAT_MESSAGE = f"{NON_USER_MSG_PREFIX}Function called using request_heartbeat"
+ FUNC_FAILED_HEARTBEAT_MESSAGE = f"{NON_USER_MSG_PREFIX}Function call failed, returning control"
+ 
+ 
+-RETRIEVAL_QUERY_DEFAULT_PAGE_SIZE = 5
++# Keep archival search responses small enough for local 32k-context models.
++# The default remains 3 for existing memory-benchmark services.  A dedicated
++# Letta service can opt into a smaller QA-bench page size without changing the
++# behavior of other services:
++#   LETTA_RETRIEVAL_QUERY_DEFAULT_PAGE_SIZE=2 letta server ...
++# This is still only a coarse safeguard; search results are not token-truncated
++# and the agent loop may accumulate multiple tool returns.
++try:
++    RETRIEVAL_QUERY_DEFAULT_PAGE_SIZE = max(1, int(os.getenv("LETTA_RETRIEVAL_QUERY_DEFAULT_PAGE_SIZE", "3")))
++except ValueError:
++    RETRIEVAL_QUERY_DEFAULT_PAGE_SIZE = 3
+ 
+ MAX_FILENAME_LENGTH = 255
+ RESERVED_FILENAMES = {"CON", "PRN", "AUX", "NUL", "COM1", "COM2", "LPT1", "LPT2"}
+
+diff --git a/letta/agents/letta_agent_v2.py b/letta/agents/letta_agent_v2.py
+index 961b550e0..96e813b0e 100644
+--- a/letta/agents/letta_agent_v2.py
++++ b/letta/agents/letta_agent_v2.py
+@@ -1,7 +1,8 @@
+ import json
+ import uuid
+ from datetime import datetime
+-from typing import AsyncGenerator, Optional, Tuple
++from functools import lru_cache
++from typing import Any, AsyncGenerator, Optional, Tuple
+ 
+ from opentelemetry.trace import Span
+ 
+@@ -24,6 +25,7 @@ from letta.helpers import ToolRulesSolver
+ from letta.helpers.datetime_helpers import get_utc_time, get_utc_timestamp_ns, ns_to_ms
+ from letta.helpers.reasoning_helper import scrub_inner_thoughts_from_messages
+ from letta.helpers.tool_execution_helper import enable_strict_mode
++from letta.llm_api.error_utils import is_context_window_overflow_message
+ from letta.llm_api.llm_client import LLMClient
+ from letta.local_llm.constants import INNER_THOUGHTS_KWARG
+ from letta.log import get_logger
+@@ -73,6 +75,18 @@ from letta.system import package_function_response
+ from letta.types import JsonDict
+ from letta.utils import log_telemetry, safe_create_task, safe_create_task_with_return, united_diff, validate_function_response
+ 
++HARD_EVICTION_INPUT_SAFETY_TOKENS = 512
++HARD_EVICTION_DEFAULT_OUTPUT_RESERVE_TOKENS = 1024
++HARD_EVICTION_MAX_OUTPUT_RESERVE_TOKENS = 4096
++
++
++@lru_cache(maxsize=4)
++def _load_hard_eviction_tokenizer(model: str) -> Any:
++    """Load the local model tokenizer used for preflight context counting."""
++    from transformers import AutoTokenizer
++
++    return AutoTokenizer.from_pretrained(model, local_files_only=True)
++
+ 
+ class LettaAgentV2(BaseAgentV2):
+     """
+@@ -441,6 +455,138 @@ class LettaAgentV2(BaseAgentV2):
+         for finish_chunk in self.get_finish_chunks_for_stream(self.usage, self.stop_reason):
+             yield f"data: {finish_chunk}\n\n"
+ 
++    def _count_request_tokens(self, request_data: dict) -> int:
++        """Count a rendered request with the model's local Hugging Face tokenizer."""
++        model = str(self.agent_state.llm_config.model)
++        try:
++            tokenizer = _load_hard_eviction_tokenizer(model)
++            messages = request_data.get("messages") or []
++            tools = request_data.get("tools") or None
++            try:
++                rendered = tokenizer.apply_chat_template(
++                    messages,
++                    tools=tools,
++                    tokenize=True,
++                    add_generation_prompt=True,
++                )
++                # Qwen's tokenizer returns a ``BatchEncoding`` here.  Its
++                # ``len`` is the number of mapping fields, not the number of
++                # token ids (which made the old implementation report ``2``).
++                if hasattr(rendered, "input_ids"):
++                    input_ids = rendered.input_ids
++                elif isinstance(rendered, dict):
++                    input_ids = rendered["input_ids"]
++                else:
++                    input_ids = rendered
++                if input_ids and isinstance(input_ids[0], (list, tuple)):
++                    input_ids = input_ids[0]
++                return len(input_ids)
++            except Exception as exc:
++                # Some OpenAI-compatible templates do not accept tool schemas or
++                # legacy message shapes.  Count the same request payload with the
++                # same tokenizer as a conservative fallback.
++                self.logger.debug("Chat-template token counting failed; using serialized request: %s", exc)
++                serialized = json.dumps(
++                    {"messages": messages, "tools": tools},
++                    ensure_ascii=False,
++                    separators=(",", ":"),
++                    default=str,
++                )
++                return len(tokenizer.encode(serialized, add_special_tokens=False))
++        except Exception as exc:
++            # The benchmark uses a local Qwen tokenizer, so this branch should
++            # not be reached there. Keep a conservative fallback for other Letta
++            # providers instead of disabling protection completely.
++            if not getattr(self, "_hard_eviction_tokenizer_warning", False):
++                self.logger.warning("Unable to load tokenizer for hard eviction (%s): %s", model, exc)
++                self._hard_eviction_tokenizer_warning = True
++            serialized = json.dumps(request_data, ensure_ascii=False, separators=(",", ":"), default=str)
++            return int(len(serialized.encode("utf-8")) / 4 * 1.3)
++
++    def _hard_eviction_input_budget(self) -> int:
++        """Reserve output/safety tokens below the provider's input limit."""
++        context_window = int(self.agent_state.llm_config.context_window)
++        configured_output = self.agent_state.llm_config.max_tokens
++        output_reserve = configured_output or HARD_EVICTION_DEFAULT_OUTPUT_RESERVE_TOKENS
++        output_reserve = min(
++            max(int(output_reserve), HARD_EVICTION_DEFAULT_OUTPUT_RESERVE_TOKENS),
++            HARD_EVICTION_MAX_OUTPUT_RESERVE_TOKENS,
++        )
++        return max(context_window - output_reserve - HARD_EVICTION_INPUT_SAFETY_TOKENS, 0)
++
++    @staticmethod
++    def _message_role(message: Message) -> str:
++        role = getattr(message, "role", "")
++        return str(getattr(role, "value", role))
++
++    def _message_group_end(self, messages: list[Message], start: int) -> int:
++        """Return the end of one removable assistant/tool interaction group."""
++        first_role = self._message_role(messages[start])
++        first_tool_calls = getattr(messages[start], "tool_calls", None)
++        if first_role in {"assistant", "approval"} and first_tool_calls:
++            end = start + 1
++            while end < len(messages) and self._message_role(messages[end]) in {"tool", "approval"}:
++                end += 1
++            return end
++        if first_role == "tool":
++            end = start + 1
++            while end < len(messages) and self._message_role(messages[end]) == "tool":
++                end += 1
++            return end
++        return start + 1
++
++    def _hard_evict_oldest_response_messages(
++        self,
++        messages: list[Message],
++        build_request,
++        initial_request_data: dict,
++        initial_token_count: int,
++        force: bool = False,
++    ) -> tuple[list[Message], dict, int, int]:
++        """Drop oldest complete response groups until the request fits its budget.
++
++        The system message and current user input live before ``response_messages``
++        and are never evicted.  The pruned response list is written back to the
++        agent loop so the next reasoning step cannot re-introduce discarded tool
++        returns.
++        """
++        budget = self._hard_eviction_input_budget()
++        if (not force and initial_token_count <= budget) or not self.response_messages:
++            return messages, initial_request_data, initial_token_count, 0
++
++        base_count = max(len(messages) - len(self.response_messages), 0)
++        base_messages = messages[:base_count]
++        retained = list(self.response_messages)
++        request_data = initial_request_data
++        token_count = initial_token_count
++        removed_count = 0
++
++        while retained and token_count > budget:
++            group_end = self._message_group_end(retained, 0)
++            if group_end <= 0:
++                break
++            removed_count += group_end
++            retained = retained[group_end:]
++            candidate_messages = base_messages + retained
++            request_data = build_request(candidate_messages)
++            token_count = self._count_request_tokens(request_data)
++
++        if removed_count:
++            self.response_messages = retained
++            messages = base_messages + retained
++            self.logger.warning(
++                "Hard-evicted %s oldest response messages before LLM request: %s -> %s tokens (budget=%s)",
++                removed_count,
++                initial_token_count,
++                token_count,
++                budget,
++            )
++        return messages, request_data, token_count, removed_count
++
++    @staticmethod
++    def _is_context_overflow_error(error: Exception) -> bool:
++        return isinstance(error, ContextWindowExceededError) or is_context_window_overflow_message(str(error))
++
+     @trace_method
+     async def _step(
+         self,
+@@ -521,14 +667,30 @@ class LettaAgentV2(BaseAgentV2):
+                             client_skills=self.client_skills,
+                             current_system_message=messages[0],
+                         )
+-                        request_data = self.llm_client.build_request_data(
+-                            agent_type=self.agent_state.agent_type,
++
++                        def build_request(candidate_messages: list[Message]) -> dict:
++                            return self.llm_client.build_request_data(
++                                agent_type=self.agent_state.agent_type,
++                                messages=candidate_messages,
++                                llm_config=self.agent_state.llm_config,
++                                tools=valid_tools,
++                                force_tool_call=force_tool_call,
++                                system=request_system_prompt,
++                            )
++
++                        request_data = build_request(messages)
++                        request_token_count = self._count_request_tokens(request_data)
++                        messages, request_data, request_token_count, evicted_count = self._hard_evict_oldest_response_messages(
+                             messages=messages,
+-                            llm_config=self.agent_state.llm_config,
+-                            tools=valid_tools,
+-                            force_tool_call=force_tool_call,
+-                            system=request_system_prompt,
++                            build_request=build_request,
++                            initial_request_data=request_data,
++                            initial_token_count=request_token_count,
+                         )
++                        if evicted_count:
++                            self.logger.info(
++                                "Prepared hard-evicted request with %s input tokens",
++                                request_token_count,
++                            )
+                         if dry_run:
+                             yield request_data
+                             return
+@@ -557,20 +719,30 @@ class LettaAgentV2(BaseAgentV2):
+                         self.stop_reason = LettaStopReason(stop_reason=StopReasonType.invalid_llm_response.value)
+                         raise e
+                     except LLMError as e:
++                        if self._is_context_overflow_error(e) and llm_request_attempt < summarizer_settings.max_summarizer_retries:
++                            messages, request_data, request_token_count, evicted_count = self._hard_evict_oldest_response_messages(
++                                messages=messages,
++                                build_request=build_request,
++                                initial_request_data=request_data,
++                                initial_token_count=request_token_count,
++                                force=True,
++                            )
++                            if evicted_count:
++                                continue
+                         self.stop_reason = LettaStopReason(stop_reason=StopReasonType.llm_api_error.value)
+                         raise e
+                     except Exception as e:
+-                        if isinstance(e, ContextWindowExceededError) and llm_request_attempt < summarizer_settings.max_summarizer_retries:
+-                            # Retry case
+-                            messages = await self.summarize_conversation_history(
+-                                in_context_messages=messages,
+-                                new_letta_messages=self.response_messages,
++                        if self._is_context_overflow_error(e) and llm_request_attempt < summarizer_settings.max_summarizer_retries:
++                            messages, request_data, request_token_count, evicted_count = self._hard_evict_oldest_response_messages(
++                                messages=messages,
++                                build_request=build_request,
++                                initial_request_data=request_data,
++                                initial_token_count=request_token_count,
+                                 force=True,
+-                                run_id=run_id,
+-                                step_id=step_id,
+                             )
+-                        else:
+-                            raise e
++                            if evicted_count:
++                                continue
++                        raise e
+ 
+                 step_progression, step_metrics = self._step_checkpoint_llm_request_finish(
+                     step_metrics, agent_step_span, llm_adapter.llm_request_finish_timestamp_ns

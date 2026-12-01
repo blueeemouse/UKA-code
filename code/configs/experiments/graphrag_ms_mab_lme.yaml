@@ -1,0 +1,18 @@
+name: graphrag_ms__mab_lme__qwen25-7b-instruct
+description: Microsoft GraphRAG local query with one standard index per MemoryAgentBench LongMemEval-S sample.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/graphrag_ms.yaml
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8004/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+  overrides:
+    base_url: http://localhost:8017/v1
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results
+metrics: []
+seed: 42

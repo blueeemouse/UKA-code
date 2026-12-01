@@ -1,0 +1,50 @@
+name: memgpt_letta_14b
+description: >-
+  MemGPT paper-aligned agent-loop adapter (answer_mode=agent_loop) for
+  conversation-level memory benchmarks (Qwen2.5-14B-Instruct). Only this
+  identity reproduces the MemGPT paper's self-directed tool loop; see
+  docs/method_notes/memgpt_letta_alignment_review.md.
+class: ragbench.methods.memory.letta:MemGPTLettaMemoryMethod
+config:
+  method_name: memgpt_letta
+  letta_base_url: http://127.0.0.1:8283
+  letta_token:
+  top_k: 10
+  answer_mode: agent_loop
+  agent_type: memgpt_agent
+  # Letta 0.16.8's `memgpt_agent` base set has no legacy archival search tool,
+  # so attach it explicitly for the agentic answer loop. Input construction
+  # uses the adapter's direct archival-memory insert API.
+  additional_tools:
+    - archival_memory_search
+  # ---- Tier 1: paper-faithful agent loop ----
+  system_prompt_mode: memgpt_paper
+  core_memory_blocks: true
+  agent_loop_user_prefix: >-
+    Search archival memory before replying when the answer depends on the
+    context. Do not guess, and do not modify memory during QA.
+  agent_loop_reconstruct_retrieval: true
+  max_steps: 30
+  # ---- Tier 2: ingestion / retrieval fidelity ----
+  # Benchmark policy: construct memory with direct archival prefill, then let
+  # the agent act autonomously during QA. Per-chunk agentic ingestion is kept
+  # as an experimental code path, but is too expensive at benchmark scale.
+  ingestion_mode: archival_prefill
+  # Adapter-side chunking controls archival passage granularity/provenance;
+  # it does not trigger an LLM call in archival_prefill mode.
+  ingestion_granularity: chunk
+  ingestion_chunk_tokens: 2048
+  retrieval_score_mode: rank
+  delete_agent_on_finish: true
+  request_timeout_s: 120.0
+  tool_return_max_chars: 2000
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+  memory_llm_base_url: http://localhost:8008/v1
+  memory_llm_endpoint_type: openai
+  memory_llm_context_window: 32768
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_base_url: http://localhost:7999/v1
+  memory_embedding_endpoint_type: openai
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0

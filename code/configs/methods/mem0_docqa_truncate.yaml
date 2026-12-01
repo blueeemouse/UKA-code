@@ -1,0 +1,23 @@
+name: mem0_docqa_truncate
+description: Mem0 DocQA direct dense top-3 truncation control; no reranking.
+class: ragbench.methods.memory.mem0_document_qa:Mem0DocumentQAMethod
+config_class: ragbench.methods.memory.mem0_document_qa:Mem0DocumentQAConfig
+config:
+  top_k: 3
+  infer: true
+  enable_graph: false
+  method_name: mem0_docqa_truncate
+  storage_method_name: mem0_docqa
+  memory_llm_provider: vllm
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8008/v1
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0
+  reset_on_init: false
+  state_mode: load
+  state_dir: null
+  ingest_document_token_budget: 28000
+  ingest_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct

@@ -1,0 +1,22 @@
+name: mem0_g__mab_lme__qwen25-7b-instruct
+description: Mem0G on the MemoryAgentBench LongMemEval-S subset using native tool calls.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/mem0_g_neo4j.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8005/v1
+    method_name: mem0_g
+    neo4j_url: bolt://localhost:7690
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8005/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

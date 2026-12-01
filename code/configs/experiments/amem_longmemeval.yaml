@@ -1,0 +1,20 @@
+name: amem__longmemeval__qwen25-7b-instruct
+description: A-MEM run on LongMemEval using local Qwen2.5-7B-Instruct and all-MiniLM-L6-v2 embeddings.
+dataset_name: longmemeval
+method:
+  ref: configs/methods/amem.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8001/v1
+dataset:
+  ref: configs/datasets/longmemeval.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8001/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

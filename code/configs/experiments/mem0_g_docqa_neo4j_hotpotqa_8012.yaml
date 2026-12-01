@@ -1,0 +1,13 @@
+name: mem0_g_docqa_neo4j_hotpotqa_8012
+description: Mem0-G document-QA graph build for HotpotQA using the isolated 8012 Neo4j/LLM services.
+method:
+  ref: configs/methods/mem0_g_docqa_neo4j_hotpot_8012.yaml
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

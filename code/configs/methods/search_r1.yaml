@@ -1,0 +1,14 @@
+name: search_r1
+description: Search-R1 v0.3 Qwen2.5-7B-Instruct GRPO policy with unified MiniLM retrieval.
+answer_stage: integrated
+class: ragbench.methods.agentic.search_r1:SearchR1RAG
+config_class: ragbench.methods.agentic.search_r1:SearchR1Config
+config:
+  method_name: search_r1
+  top_k: 3
+  max_search_turns: 4
+  max_generation_tokens: 1024
+  max_context_tokens: 32768
+  max_observation_tokens: 500
+  temperature: 0.0
+  checkpoint_path: /raid5/zhiyangli/model/SearchR1-nq_hotpotqa_train-qwen2.5-7b-it-em-grpo-v0.3

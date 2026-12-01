@@ -1,0 +1,16 @@
+name: amem_docqa_snapshot_build__hotpotqa__qwen25-7b-instruct
+description: Build reusable post-evolution A-MEM snapshots for the paired HotpotQA I02 runs.
+method:
+  ref: configs/methods/amem_docqa_snapshot.yaml
+  overrides:
+    memory_snapshot_mode: save
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/hotpotqa/qwen25-7b-instruct
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

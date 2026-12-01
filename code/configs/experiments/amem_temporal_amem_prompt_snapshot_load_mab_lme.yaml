@@ -1,0 +1,21 @@
+name: amem_temporal_amem_prompt_snapshot_load__mab_lme__qwen25-7b-instruct
+description: "amem_temporal_amem_prompt evaluation on mab_lme using existing temporal snapshots."
+method:
+  ref: configs/methods/amem_temporal_amem_prompt.yaml
+  overrides:
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/mab_lme/qwen25-7b-instruct-temporal
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8008/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+seed: 42
+metrics: []
+dataset_name: mab_lme
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

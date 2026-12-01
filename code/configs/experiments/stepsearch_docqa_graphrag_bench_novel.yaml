@@ -1,0 +1,16 @@
+name: stepsearch__docqa__graphrag_bench_novel__qwen25-7b-instruct
+description: StepSearch Qwen2.5-7B-Instruct on GraphRAG-Bench Novel with unified MiniLM retrieval.
+method:
+  ref: configs/methods/stepsearch.yaml
+dataset:
+  ref: configs/datasets/graphrag_bench_novel.yaml
+llm:
+  ref: configs/models/stepsearch-qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 3
+seed: 42
+dataset_name: graphrag_bench_novel
+corpus_scope: shared
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

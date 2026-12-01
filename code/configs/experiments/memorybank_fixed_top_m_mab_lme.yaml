@@ -1,0 +1,18 @@
+name: memorybank_fixed_top_m__mab_lme__qwen25-7b-instruct
+description: Fixed top-6 MemoryBank evidence budget, matched to rounded MB-SR mean selected evidence (5.50).
+method:
+  ref: configs/methods/memorybank_fixed_top_m.yaml
+  overrides:
+    fixed_evidence_k: 6
+    raw_top_k: 10
+    top_k: 10
+    max_evidence_k: 10
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/artifacts/memorybank_score_pruning/mab_lme
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/qwen25-7b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

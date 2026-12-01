@@ -1,0 +1,19 @@
+name: memgpt_letta__longmemeval-s__qwen25-14b-instruct
+description: MemGPT/Letta on LongMemEval sampled subset with retrieval_prompt.
+method:
+  ref: configs/methods/memgpt_letta_14b.yaml
+dataset:
+  ref: configs/datasets/longmemeval.yaml
+  overrides:
+    n_samples: 500
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+dataset_name: longmemeval
+metrics: []
+seed: 42
+include_categories: null
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

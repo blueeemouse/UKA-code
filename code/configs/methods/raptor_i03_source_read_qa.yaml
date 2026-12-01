@@ -1,0 +1,28 @@
+name: raptor_i03_source_read_qa
+description: "I03 QA adapter: reuse main-branch HotpotQA RAPTOR trees and replace summary evidence with source leaves."
+class: ragbench.methods.structure.raptor_qa_adapter:RAPTORSourceReadQA
+config_class: ragbench.methods.structure.raptor_qa_adapter:RAPTORSourceReadQAConfig
+config:
+  method_name: raptor_i03_source_read_qa
+  qa_tree_dir: /raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/indexes/raptor/hotpotqa
+  source_path: vendor/raptor
+  numba_cache_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/raptor_cache/numba
+  tiktoken_cache_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/raptor_cache/tiktoken
+  tree_cache_dir: null
+  cache_namespace: null
+  rebuild_trees: false
+  hf_home: /raid5/zhiyangli/model/huggingface-cache
+  top_k: 0
+  retrieval_max_tokens: 2000
+  tree_top_k: 5
+  answer_max_tokens: 128
+  summary_max_tokens: 100
+  tree_max_tokens: 100
+  tree_num_layers: 5
+  tree_threshold: 0.5
+  collapse_tree: true
+  leaf_only: false
+  temperature: 0.0
+  preselect_top_docs: null
+  qa_system_prompt: "You are a helpful assistant."
+  qa_prompt_template: "using the folloing information {context}. Answer the following question in less than 5-7 words, if possible: {question}"

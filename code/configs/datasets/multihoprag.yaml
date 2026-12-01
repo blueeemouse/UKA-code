@@ -1,0 +1,9 @@
+name: multihoprag
+description: MultiHop-RAG with one shared news corpus and query-level evidence metadata.
+config:
+  loader: multihoprag
+  root: /raid5/zhiyangli/benchmark/MultiHopRAG
+  # Match the existing formal RAG results in the unified results directory.
+  n_samples: 1000
+  chunk_chars: 1800
+  chunk_overlap_chars: 200

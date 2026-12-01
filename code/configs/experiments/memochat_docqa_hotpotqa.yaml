@@ -1,0 +1,11 @@
+name: memochat_docqa__hotpotqa__qwen25-7b-instruct
+description: MemoChat Document-QA variant on HotpotQA's per-question corpus.
+method:
+  ref: configs/methods/memochat_docqa.yaml
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

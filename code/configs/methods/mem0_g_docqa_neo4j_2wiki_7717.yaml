@@ -1,0 +1,27 @@
+name: mem0_g_docqa_neo4j_2wiki_7717
+description: Isolated Mem0-G document-QA runtime for the repaired complete 2WikiMultihopQA graph on 7717.
+class: ragbench.methods.memory.mem0_g_document_qa:Mem0GDocumentQAMethod
+config_class: ragbench.methods.memory.mem0_g_document_qa:Mem0GDocumentQAConfig
+config:
+  top_k: 5
+  infer: true
+  enable_graph: true
+  graph_provider: neo4j
+  neo4j_url: bolt://localhost:7717
+  neo4j_user: neo4j
+  neo4j_password: neo4jneo4j
+  neo4j_database: neo4j
+  method_name: mem0_g_docqa_neo4j_2wiki_7717
+  memory_llm_provider: vllm
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8012/v1
+  memory_llm_max_tokens: 2000
+  graph_llm_max_tokens: 2000
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0
+  reset_on_init: true
+  ingest_document_token_budget: 28000
+  ingest_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct

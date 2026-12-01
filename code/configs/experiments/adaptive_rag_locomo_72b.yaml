@@ -1,0 +1,19 @@
+name: adaptive_rag__locomo__qwen25-72b-instruct
+description: Full run for Adaptive RAG on LOCOMO using local Qwen2.5-72B-Instruct vLLM and local embedding.
+dataset_name: locomo
+method:
+  ref: configs/methods/adaptive_rag.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-72b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8010/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

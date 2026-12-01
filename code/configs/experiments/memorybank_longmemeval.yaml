@@ -1,0 +1,16 @@
+name: memorybank__longmemeval__qwen25-7b-instruct
+description: MemoryBank run on LongMemEval using local Qwen2.5-7B-Instruct vLLM and local embedding.
+dataset_name: longmemeval
+method:
+  ref: configs/methods/memorybank.yaml
+dataset:
+  ref: configs/datasets/longmemeval.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

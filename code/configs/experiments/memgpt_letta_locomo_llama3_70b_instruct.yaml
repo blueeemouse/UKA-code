@@ -1,0 +1,25 @@
+name: letta_retrieval__locomo__llama3-70b-instruct
+description: >-
+  Letta-as-memory (Memory-in style) retrieval run on LOCOMO using
+  Meta-Llama-3-70B-Instruct and isolated Letta services. Not a MemGPT
+  reproduction; see docs/method_notes/memgpt_letta_alignment_review.md.
+  Historical run ids under `memgpt_letta__locomo__llama3-70b-instruct` refer to
+  the same behaviour before the Tier 0 identity split.
+method:
+  ref: configs/methods/letta_retrieval.yaml
+  overrides:
+    letta_base_url: http://127.0.0.1:8284
+    memory_llm_model: /raid5/zhiyangli/model/Meta-Llama-3-70B-Instruct
+    memory_llm_base_url: http://localhost:8010/v1
+    memory_llm_context_window: 8192
+    memory_embedding_base_url: http://localhost:7999/v1
+    # Complete Llama chat request input budget, after the chat template.
+    answer_request_input_budget_tokens: 7500
+dataset: {ref: configs/datasets/locomo.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

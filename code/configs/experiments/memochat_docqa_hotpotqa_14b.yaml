@@ -1,0 +1,16 @@
+name: memochat_docqa__hotpotqa__qwen25-14b-instruct
+description: MemoChat Document-QA on HotpotQA with Qwen2.5-14B-Instruct.
+method:
+  ref: configs/methods/memochat_docqa.yaml
+  overrides:
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+    ingest_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+    answer_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8007/v1}
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

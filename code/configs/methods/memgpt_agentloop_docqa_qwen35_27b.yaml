@@ -1,0 +1,43 @@
+name: memgpt_agentloop_docqa_qwen35_27b
+description: >-
+  Paper-aligned MemGPT/Letta agent-loop document-QA method for Qwen3.5-27B.
+  The vLLM service supplies enable_thinking=false as its default because
+  Letta creates the internal agent requests.
+answer_stage: agent_loop
+class: ragbench.methods.memory.letta_document_qa:LettaDocumentQAMethod
+config_class: ragbench.methods.memory.letta_document_qa:LettaDocumentQAConfig
+config:
+  method_name: memgpt_letta
+  letta_base_url: http://127.0.0.1:8284
+  letta_token:
+  top_k: 5
+  answer_mode: agent_loop
+  agent_type: memgpt_agent
+  additional_tools:
+    - archival_memory_search
+  system_prompt_mode: memgpt_paper
+  core_memory_blocks: true
+  agent_loop_user_prefix: >-
+    Search archival memory before replying when the answer depends on the
+    context. Do not modify memory during QA. Use only the retrieved archival
+    context to answer. If the answer is a named entity, date, number, or
+    short phrase, reply with that span only (no extra words, no full
+    sentences). If the context is insufficient, answer with your best guess
+    based on the context.
+  agent_loop_reconstruct_retrieval: true
+  max_steps: 30
+  ingestion_mode: archival_prefill
+  ingestion_granularity: chunk
+  ingestion_chunk_tokens: 2048
+  archival_insert_sleep_s: 0.0
+  request_timeout_s: 300.0
+  memory_llm_model: /raid5/zhiyangli/model/Qwen3.5-27B
+  memory_llm_base_url: http://localhost:8013/v1
+  memory_llm_endpoint_type: openai
+  memory_llm_context_window: 32768
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_base_url: http://localhost:7999/v1
+  memory_embedding_endpoint_type: openai
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0

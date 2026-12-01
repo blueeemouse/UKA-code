@@ -1,0 +1,17 @@
+name: naive_rag__locomo__llama3-70b-instruct
+description: Full Naive RAG run on LOCOMO using local Meta-Llama-3-70B-Instruct vLLM and local embedding.
+dataset_name: locomo
+method:
+  ref: configs/methods/naive_rag.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/llama3-70b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

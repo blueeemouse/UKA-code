@@ -1,0 +1,22 @@
+name: magma__locomo__qwen25-7b-instruct__async-causal-20261030
+description: MAGMA LoCoMo rerun with upstream asynchronous causal inference enabled.
+method:
+  ref: configs/methods/magma.yaml
+  overrides:
+    enable_async: true
+    memory_snapshot_mode: save
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/magma_snapshots/enable_async_20261030/locomo
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8006/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

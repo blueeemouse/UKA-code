@@ -1,0 +1,20 @@
+name: mem0_g__locomo__qwen35-27b__reuse-7b-graph-27b-vector
+description: Qwen3.5-27B answer inference with the persisted 7B Neo4j graph and 27B Mem0 vector state.
+method:
+  ref: configs/methods/mem0_g_neo4j.yaml
+  overrides:
+    method_name: mem0_g_neo4j
+    vector_state_mode: load
+    vector_state_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/mem0_snapshots/locomo/qwen35-27b
+    vector_state_collection_name: mem0
+    memory_llm_model: qwen35-27b
+    memory_llm_base_url: http://localhost:8013/v1
+    memory_llm_extra_body: {chat_template_kwargs: {enable_thinking: false}}
+dataset: {ref: configs/datasets/locomo.yaml}
+llm: {ref: configs/models/qwen35-27b-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

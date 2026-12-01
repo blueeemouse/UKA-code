@@ -1,0 +1,15 @@
+name: stepsearch
+description: StepSearch Qwen2.5-7B-Instruct policy with unified MiniLM retrieval.
+answer_stage: integrated
+class: ragbench.methods.agentic.stepsearch:StepSearchRAG
+config_class: ragbench.methods.agentic.stepsearch:StepSearchConfig
+config:
+  method_name: stepsearch
+  top_k: 3
+  max_turns: 5
+  max_generation_tokens: 800
+  max_observation_tokens: 800
+  max_context_tokens: 32768
+  temperature: 0.0
+  checkpoint_path: /raid5/zhiyangli/model/StepSearch-7B-Instruct
+  answer_style: concise

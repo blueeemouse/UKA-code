@@ -1,0 +1,13 @@
+name: reasonrag
+description: ReasonRAG Qwen2.5-7B-Instruct DPO policy with unified MiniLM retrieval.
+answer_stage: integrated
+class: ragbench.methods.agentic.reasonrag:ReasonRAG
+config_class: ragbench.methods.agentic.reasonrag:ReasonRAGConfig
+config:
+  method_name: reasonrag
+  top_k: 3
+  max_iterations: 8
+  max_generation_tokens: 256
+  answer_max_tokens: 128
+  max_context_tokens: 8192
+  temperature: 0.0

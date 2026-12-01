@@ -1,0 +1,17 @@
+name: magma_docqa
+description: MAGMA multi-graph memory adapted for document-based QA.
+class: ragbench.methods.memory.magma:MAGMADocumentQAMethod
+config_class: ragbench.methods.memory.magma:MAGMADocumentQAConfig
+config:
+  method_name: magma_docqa
+  source_path: third_party/magma
+  top_k: 5
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8010/v1
+  memory_llm_temperature: 0.0
+  memory_llm_max_tokens: 1024
+  answer_max_tokens: 128
+  temperature: 0.0
+  memory_snapshot_mode: "off"

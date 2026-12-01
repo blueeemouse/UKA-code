@@ -1,0 +1,17 @@
+name: reasonrag__mab_lme__qwen25-7b-instruct-dpo
+description: ReasonRAG DPO policy on MemoryAgentBench LongMemEval-S with unified MiniLM retrieval and conversation-turn transfer prompts.
+method:
+  ref: configs/methods/reasonrag.yaml
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/reasonrag-qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 3
+seed: 42
+dataset_name: mab_lme
+# LongMemEval-S can require multi-fact memory answers.
+answer_max_tokens: 256
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

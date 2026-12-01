@@ -1,0 +1,23 @@
+name: memorybank_docqa_fixed_top_m
+description: Document-QA MemoryBank with a constant top-m evidence budget; shares MB-SR preparation artifacts.
+class: ragbench.methods.memory.memorybank_fixed_top_m:MemoryBankDocQAFixedTopMMethod
+config_class: ragbench.methods.memory.memorybank_fixed_top_m:MemoryBankDocQAFixedTopMConfig
+config:
+  top_k: 5
+  raw_top_k: 5
+  method_name: memorybank_docqa_fixed_top_m
+  min_evidence_k: 1
+  max_evidence_k: 5
+  selection_method: fixed
+  fixed_evidence_k: 4
+  memory_snapshot_mode: off
+  memory_snapshot_dir: null
+  memory_llm_provider: vllm
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8000/v1
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0
+  summary_max_tokens: 400

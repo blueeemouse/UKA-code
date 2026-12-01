@@ -1,0 +1,18 @@
+name: mem0_g
+description: Mem0 with Kuzu graph memory for conversation-level memory benchmarks.
+class: ragbench.methods.memory.mem0_g:Mem0GMemoryMethod
+config:
+  top_k: 10
+  batch_size: 2
+  infer: true
+  enable_graph: true
+  method_name: mem0_g
+  memory_llm_provider: vllm
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8004/v1
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0
+  reset_on_init: false

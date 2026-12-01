@@ -1,0 +1,28 @@
+[submodule "third_party/mem0"]
+	path = code/third_party/mem0
+	url = https://github.com/blueeemouse/mem0.git
+	branch = llm-knowledgearena-mem0-patch
+[submodule "third_party/graphiti"]
+	path = code/third_party/graphiti
+	url = https://github.com/getzep/graphiti.git
+[submodule "third_party/letta"]
+	path = code/third_party/letta
+	url = https://github.com/blueeemouse/letta.git
+	branch = llm-knowledgearena-context-guard
+[submodule "third_party/mem0-g"]
+	path = code/third_party/mem0-g
+	url = https://github.com/blueeemouse/mem0.git
+	branch = llm-knowledgearena-mem0-graph
+[submodule "third_party/a-mem"]
+	path = code/third_party/a-mem
+	url = https://github.com/WujiangXu/AgenticMemory
+[submodule "third_party/raptor"]
+	path = code/third_party/raptor
+	url = https://github.com/parthsarthi03/raptor.git
+[submodule "third_party/mem0-legacy"]
+	path = code/third_party/mem0-legacy
+	url = https://github.com/mem0ai/mem0.git
+[submodule "third_party/magma"]
+	path = code/third_party/magma
+	url = https://github.com/blueeemouse/MAGMA.git
+	branch = llm-knowledgearena-runtime

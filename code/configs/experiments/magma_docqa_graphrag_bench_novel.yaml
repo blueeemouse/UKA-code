@@ -1,0 +1,14 @@
+name: magma_docqa__graphrag_bench_novel__qwen25-7b-instruct
+method:
+  ref: configs/methods/magma_docqa.yaml
+  overrides:
+    memory_snapshot_mode: save
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/magma_snapshots/graphrag_bench_novel/qwen25-7b-instruct
+dataset: {ref: configs/datasets/graphrag_bench_novel.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8010/v1
+seed: 42
+dataset_name: graphrag_bench_novel
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

@@ -1,0 +1,20 @@
+name: ircot__locomo__qwen25-7b-instruct
+description: Full LOCOMO run for IRCoT RAG using local Qwen2.5-7B-Instruct vLLM and local BM25.
+dataset_name: locomo
+method:
+  ref: configs/methods/ircot_rag.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8006/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+  overrides:
+    device: cuda:0
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

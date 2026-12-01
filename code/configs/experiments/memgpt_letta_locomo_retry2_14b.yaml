@@ -1,0 +1,24 @@
+name: memgpt_letta__locomo-retry2__qwen25-14b-instruct
+description: Retry conv-41 and conv-49 with increased timeout.
+method:
+  ref: configs/methods/memgpt_letta_14b.yaml
+  overrides:
+    request_timeout_s: 120
+dataset:
+  ref: configs/datasets/locomo.yaml
+  overrides:
+    path: /tmp/locomo_retry_2samples.json
+    n_samples: 2
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8009/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+dataset_name: locomo-retry2
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

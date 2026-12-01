@@ -1,0 +1,15 @@
+name: mem0_g_docqa__graphrag_bench_novel__qwen25-7b-instruct
+description: Mem0-G document-QA adapter on the GraphRAG-Bench novel subset.
+method:
+  ref: configs/methods/mem0_g_docqa_neo4j.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8008/v1
+    neo4j_url: bolt://localhost:7704
+dataset: {ref: configs/datasets/graphrag_bench_novel.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8008/v1}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: graphrag_bench_novel
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

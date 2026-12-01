@@ -1,0 +1,12 @@
+name: subquery_rag__locomo__llama3-70b-instruct
+description: SubQuery RAG on LOCOMO using Meta-Llama-3-70B-Instruct.
+dataset_name: locomo
+method: {ref: configs/methods/subquery_rag.yaml}
+dataset: {ref: configs/datasets/locomo.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

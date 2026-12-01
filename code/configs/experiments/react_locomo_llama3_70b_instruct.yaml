@@ -1,0 +1,10 @@
+name: react__locomo__llama3-70b-instruct
+description: ReAct on LOCOMO using Meta-Llama-3-70B-Instruct.
+dataset_name: locomo
+method: {ref: configs/methods/react.yaml}
+dataset: {ref: configs/datasets/locomo.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

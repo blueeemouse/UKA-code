@@ -1,0 +1,17 @@
+name: amem_temporal_docqa__graphrag_bench_novel__qwen25-7b-instruct
+description: "Baseline A-MEM plus temporal annotations on GraphRAG-Bench novel, reusing the no-link temporal prepare artifact."
+method:
+  ref: configs/methods/amem_temporal_docqa.yaml
+  overrides:
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/graphrag_bench_novel/qwen25-7b-instruct-temporal-docqa
+dataset:
+  ref: configs/datasets/graphrag_bench_novel.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8008/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: graphrag_bench_novel
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

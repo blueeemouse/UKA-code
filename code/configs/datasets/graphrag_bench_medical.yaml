@@ -1,0 +1,10 @@
+name: graphrag_bench_medical
+description: GraphRAG-Bench medical subset with one shared corpus for all questions.
+config:
+  loader: graphrag_bench
+  root: /raid5/zhiyangli/benchmark/GraphRAG-Bench
+  subset: medical
+  corpus_scope: shared
+  n_samples: 1000
+  chunk_chars: 1800
+  chunk_overlap_chars: 200

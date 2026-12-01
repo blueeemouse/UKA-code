@@ -1,0 +1,19 @@
+name: amem_docqa__nq_rear__qwen35-27b__snapshot-load
+description: >-
+  A-MEM NQ-REAR reader using the fixed Qwen2.5-7B post-evolution snapshot
+  and Qwen3.5-27B only for answers.
+method:
+  ref: configs/methods/amem_docqa.yaml
+  overrides:
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/nq_rear/qwen25-7b-instruct-baseline-docqa
+    memory_llm_model: qwen35-27b
+    memory_llm_base_url: http://localhost:8013/v1
+    ingest_tokenizer_model: /raid5/zhiyangli/model/Qwen3.5-27B
+    answer_tokenizer_model: /raid5/zhiyangli/model/Qwen3.5-27B
+dataset: {ref: configs/datasets/nq_rear.yaml}
+llm: {ref: configs/models/qwen35-27b-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: nq_rear
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

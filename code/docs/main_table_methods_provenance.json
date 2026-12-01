@@ -1,0 +1,2156 @@
+{
+  "date": "2026-09-23",
+  "scope": "main-table snapshot and latest identified runners; absent parameters are not inferred",
+  "entries": [
+    {
+      "method": "ReAct",
+      "dataset": "hotpotqa",
+      "run_id": "react__hotpotqa__qwen25-7b-instruct__n1000__questionlocal_gpu7_multigpu__20260916",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/react__hotpotqa__qwen25-7b-instruct__n1000__questionlocal_gpu7_multigpu__20260916.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/react__hotpotqa__qwen25-7b-instruct__n1000__questionlocal_gpu7_multigpu__20260916.json",
+      "parameters": {}
+    },
+    {
+      "method": "ReAct",
+      "dataset": "nq-rear",
+      "run_id": "react__nq-rear__shared7b_n1000__1789204530642131245",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/traces/react__nq-rear__shared7b_n1000__1789204530642131245.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/metrics/react__nq-rear__shared7b_n1000__1789204530642131245.json",
+      "parameters": {}
+    },
+    {
+      "method": "ReAct",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "react__graphrag-bench-medical__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/react__graphrag-bench-medical__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/react__graphrag-bench-medical__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.json",
+      "parameters": {}
+    },
+    {
+      "method": "ReAct",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "react__graphrag-bench-novel__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/react__graphrag-bench-novel__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/react__graphrag-bench-novel__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.json",
+      "parameters": {}
+    },
+    {
+      "method": "ReAct",
+      "dataset": "2wikimultihopqa",
+      "run_id": "react__2wikimultihopqa__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/react__2wikimultihopqa__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/react__2wikimultihopqa__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.json",
+      "parameters": {}
+    },
+    {
+      "method": "ReAct",
+      "dataset": "msrs-story",
+      "run_id": "react__msrs-story__shared7b_n260__1789233640868240599",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/traces/react__msrs-story__shared7b_n260__1789233640868240599.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/metrics/react__msrs-story__shared7b_n260__1789233640868240599.json",
+      "parameters": {}
+    },
+    {
+      "method": "ReAct",
+      "dataset": "locomo",
+      "run_id": "react__locomo__qwen25-7b__ctx-ts-v1__8007__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/react__locomo__qwen25-7b__ctx-ts-v1__8007__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/react__locomo__qwen25-7b__ctx-ts-v1__8007__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/react__locomo__qwen25-7b__ctx-ts-v1__8007__20260920.json",
+      "parameters": {}
+    },
+    {
+      "method": "ReAct",
+      "dataset": "mab-lme",
+      "run_id": "react__mab_lme__qwen25-7b__ctx-ts-v1__8007__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/react__mab_lme__qwen25-7b__ctx-ts-v1__8007__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/react__mab_lme__qwen25-7b__ctx-ts-v1__8007__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/react__mab_lme__qwen25-7b__ctx-ts-v1__8007__20260920.json",
+      "parameters": {}
+    },
+    {
+      "method": "Naive RAG",
+      "dataset": "hotpotqa",
+      "run_id": "naive_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_top5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/naive_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_top5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/naive_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_top5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Naive RAG",
+      "dataset": "nq-rear",
+      "run_id": "naive_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/naive_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/naive_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Naive RAG",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "naive_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/naive_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/naive_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Naive RAG",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "naive_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/naive_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/naive_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Naive RAG",
+      "dataset": "2wikimultihopqa",
+      "run_id": "naive_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/naive_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/naive_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Naive RAG",
+      "dataset": "msrs-story",
+      "run_id": "naive_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/naive_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/naive_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Naive RAG",
+      "dataset": "locomo",
+      "run_id": "naive_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/naive_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/naive_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Naive RAG",
+      "dataset": "mab-lme",
+      "run_id": "naive_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/naive_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/naive_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Adaptive-RAG",
+      "dataset": "hotpotqa",
+      "run_id": "adaptive_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_context__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/adaptive_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_context__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/adaptive_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_context__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Adaptive-RAG",
+      "dataset": "nq-rear",
+      "run_id": "adaptive_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/adaptive_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/adaptive_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Adaptive-RAG",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "adaptive_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/adaptive_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/adaptive_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Adaptive-RAG",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "adaptive_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/adaptive_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/adaptive_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Adaptive-RAG",
+      "dataset": "2wikimultihopqa",
+      "run_id": "adaptive_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/adaptive_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/adaptive_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Adaptive-RAG",
+      "dataset": "msrs-story",
+      "run_id": "adaptive_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/adaptive_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/adaptive_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Adaptive-RAG",
+      "dataset": "locomo",
+      "run_id": "adaptive_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/adaptive_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/adaptive_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Adaptive-RAG",
+      "dataset": "mab-lme",
+      "run_id": "adaptive_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/adaptive_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/adaptive_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "SubQuery RAG",
+      "dataset": "hotpotqa",
+      "run_id": "subquery_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_context__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/subquery_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_context__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/subquery_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_context__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "SubQuery RAG",
+      "dataset": "nq-rear",
+      "run_id": "subquery_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/subquery_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/subquery_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "SubQuery RAG",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "subquery_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/subquery_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/subquery_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "SubQuery RAG",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "subquery_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/subquery_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/subquery_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "SubQuery RAG",
+      "dataset": "2wikimultihopqa",
+      "run_id": "subquery_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/subquery_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/subquery_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "SubQuery RAG",
+      "dataset": "msrs-story",
+      "run_id": "subquery_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/subquery_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/subquery_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "SubQuery RAG",
+      "dataset": "locomo",
+      "run_id": "subquery_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/subquery_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/subquery_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "SubQuery RAG",
+      "dataset": "mab-lme",
+      "run_id": "subquery_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/subquery_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/subquery_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "ReasonRAG",
+      "dataset": "hotpotqa",
+      "run_id": "reasonrag__hotpotqa__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/reasonrag__hotpotqa__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/reasonrag__hotpotqa__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/reasonrag__hotpotqa__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.json",
+      "parameters": {
+        "top_k": 3,
+        "max_iterations": 8,
+        "max_generation_tokens": 256,
+        "answer_max_tokens": 128,
+        "max_context_tokens": 8192,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "ReasonRAG",
+      "dataset": "nq-rear",
+      "run_id": "reasonrag__nq_rear__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/reasonrag__nq_rear__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/reasonrag__nq_rear__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/reasonrag__nq_rear__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.json",
+      "parameters": {
+        "top_k": 3,
+        "max_iterations": 8,
+        "max_generation_tokens": 256,
+        "answer_max_tokens": 128,
+        "max_context_tokens": 8192,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "ReasonRAG",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "reasonrag__graphrag_bench_medical__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/reasonrag__graphrag_bench_medical__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/reasonrag__graphrag_bench_medical__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/reasonrag__graphrag_bench_medical__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.json",
+      "parameters": {
+        "top_k": 3,
+        "max_iterations": 8,
+        "max_generation_tokens": 256,
+        "answer_max_tokens": 128,
+        "max_context_tokens": 8192,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "ReasonRAG",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "reasonrag__graphrag_bench_novel__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/reasonrag__graphrag_bench_novel__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/reasonrag__graphrag_bench_novel__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/reasonrag__graphrag_bench_novel__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.json",
+      "parameters": {
+        "top_k": 3,
+        "max_iterations": 8,
+        "max_generation_tokens": 256,
+        "answer_max_tokens": 128,
+        "max_context_tokens": 8192,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "ReasonRAG",
+      "dataset": "2wikimultihopqa",
+      "run_id": "reasonrag__2wikimultihopqa-dev__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/reasonrag__2wikimultihopqa-dev__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/reasonrag__2wikimultihopqa-dev__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/reasonrag__2wikimultihopqa-dev__qwen25-7b-instruct-dpo__n1000__seed42__top3__20260919.json",
+      "parameters": {
+        "top_k": 3,
+        "max_iterations": 8,
+        "max_generation_tokens": 256,
+        "answer_max_tokens": 128,
+        "max_context_tokens": 8192,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "ReasonRAG",
+      "dataset": "msrs-story",
+      "run_id": "reasonrag__msrs_story__qwen25-7b-instruct-dpo__longform2048__n260__seed42__top3__20260919",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/reasonrag__msrs_story__qwen25-7b-instruct-dpo__longform2048__n260__seed42__top3__20260919.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/reasonrag__msrs_story__qwen25-7b-instruct-dpo__longform2048__n260__seed42__top3__20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/reasonrag__msrs_story__qwen25-7b-instruct-dpo__longform2048__n260__seed42__top3__20260919.json",
+      "parameters": {
+        "top_k": 3,
+        "max_iterations": 8,
+        "max_generation_tokens": 2048,
+        "answer_max_tokens": 2048,
+        "max_context_tokens": 8192,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "ReasonRAG",
+      "dataset": "locomo",
+      "run_id": "reasonrag__locomo__qwen25-7b-instruct-dpo__all__seed42__top3__20260919",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/reasonrag__locomo__qwen25-7b-instruct-dpo__all__seed42__top3__20260919.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/reasonrag__locomo__qwen25-7b-instruct-dpo__all__seed42__top3__20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/reasonrag__locomo__qwen25-7b-instruct-dpo__all__seed42__top3__20260919.json",
+      "parameters": {}
+    },
+    {
+      "method": "ReasonRAG",
+      "dataset": "mab-lme",
+      "run_id": "reasonrag__mab_lme__qwen25-7b-instruct-dpo__all__seed42__top3__20260919",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/reasonrag__mab_lme__qwen25-7b-instruct-dpo__all__seed42__top3__20260919.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/reasonrag__mab_lme__qwen25-7b-instruct-dpo__all__seed42__top3__20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/reasonrag__mab_lme__qwen25-7b-instruct-dpo__all__seed42__top3__20260919.json",
+      "parameters": {}
+    },
+    {
+      "method": "DRAG",
+      "dataset": "hotpotqa",
+      "run_id": "drag__hotpotqa-distractor__qwen25-7b-instruct__n1000__official_e5_top3_q1_a1__7010__20260917",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/drag__hotpotqa-distractor__qwen25-7b-instruct__n1000__official_e5_top3_q1_a1__7010__20260917.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/drag__hotpotqa-distractor__qwen25-7b-instruct__n1000__official_e5_top3_q1_a1__7010__20260917.json",
+      "parameters": {}
+    },
+    {
+      "method": "DRAG",
+      "dataset": "nq-rear",
+      "run_id": "drag__nq-rear__qwen25_7b__n1000__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/drag__nq-rear__qwen25_7b__n1000__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/drag__nq-rear__qwen25_7b__n1000__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "DRAG",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "drag__graphrag-bench-medical__qwen25_7b__n1000__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/drag__graphrag-bench-medical__qwen25_7b__n1000__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/drag__graphrag-bench-medical__qwen25_7b__n1000__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "DRAG",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "drag__graphrag-bench-novel__qwen25_7b__n1000__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/drag__graphrag-bench-novel__qwen25_7b__n1000__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/drag__graphrag-bench-novel__qwen25_7b__n1000__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "DRAG",
+      "dataset": "2wikimultihopqa",
+      "run_id": "drag__2wikimultihopqa__qwen25_7b__n1000__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/drag__2wikimultihopqa__qwen25_7b__n1000__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/drag__2wikimultihopqa__qwen25_7b__n1000__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "DRAG",
+      "dataset": "msrs-story",
+      "run_id": "drag__msrs-story__qwen25_7b__n260__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/drag__msrs-story__qwen25_7b__n260__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/drag__msrs-story__qwen25_7b__n260__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "DRAG",
+      "dataset": "locomo",
+      "run_id": "drag__locomo__qwen25_7b__n1540__timestamp_loaders__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/drag__locomo__qwen25_7b__n1540__timestamp_loaders__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/drag__locomo__qwen25_7b__n1540__timestamp_loaders__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "DRAG",
+      "dataset": "mab-lme",
+      "run_id": "drag__mab-lme__qwen25_7b__n300__timestamp_loaders__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/drag__mab-lme__qwen25_7b__n300__timestamp_loaders__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/drag__mab-lme__qwen25_7b__n300__timestamp_loaders__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "ETC",
+      "dataset": "hotpotqa",
+      "run_id": "etc__hotpotqa__qwen25_7b__n1000__shared_reader__suite_20260919",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/etc__hotpotqa__qwen25_7b__n1000__shared_reader__suite_20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/etc__hotpotqa__qwen25_7b__n1000__shared_reader__suite_20260919.json",
+      "parameters": {}
+    },
+    {
+      "method": "ETC",
+      "dataset": "nq-rear",
+      "run_id": "etc__nq-rear__qwen25_7b__n1000__shared_reader__suite_20260919",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/etc__nq-rear__qwen25_7b__n1000__shared_reader__suite_20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/etc__nq-rear__qwen25_7b__n1000__shared_reader__suite_20260919.json",
+      "parameters": {}
+    },
+    {
+      "method": "ETC",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "etc__graphrag-bench-medical__qwen25_7b__n1000__shared_reader__suite_20260919",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/etc__graphrag-bench-medical__qwen25_7b__n1000__shared_reader__suite_20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/etc__graphrag-bench-medical__qwen25_7b__n1000__shared_reader__suite_20260919.json",
+      "parameters": {}
+    },
+    {
+      "method": "ETC",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "etc__graphrag-bench-novel__qwen25_7b__n1000__shared_reader__suite_20260919",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/etc__graphrag-bench-novel__qwen25_7b__n1000__shared_reader__suite_20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/etc__graphrag-bench-novel__qwen25_7b__n1000__shared_reader__suite_20260919.json",
+      "parameters": {}
+    },
+    {
+      "method": "ETC",
+      "dataset": "2wikimultihopqa",
+      "run_id": "etc__2wikimultihopqa__qwen25_7b__n1000__shared_reader__suite_20260919",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/etc__2wikimultihopqa__qwen25_7b__n1000__shared_reader__suite_20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/etc__2wikimultihopqa__qwen25_7b__n1000__shared_reader__suite_20260919.json",
+      "parameters": {}
+    },
+    {
+      "method": "ETC",
+      "dataset": "msrs-story",
+      "run_id": "etc__msrs-story__qwen25_7b__n260__shared_reader__suite_20260919",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/etc__msrs-story__qwen25_7b__n260__shared_reader__suite_20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/etc__msrs-story__qwen25_7b__n260__shared_reader__suite_20260919.json",
+      "parameters": {}
+    },
+    {
+      "method": "ETC",
+      "dataset": "locomo",
+      "run_id": "etc__locomo__qwen25_7b__n1540__shared_reader__suite_20260919",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/etc__locomo__qwen25_7b__n1540__shared_reader__suite_20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/etc__locomo__qwen25_7b__n1540__shared_reader__suite_20260919.json",
+      "parameters": {}
+    },
+    {
+      "method": "ETC",
+      "dataset": "mab-lme",
+      "run_id": "etc__mab-lme__qwen25_7b__n300__shared_reader__suite_20260919",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/etc__mab-lme__qwen25_7b__n300__shared_reader__suite_20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/etc__mab-lme__qwen25_7b__n300__shared_reader__suite_20260919.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAPTOR",
+      "dataset": "hotpotqa",
+      "run_id": "raptor__hotpotqa__questionlocal7b_n1000__1789260016995656890",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/traces/raptor__hotpotqa__questionlocal7b_n1000__1789260016995656890.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/metrics/raptor__hotpotqa__questionlocal7b_n1000__1789260016995656890.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAPTOR",
+      "dataset": "nq-rear",
+      "run_id": "raptor__nq-rear__shared7b_n1000__1789207965210491570",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/traces/raptor__nq-rear__shared7b_n1000__1789207965210491570.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/metrics/raptor__nq-rear__shared7b_n1000__1789207965210491570.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAPTOR",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "raptor__graphrag-bench-medical__shared7b_n1000__1789206565927087144",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/traces/raptor__graphrag-bench-medical__shared7b_n1000__1789206565927087144.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/metrics/raptor__graphrag-bench-medical__shared7b_n1000__1789206565927087144.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAPTOR",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "raptor__graphrag-bench-novel__shared7b_n1000__1789200909896147834",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/traces/raptor__graphrag-bench-novel__shared7b_n1000__1789200909896147834.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/metrics/raptor__graphrag-bench-novel__shared7b_n1000__1789200909896147834.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAPTOR",
+      "dataset": "2wikimultihopqa",
+      "run_id": "raptor__2wikimultihopqa__questionlocal7b_n1000__1789268861369991229",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/traces/raptor__2wikimultihopqa__questionlocal7b_n1000__1789268861369991229.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/metrics/raptor__2wikimultihopqa__questionlocal7b_n1000__1789268861369991229.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAPTOR",
+      "dataset": "msrs-story",
+      "run_id": "raptor__msrs-story__shared7b_n260__1789211470654199555",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/traces/raptor__msrs-story__shared7b_n260__1789211470654199555.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/metrics/raptor__msrs-story__shared7b_n260__1789211470654199555.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAPTOR",
+      "dataset": "locomo",
+      "run_id": "raptor__locomo__qwen25-7b__ctx-ts-v1__20260917-single-gpu",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/raptor__locomo__qwen25-7b__ctx-ts-v1__20260917-single-gpu.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/raptor__locomo__qwen25-7b__ctx-ts-v1__20260917-single-gpu.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAPTOR",
+      "dataset": "mab-lme",
+      "run_id": "raptor__mab_lme__qwen25-7b__ctx-ts-v1__20260917-single-gpu",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/raptor__mab_lme__qwen25-7b__ctx-ts-v1__20260917-single-gpu.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/raptor__mab_lme__qwen25-7b__ctx-ts-v1__20260917-single-gpu.json",
+      "parameters": {}
+    },
+    {
+      "method": "Rerank RAG",
+      "dataset": "hotpotqa",
+      "run_id": "rerank_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_context__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rerank_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_context__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rerank_rag__hotpotqa__qwen25-7b-instruct__n1000__no_guess_frozen_context__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Rerank RAG",
+      "dataset": "nq-rear",
+      "run_id": "rerank_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rerank_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rerank_rag__nq-rear__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Rerank RAG",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "rerank_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rerank_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rerank_rag__graphrag-bench-medical__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Rerank RAG",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "rerank_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rerank_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rerank_rag__graphrag-bench-novel__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Rerank RAG",
+      "dataset": "2wikimultihopqa",
+      "run_id": "rerank_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rerank_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rerank_rag__2wikimultihopqa__qwen25-7b__n1000__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Rerank RAG",
+      "dataset": "msrs-story",
+      "run_id": "rerank_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rerank_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rerank_rag__msrs-story__qwen25-7b__n260__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Rerank RAG",
+      "dataset": "locomo",
+      "run_id": "rerank_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rerank_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rerank_rag__locomo__qwen25-7b__n1540__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Rerank RAG",
+      "dataset": "mab-lme",
+      "run_id": "rerank_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rerank_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rerank_rag__mab-lme__qwen25-7b__n300__no_guess_full_gpu5__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "GraphRAG",
+      "dataset": "hotpotqa",
+      "run_id": "graphrag_local_retained__hotpotqa__qwen25-7b__n1000__gpu012_embed3__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/graphrag_local_retained__hotpotqa__qwen25-7b__n1000__gpu012_embed3__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/graphrag_local_retained__hotpotqa__qwen25-7b__n1000__gpu012_embed3__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "GraphRAG",
+      "dataset": "nq-rear",
+      "run_id": "graphrag_local_retained__nq-rear__qwen25-7b__n1000__gpu012_embed3__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/graphrag_local_retained__nq-rear__qwen25-7b__n1000__gpu012_embed3__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/graphrag_local_retained__nq-rear__qwen25-7b__n1000__gpu012_embed3__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "GraphRAG",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "graphrag_local_retained__graphrag-bench-medical__qwen25-7b__n1000__gpu012_embed3__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/graphrag_local_retained__graphrag-bench-medical__qwen25-7b__n1000__gpu012_embed3__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/graphrag_local_retained__graphrag-bench-medical__qwen25-7b__n1000__gpu012_embed3__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "GraphRAG",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "graphrag_local_retained__graphrag-bench-novel__qwen25-7b__n1000__gpu012_embed3__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/graphrag_local_retained__graphrag-bench-novel__qwen25-7b__n1000__gpu012_embed3__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/graphrag_local_retained__graphrag-bench-novel__qwen25-7b__n1000__gpu012_embed3__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "GraphRAG",
+      "dataset": "2wikimultihopqa",
+      "run_id": "graphrag_local_retained__2wikimultihopqa__qwen25-7b__n1000__gpu012_embed3__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/graphrag_local_retained__2wikimultihopqa__qwen25-7b__n1000__gpu012_embed3__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/graphrag_local_retained__2wikimultihopqa__qwen25-7b__n1000__gpu012_embed3__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "GraphRAG",
+      "dataset": "msrs-story",
+      "run_id": "graphrag_local_retained__msrs-story__qwen25-7b__n260__gpu012_embed3__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/graphrag_local_retained__msrs-story__qwen25-7b__n260__gpu012_embed3__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/graphrag_local_retained__msrs-story__qwen25-7b__n260__gpu012_embed3__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "GraphRAG",
+      "dataset": "locomo",
+      "run_id": "graphrag_local_retained__locomo__qwen25-7b__n1540__gpu012_embed3__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/graphrag_local_retained__locomo__qwen25-7b__n1540__gpu012_embed3__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/graphrag_local_retained__locomo__qwen25-7b__n1540__gpu012_embed3__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "GraphRAG",
+      "dataset": "mab-lme",
+      "run_id": "graphrag_local_retained__mab-lme__qwen25-7b__n300__gpu012_embed3__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/graphrag_local_retained__mab-lme__qwen25-7b__n300__gpu012_embed3__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/graphrag_local_retained__mab-lme__qwen25-7b__n300__gpu012_embed3__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "InstructRAG-ICL",
+      "dataset": "hotpotqa",
+      "run_id": "instructrag__hotpotqa__qwen25_7b__n1000__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/instructrag__hotpotqa__qwen25_7b__n1000__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/instructrag__hotpotqa__qwen25_7b__n1000__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "InstructRAG-ICL",
+      "dataset": "nq-rear",
+      "run_id": "instructrag__nq-rear__qwen25_7b__n1000__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/instructrag__nq-rear__qwen25_7b__n1000__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/instructrag__nq-rear__qwen25_7b__n1000__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "InstructRAG-ICL",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "instructrag__graphrag-bench-medical__qwen25_7b__n1000__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/instructrag__graphrag-bench-medical__qwen25_7b__n1000__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/instructrag__graphrag-bench-medical__qwen25_7b__n1000__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "InstructRAG-ICL",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "instructrag__graphrag-bench-novel__qwen25_7b__n1000__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/instructrag__graphrag-bench-novel__qwen25_7b__n1000__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/instructrag__graphrag-bench-novel__qwen25_7b__n1000__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "InstructRAG-ICL",
+      "dataset": "2wikimultihopqa",
+      "run_id": "instructrag__2wikimultihopqa__qwen25_7b__n1000__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/instructrag__2wikimultihopqa__qwen25_7b__n1000__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/instructrag__2wikimultihopqa__qwen25_7b__n1000__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "InstructRAG-ICL",
+      "dataset": "msrs-story",
+      "run_id": "instructrag__msrs-story__qwen25_7b__n260__suite_20260918",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/instructrag__msrs-story__qwen25_7b__n260__suite_20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/instructrag__msrs-story__qwen25_7b__n260__suite_20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "InstructRAG-ICL",
+      "dataset": "locomo",
+      "run_id": "instructrag__locomo__qwen25_7b__n1540__timestamp_loaders__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/instructrag__locomo__qwen25_7b__n1540__timestamp_loaders__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/instructrag__locomo__qwen25_7b__n1540__timestamp_loaders__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "InstructRAG-ICL",
+      "dataset": "mab-lme",
+      "run_id": "instructrag__mab-lme__qwen25_7b__n300__timestamp_loaders__20260921",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/instructrag__mab-lme__qwen25_7b__n300__timestamp_loaders__20260921.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/instructrag__mab-lme__qwen25_7b__n300__timestamp_loaders__20260921.json",
+      "parameters": {}
+    },
+    {
+      "method": "Search-R1",
+      "dataset": "hotpotqa",
+      "run_id": "search_r1__hotpotqa__qwen25-7b-it-v0.3__n1000__seed42__top3__20260919",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/search_r1__hotpotqa__qwen25-7b-it-v0.3__n1000__seed42__top3__20260919.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/search_r1__hotpotqa__qwen25-7b-it-v0.3__n1000__seed42__top3__20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/search_r1__hotpotqa__qwen25-7b-it-v0.3__n1000__seed42__top3__20260919.json",
+      "parameters": {
+        "top_k": 3,
+        "max_search_turns": 4,
+        "max_generation_tokens": 1024,
+        "max_context_tokens": 32768,
+        "max_observation_tokens": 500,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "Search-R1",
+      "dataset": "nq-rear",
+      "run_id": "search_r1__nq_rear__qwen25-7b-it-v0.3__n1000__seed42__top3__20260918",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/search_r1__nq_rear__qwen25-7b-it-v0.3__n1000__seed42__top3__20260918.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/search_r1__nq_rear__qwen25-7b-it-v0.3__n1000__seed42__top3__20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/search_r1__nq_rear__qwen25-7b-it-v0.3__n1000__seed42__top3__20260918.json",
+      "parameters": {
+        "top_k": 3,
+        "max_search_turns": 4,
+        "max_generation_tokens": 1024,
+        "max_context_tokens": 32768,
+        "max_observation_tokens": 500,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "Search-R1",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "search_r1__graphrag_bench_medical__qwen25-7b-it-v0.3__obs500__shared__n1000__seed42__top3__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/search_r1__graphrag_bench_medical__qwen25-7b-it-v0.3__obs500__shared__n1000__seed42__top3__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/search_r1__graphrag_bench_medical__qwen25-7b-it-v0.3__obs500__shared__n1000__seed42__top3__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/search_r1__graphrag_bench_medical__qwen25-7b-it-v0.3__obs500__shared__n1000__seed42__top3__20260920.json",
+      "parameters": {
+        "top_k": 3,
+        "max_search_turns": 4,
+        "max_generation_tokens": 1024,
+        "max_context_tokens": 32768,
+        "max_observation_tokens": 500,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "Search-R1",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "search_r1__graphrag_bench_novel__qwen25-7b-it-v0.3__obs500__shared__n1000__seed42__top3__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/search_r1__graphrag_bench_novel__qwen25-7b-it-v0.3__obs500__shared__n1000__seed42__top3__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/search_r1__graphrag_bench_novel__qwen25-7b-it-v0.3__obs500__shared__n1000__seed42__top3__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/search_r1__graphrag_bench_novel__qwen25-7b-it-v0.3__obs500__shared__n1000__seed42__top3__20260920.json",
+      "parameters": {
+        "top_k": 3,
+        "max_search_turns": 4,
+        "max_generation_tokens": 1024,
+        "max_context_tokens": 32768,
+        "max_observation_tokens": 500,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "Search-R1",
+      "dataset": "2wikimultihopqa",
+      "run_id": "search_r1__2wikimultihopqa-dev__qwen25-7b-it-v0.3__n1000__seed42__top3__20260918",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/search_r1__2wikimultihopqa-dev__qwen25-7b-it-v0.3__n1000__seed42__top3__20260918.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/search_r1__2wikimultihopqa-dev__qwen25-7b-it-v0.3__n1000__seed42__top3__20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/search_r1__2wikimultihopqa-dev__qwen25-7b-it-v0.3__n1000__seed42__top3__20260918.json",
+      "parameters": {
+        "top_k": 3,
+        "max_search_turns": 4,
+        "max_generation_tokens": 1024,
+        "max_context_tokens": 32768,
+        "max_observation_tokens": 500,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "Search-R1",
+      "dataset": "msrs-story",
+      "run_id": "search_r1__msrs_story__qwen25-7b-it-v0.3__gen2048__n260__seed42__top3__20260919",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/search_r1__msrs_story__qwen25-7b-it-v0.3__gen2048__n260__seed42__top3__20260919.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/search_r1__msrs_story__qwen25-7b-it-v0.3__gen2048__n260__seed42__top3__20260919.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/search_r1__msrs_story__qwen25-7b-it-v0.3__gen2048__n260__seed42__top3__20260919.json",
+      "parameters": {
+        "top_k": 3,
+        "max_search_turns": 4,
+        "max_generation_tokens": 2048,
+        "max_context_tokens": 32768,
+        "max_observation_tokens": 500,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "Search-R1",
+      "dataset": "locomo",
+      "run_id": "search_r1__locomo__qwen25-7b-it-v0.3__cat1-4__full__20260918-r2",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/search_r1__locomo__qwen25-7b-it-v0.3__cat1-4__full__20260918-r2.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/search_r1__locomo__qwen25-7b-it-v0.3__cat1-4__full__20260918-r2.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/search_r1__locomo__qwen25-7b-it-v0.3__cat1-4__full__20260918-r2.json",
+      "parameters": {}
+    },
+    {
+      "method": "Search-R1",
+      "dataset": "mab-lme",
+      "run_id": "search_r1__mab_lme__qwen25-7b-it-v0.3__n300__seed42__top3__20260918",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/search_r1__mab_lme__qwen25-7b-it-v0.3__n300__seed42__top3__20260918.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/search_r1__mab_lme__qwen25-7b-it-v0.3__n300__seed42__top3__20260918.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/search_r1__mab_lme__qwen25-7b-it-v0.3__n300__seed42__top3__20260918.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAT",
+      "dataset": "hotpotqa",
+      "run_id": "rat__hotpotqa__qwen25-7b-instruct__n1000__questionlocal_gpu7_multigpu__20260916",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rat__hotpotqa__qwen25-7b-instruct__n1000__questionlocal_gpu7_multigpu__20260916.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rat__hotpotqa__qwen25-7b-instruct__n1000__questionlocal_gpu7_multigpu__20260916.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAT",
+      "dataset": "nq-rear",
+      "run_id": "rat__nq-rear__shared7b_n1000__1789210270591579177",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/traces/rat__nq-rear__shared7b_n1000__1789210270591579177.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/metrics/rat__nq-rear__shared7b_n1000__1789210270591579177.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAT",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "rat__graphrag-bench-medical__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rat__graphrag-bench-medical__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rat__graphrag-bench-medical__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAT",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "rat__graphrag-bench-novel__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rat__graphrag-bench-novel__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rat__graphrag-bench-novel__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAT",
+      "dataset": "2wikimultihopqa",
+      "run_id": "rat__2wikimultihopqa__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rat__2wikimultihopqa__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rat__2wikimultihopqa__qwen25-7b-instruct__n1000__fresh_gpu7_multigpu__20260916.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAT",
+      "dataset": "msrs-story",
+      "run_id": "rat__msrs-story__shared7b_n260__1789239343086648115",
+      "config_path": null,
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/traces/rat__msrs-story__shared7b_n260__1789239343086648115.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena/runs/shared7b_20260912/metrics/rat__msrs-story__shared7b_n260__1789239343086648115.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAT",
+      "dataset": "locomo",
+      "run_id": "rat__locomo__qwen25-7b__ctx-ts-v1__20260917-single-gpu",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/rat__locomo__qwen25-7b__ctx-ts-v1__20260917-single-gpu.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rat__locomo__qwen25-7b__ctx-ts-v1__20260917-single-gpu.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rat__locomo__qwen25-7b__ctx-ts-v1__20260917-single-gpu.json",
+      "parameters": {}
+    },
+    {
+      "method": "RAT",
+      "dataset": "mab-lme",
+      "run_id": "rat__mab_lme__qwen25-7b__ctx-ts-v1__20260917-single-gpu",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/rat__mab_lme__qwen25-7b__ctx-ts-v1__20260917-single-gpu.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/rat__mab_lme__qwen25-7b__ctx-ts-v1__20260917-single-gpu.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/rat__mab_lme__qwen25-7b__ctx-ts-v1__20260917-single-gpu.json",
+      "parameters": {}
+    },
+    {
+      "method": "StepSearch",
+      "dataset": "hotpotqa",
+      "run_id": "stepsearch__hotpotqa__full__p8007__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/stepsearch__hotpotqa__full__p8007__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/stepsearch__hotpotqa__full__p8007__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/stepsearch__hotpotqa__full__p8007__20260920.json",
+      "parameters": {
+        "top_k": 3,
+        "max_turns": 5,
+        "max_generation_tokens": 800,
+        "max_observation_tokens": 800,
+        "max_context_tokens": 32768,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "StepSearch",
+      "dataset": "nq-rear",
+      "run_id": "stepsearch__nq_rear__full__p8007__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/stepsearch__nq_rear__full__p8007__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/stepsearch__nq_rear__full__p8007__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/stepsearch__nq_rear__full__p8007__20260920.json",
+      "parameters": {
+        "top_k": 3,
+        "max_turns": 5,
+        "max_generation_tokens": 800,
+        "max_observation_tokens": 800,
+        "max_context_tokens": 32768,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "StepSearch",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "stepsearch__graphrag_bench_medical__full__p8010__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/stepsearch__graphrag_bench_medical__full__p8010__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/stepsearch__graphrag_bench_medical__full__p8010__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/stepsearch__graphrag_bench_medical__full__p8010__20260920.json",
+      "parameters": {
+        "top_k": 3,
+        "max_turns": 5,
+        "max_generation_tokens": 800,
+        "max_observation_tokens": 800,
+        "max_context_tokens": 32768,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "StepSearch",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "stepsearch__graphrag_bench_novel__full__p8010__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/stepsearch__graphrag_bench_novel__full__p8010__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/stepsearch__graphrag_bench_novel__full__p8010__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/stepsearch__graphrag_bench_novel__full__p8010__20260920.json",
+      "parameters": {
+        "top_k": 3,
+        "max_turns": 5,
+        "max_generation_tokens": 800,
+        "max_observation_tokens": 800,
+        "max_context_tokens": 32768,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "StepSearch",
+      "dataset": "2wikimultihopqa",
+      "run_id": "stepsearch__2wikimultihopqa__full__p8007__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/stepsearch__2wikimultihopqa__full__p8007__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/stepsearch__2wikimultihopqa__full__p8007__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/stepsearch__2wikimultihopqa__full__p8007__20260920.json",
+      "parameters": {
+        "top_k": 3,
+        "max_turns": 5,
+        "max_generation_tokens": 800,
+        "max_observation_tokens": 800,
+        "max_context_tokens": 32768,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "StepSearch",
+      "dataset": "msrs-story",
+      "run_id": "stepsearch__msrs_story__full__p8010__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/stepsearch__msrs_story__full__p8010__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/stepsearch__msrs_story__full__p8010__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/stepsearch__msrs_story__full__p8010__20260920.json",
+      "parameters": {
+        "top_k": 3,
+        "max_turns": 5,
+        "max_generation_tokens": 2048,
+        "max_observation_tokens": 800,
+        "max_context_tokens": 32768,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "StepSearch",
+      "dataset": "locomo",
+      "run_id": "stepsearch__locomo__full__p8010__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/stepsearch__locomo__full__p8010__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/stepsearch__locomo__full__p8010__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/stepsearch__locomo__full__p8010__20260920.json",
+      "parameters": {}
+    },
+    {
+      "method": "StepSearch",
+      "dataset": "mab-lme",
+      "run_id": "stepsearch__mab_lme__qwen25-7b__full__p8010__20260920",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/stepsearch__mab_lme__qwen25-7b__full__p8010__20260920.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/stepsearch__mab_lme__qwen25-7b__full__p8010__20260920.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/stepsearch__mab_lme__qwen25-7b__full__p8010__20260920.json",
+      "parameters": {}
+    },
+    {
+      "method": "Mem0",
+      "dataset": "hotpotqa",
+      "run_id": "mem0_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": false,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0",
+      "dataset": "nq-rear",
+      "run_id": "mem0_docqa__nq_rear__qwen25-7b__full__8008__20260910",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_docqa__nq_rear__qwen25-7b__full__8008__20260910.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_docqa__nq_rear__qwen25-7b__full__8008__20260910.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_docqa__nq_rear__qwen25-7b__full__8008__20260910.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": false,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "mem0_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-0341",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-0341.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-0341.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-0341.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": false,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "mem0_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-0446",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-0446.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-0446.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-0446.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": false,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0",
+      "dataset": "2wikimultihopqa",
+      "run_id": "mem0_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1728",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1728.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1728.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1728.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": false,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0",
+      "dataset": "msrs-story",
+      "run_id": "mem0_docqa__msrs_story__qwen25-7b__longform__8006__20260914_gpu7",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_docqa__msrs_story__qwen25-7b__longform__8006__20260914_gpu7.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_docqa__msrs_story__qwen25-7b__longform__8006__20260914_gpu7.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_docqa__msrs_story__qwen25-7b__longform__8006__20260914_gpu7.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": false,
+        "answer_max_tokens": 1024,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0",
+      "dataset": "locomo",
+      "run_id": "mem0__locomo__qwen2.5-7b-instruct__seed42__top10__20260708-1132",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0__locomo__qwen2.5-7b-instruct__seed42__top10__20260708-1132.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0__locomo__qwen2.5-7b-instruct__seed42__top10__20260708-1132.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0__locomo__qwen2.5-7b-instruct__seed42__top10__20260708-1132.json",
+      "parameters": {}
+    },
+    {
+      "method": "Mem0",
+      "dataset": "mab-lme",
+      "run_id": "mem0__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1041",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1041.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1041.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1041.json",
+      "parameters": {}
+    },
+    {
+      "method": "Mem0_g",
+      "dataset": "hotpotqa",
+      "run_id": "mem0_g_docqa_neo4j__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_g_docqa_neo4j__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_g_docqa_neo4j__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_g_docqa_neo4j__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": true,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0_g",
+      "dataset": "nq-rear",
+      "run_id": "mem0_g_docqa__nq_rear__savegraph__8007",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_g_docqa__nq_rear__savegraph__8007.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_g_docqa__nq_rear__savegraph__8007.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_g_docqa__nq_rear__savegraph__8007.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": true,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0_g",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "mem0_g_docqa_neo4j__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-1559",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_g_docqa_neo4j__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-1559.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_g_docqa_neo4j__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-1559.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_g_docqa_neo4j__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260823-1559.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": true,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0_g",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "mem0_g_docqa_neo4j__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1625",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_g_docqa_neo4j__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1625.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_g_docqa_neo4j__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1625.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_g_docqa_neo4j__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1625.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": true,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0_g",
+      "dataset": "2wikimultihopqa",
+      "run_id": "mem0_g_docqa_neo4j__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1740",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_g_docqa_neo4j__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1740.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_g_docqa_neo4j__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1740.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_g_docqa_neo4j__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1740.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": true,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0_g",
+      "dataset": "msrs-story",
+      "run_id": "mem0_g_docqa__msrs_story__qwen25-7b-instruct__loadgraph__8010__4096__20260914",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_g_docqa__msrs_story__qwen25-7b-instruct__loadgraph__8010__4096__20260914.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_g_docqa__msrs_story__qwen25-7b-instruct__loadgraph__8010__4096__20260914.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_g_docqa__msrs_story__qwen25-7b-instruct__loadgraph__8010__4096__20260914.json",
+      "parameters": {
+        "top_k": 5,
+        "infer": true,
+        "enable_graph": true,
+        "answer_max_tokens": 1024,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "Mem0_g",
+      "dataset": "locomo",
+      "run_id": "mem0_g_neo4j__locomo__qwen2.5-7b-instruct__seed42__top10__20260810-1000",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_g_neo4j__locomo__qwen2.5-7b-instruct__seed42__top10__20260810-1000.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_g_neo4j__locomo__qwen2.5-7b-instruct__seed42__top10__20260810-1000.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_g_neo4j__locomo__qwen2.5-7b-instruct__seed42__top10__20260810-1000.json",
+      "parameters": {}
+    },
+    {
+      "method": "Mem0_g",
+      "dataset": "mab-lme",
+      "run_id": "mem0_g_neo4j__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260810-1000",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/mem0_g_neo4j__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260810-1000.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/mem0_g_neo4j__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260810-1000.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/mem0_g_neo4j__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260810-1000.json",
+      "parameters": {}
+    },
+    {
+      "method": "MemoChat",
+      "dataset": "hotpotqa",
+      "run_id": "memochat_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260819-1628",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memochat_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260819-1628.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memochat_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260819-1628.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memochat_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260819-1628.json",
+      "parameters": {
+        "top_k": 5,
+        "summary_trigger_chunks": 10,
+        "summary_word_threshold": 1024,
+        "keep_recent_chunks": 2,
+        "memory_llm_temperature": 0.2,
+        "summary_max_tokens": 512,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoChat",
+      "dataset": "nq-rear",
+      "run_id": "memochat_docqa__nq_rear__qwen25-7b__full__8009__20260909",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memochat_docqa__nq_rear__qwen25-7b__full__8009__20260909.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memochat_docqa__nq_rear__qwen25-7b__full__8009__20260909.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memochat_docqa__nq_rear__qwen25-7b__full__8009__20260909.json",
+      "parameters": {
+        "top_k": 5,
+        "summary_trigger_chunks": 10,
+        "summary_word_threshold": 1024,
+        "keep_recent_chunks": 2,
+        "memory_llm_temperature": 0.2,
+        "summary_max_tokens": 512,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoChat",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "memochat_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-2026",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memochat_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-2026.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memochat_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-2026.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memochat_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-2026.json",
+      "parameters": {
+        "top_k": 5,
+        "summary_trigger_chunks": 10,
+        "summary_word_threshold": 1024,
+        "keep_recent_chunks": 2,
+        "memory_llm_temperature": 0.2,
+        "summary_max_tokens": 512,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoChat",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "memochat_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-2151",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memochat_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-2151.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memochat_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-2151.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memochat_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-2151.json",
+      "parameters": {
+        "top_k": 5,
+        "summary_trigger_chunks": 10,
+        "summary_word_threshold": 1024,
+        "keep_recent_chunks": 2,
+        "memory_llm_temperature": 0.2,
+        "summary_max_tokens": 512,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoChat",
+      "dataset": "2wikimultihopqa",
+      "run_id": "memochat_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260821-0259",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memochat_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260821-0259.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memochat_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260821-0259.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memochat_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260821-0259.json",
+      "parameters": {
+        "top_k": 5,
+        "summary_trigger_chunks": 10,
+        "summary_word_threshold": 1024,
+        "keep_recent_chunks": 2,
+        "memory_llm_temperature": 0.2,
+        "summary_max_tokens": 512,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoChat",
+      "dataset": "msrs-story",
+      "run_id": "memochat_docqa__msrs_story__qwen25-7b__longform__8006__20260914",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memochat_docqa__msrs_story__qwen25-7b__longform__8006__20260914.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memochat_docqa__msrs_story__qwen25-7b__longform__8006__20260914.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memochat_docqa__msrs_story__qwen25-7b__longform__8006__20260914.json",
+      "parameters": {
+        "top_k": 5,
+        "summary_trigger_chunks": 10,
+        "summary_word_threshold": 1024,
+        "keep_recent_chunks": 2,
+        "memory_llm_temperature": 0.2,
+        "summary_max_tokens": 512,
+        "answer_max_tokens": 1024,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoChat",
+      "dataset": "locomo",
+      "run_id": "memochat__locomo__qwen2.5-7b-instruct__seed42__top10__20260720-1150",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memochat__locomo__qwen2.5-7b-instruct__seed42__top10__20260720-1150.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memochat__locomo__qwen2.5-7b-instruct__seed42__top10__20260720-1150.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memochat__locomo__qwen2.5-7b-instruct__seed42__top10__20260720-1150.json",
+      "parameters": {}
+    },
+    {
+      "method": "MemoChat",
+      "dataset": "mab-lme",
+      "run_id": "memochat__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1310",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memochat__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1310.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memochat__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1310.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memochat__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1310.json",
+      "parameters": {}
+    },
+    {
+      "method": "Zep",
+      "dataset": "hotpotqa",
+      "run_id": "zep_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260911-1600",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-hotpotqa-qwen25-7b-8006/logs/zep_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260911-1600.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-hotpotqa-qwen25-7b-8006/traces/zep_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260911-1600.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-hotpotqa-qwen25-7b-8006/metrics/zep_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260911-1600.json",
+      "parameters": {
+        "top_k": 5,
+        "context_edges_limit": 2,
+        "context_nodes_limit": 2,
+        "context_episodes_limit": 1,
+        "context_communities_limit": 0,
+        "skip_community": true,
+        "memory_llm_temperature": 0.0,
+        "extraction_input_budget_tokens": 28000,
+        "ingest_document_token_budget": 26000,
+        "answer_max_tokens": 128
+      }
+    },
+    {
+      "method": "Zep",
+      "dataset": "nq-rear",
+      "run_id": "zep_docqa__nq_rear__qwen2.5-7b-instruct__n1000__seed42__top5__20260913-0356",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-nq-rear-qwen25-7b-8006/logs/zep_docqa__nq_rear__qwen2.5-7b-instruct__n1000__seed42__top5__20260913-0356.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-nq-rear-qwen25-7b-8006/traces/zep_docqa__nq_rear__qwen2.5-7b-instruct__n1000__seed42__top5__20260913-0356.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-nq-rear-qwen25-7b-8006/metrics/zep_docqa__nq_rear__qwen2.5-7b-instruct__n1000__seed42__top5__20260913-0356.json",
+      "parameters": {
+        "top_k": 5,
+        "context_edges_limit": 2,
+        "context_nodes_limit": 2,
+        "context_episodes_limit": 1,
+        "context_communities_limit": 0,
+        "skip_community": true,
+        "memory_llm_temperature": 0.0,
+        "extraction_input_budget_tokens": 28000,
+        "ingest_document_token_budget": 26000,
+        "answer_max_tokens": 128
+      }
+    },
+    {
+      "method": "Zep",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "zep_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260912-0819",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-graphrag-bench-medical-qwen25-7b-20260912/logs/zep_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260912-0819.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-graphrag-bench-medical-qwen25-7b-20260912/traces/zep_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260912-0819.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-graphrag-bench-medical-qwen25-7b-20260912/metrics/zep_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260912-0819.json",
+      "parameters": {
+        "top_k": 5,
+        "context_edges_limit": 2,
+        "context_nodes_limit": 2,
+        "context_episodes_limit": 1,
+        "context_communities_limit": 0,
+        "skip_community": true,
+        "memory_llm_temperature": 0.0,
+        "extraction_input_budget_tokens": 28000,
+        "ingest_document_token_budget": 26000,
+        "answer_max_tokens": 128
+      }
+    },
+    {
+      "method": "Zep",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "zep_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260912-1158",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-graphrag-bench-novel-qwen25-7b-20260912/logs/zep_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260912-1158.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-graphrag-bench-novel-qwen25-7b-20260912/traces/zep_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260912-1158.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-graphrag-bench-novel-qwen25-7b-20260912/metrics/zep_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260912-1158.json",
+      "parameters": {
+        "top_k": 5,
+        "context_edges_limit": 2,
+        "context_nodes_limit": 2,
+        "context_episodes_limit": 1,
+        "context_communities_limit": 0,
+        "skip_community": true,
+        "memory_llm_temperature": 0.0,
+        "extraction_input_budget_tokens": 28000,
+        "ingest_document_token_budget": 26000,
+        "answer_max_tokens": 128
+      }
+    },
+    {
+      "method": "Zep",
+      "dataset": "2wikimultihopqa",
+      "run_id": "zep_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260911-1659",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-2wiki-qwen25-7b-8009/logs/zep_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260911-1659.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-2wiki-qwen25-7b-8009/traces/zep_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260911-1659.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-2wiki-qwen25-7b-8009/metrics/zep_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260911-1659.json",
+      "parameters": {
+        "top_k": 5,
+        "context_edges_limit": 2,
+        "context_nodes_limit": 2,
+        "context_episodes_limit": 1,
+        "context_communities_limit": 0,
+        "skip_community": true,
+        "memory_llm_temperature": 0.0,
+        "extraction_input_budget_tokens": 28000,
+        "ingest_document_token_budget": 26000,
+        "answer_max_tokens": 128
+      }
+    },
+    {
+      "method": "Zep",
+      "dataset": "msrs-story",
+      "run_id": "zep_docqa__msrs_story__qwen2.5-7b-instruct__n260__seed42__top5__20260914-1324",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-msrs-story-qwen25-7b-8011-longform/logs/zep_docqa__msrs_story__qwen2.5-7b-instruct__n260__seed42__top5__20260914-1324.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-msrs-story-qwen25-7b-8011-longform/traces/zep_docqa__msrs_story__qwen2.5-7b-instruct__n260__seed42__top5__20260914-1324.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/zep-msrs-story-qwen25-7b-8011-longform/metrics/zep_docqa__msrs_story__qwen2.5-7b-instruct__n260__seed42__top5__20260914-1324.json",
+      "parameters": {
+        "top_k": 5,
+        "context_edges_limit": 2,
+        "context_nodes_limit": 2,
+        "context_episodes_limit": 1,
+        "context_communities_limit": 0,
+        "skip_community": true,
+        "memory_llm_temperature": 0.0,
+        "extraction_input_budget_tokens": 28000,
+        "ingest_document_token_budget": 26000,
+        "answer_max_tokens": 1024
+      }
+    },
+    {
+      "method": "Zep",
+      "dataset": "locomo",
+      "run_id": "zep__locomo__qwen2.5-7b-instruct__seed42__top10__20260822-1717",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/zep__locomo__qwen2.5-7b-instruct__seed42__top10__20260822-1717.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/zep__locomo__qwen2.5-7b-instruct__seed42__top10__20260822-1717.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/zep__locomo__qwen2.5-7b-instruct__seed42__top10__20260822-1717.json",
+      "parameters": {
+        "top_k": 10,
+        "skip_community": true,
+        "memory_llm_temperature": 0.0,
+        "extraction_input_budget_tokens": 28000,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "Zep",
+      "dataset": "mab-lme",
+      "run_id": "zep__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260822-2350",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/zep__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260822-2350.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/zep__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260822-2350.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/zep__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260822-2350.json",
+      "parameters": {
+        "top_k": 10,
+        "skip_community": true,
+        "memory_llm_temperature": 0.0,
+        "extraction_input_budget_tokens": 28000,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemoryBank",
+      "dataset": "hotpotqa",
+      "run_id": "memorybank_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-0354",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memorybank_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-0354.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memorybank_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-0354.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memorybank_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-0354.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "summary_max_tokens": 400,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoryBank",
+      "dataset": "nq-rear",
+      "run_id": "memorybank_docqa__nq_rear__qwen25-7b__full__8009__20260909",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memorybank_docqa__nq_rear__qwen25-7b__full__8009__20260909.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memorybank_docqa__nq_rear__qwen25-7b__full__8009__20260909.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memorybank_docqa__nq_rear__qwen25-7b__full__8009__20260909.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "summary_max_tokens": 400,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoryBank",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "memorybank_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1630",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memorybank_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1630.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memorybank_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1630.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memorybank_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1630.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "summary_max_tokens": 400,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoryBank",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "memorybank_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1659",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memorybank_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1659.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memorybank_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1659.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memorybank_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260824-1659.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "summary_max_tokens": 400,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoryBank",
+      "dataset": "2wikimultihopqa",
+      "run_id": "memorybank_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260821-0323",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memorybank_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260821-0323.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memorybank_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260821-0323.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memorybank_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260821-0323.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "summary_max_tokens": 400,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoryBank",
+      "dataset": "msrs-story",
+      "run_id": "memorybank_docqa__msrs_story__qwen25-7b__longform__8009__20260914",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memorybank_docqa__msrs_story__qwen25-7b__longform__8009__20260914.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memorybank_docqa__msrs_story__qwen25-7b__longform__8009__20260914.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memorybank_docqa__msrs_story__qwen25-7b__longform__8009__20260914.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "summary_max_tokens": 400,
+        "answer_max_tokens": 1024,
+        "temperature": 0.0,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "MemoryBank",
+      "dataset": "locomo",
+      "run_id": "memorybank__locomo__qwen2.5-7b-instruct__seed42__top10__20260708-1814",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memorybank__locomo__qwen2.5-7b-instruct__seed42__top10__20260708-1814.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memorybank__locomo__qwen2.5-7b-instruct__seed42__top10__20260708-1814.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memorybank__locomo__qwen2.5-7b-instruct__seed42__top10__20260708-1814.json",
+      "parameters": {}
+    },
+    {
+      "method": "MemoryBank",
+      "dataset": "mab-lme",
+      "run_id": "memorybank__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1151",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memorybank__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1151.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memorybank__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1151.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memorybank__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260728-1151.json",
+      "parameters": {}
+    },
+    {
+      "method": "MemoryOS",
+      "dataset": "hotpotqa",
+      "run_id": "memoryos_docqa__hotpotqa__qwen25-7b__gpu0__20260921_8006",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memoryos_docqa__hotpotqa__qwen25-7b__gpu0__20260921_8006.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memoryos_docqa__hotpotqa__qwen25-7b__gpu0__20260921_8006.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memoryos_docqa__hotpotqa__qwen25-7b__gpu0__20260921_8006.json",
+      "parameters": {
+        "top_k": 5,
+        "short_term_capacity": 1,
+        "mid_term_capacity": 2000,
+        "queue_capacity": 10,
+        "session_top_k": 5,
+        "heat_threshold": 5.0,
+        "ingest_document_token_budget": 28000,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemoryOS",
+      "dataset": "nq-rear",
+      "run_id": "memoryos_docqa__nq_rear__qwen25-7b__gpu0__20260921_8012",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memoryos_docqa__nq_rear__qwen25-7b__gpu0__20260921_8012.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memoryos_docqa__nq_rear__qwen25-7b__gpu0__20260921_8012.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memoryos_docqa__nq_rear__qwen25-7b__gpu0__20260921_8012.json",
+      "parameters": {
+        "top_k": 5,
+        "short_term_capacity": 1,
+        "mid_term_capacity": 2000,
+        "queue_capacity": 10,
+        "session_top_k": 5,
+        "heat_threshold": 5.0,
+        "ingest_document_token_budget": 28000,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemoryOS",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "memoryos_docqa__graphrag_bench_medical__qwen25-7b__memoryin-aligned-gpu6__20260921_8012",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memoryos_docqa__graphrag_bench_medical__qwen25-7b__memoryin-aligned-gpu6__20260921_8012.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memoryos_docqa__graphrag_bench_medical__qwen25-7b__memoryin-aligned-gpu6__20260921_8012.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memoryos_docqa__graphrag_bench_medical__qwen25-7b__memoryin-aligned-gpu6__20260921_8012.json",
+      "parameters": {
+        "top_k": 5,
+        "short_term_capacity": 1,
+        "mid_term_capacity": 2000,
+        "queue_capacity": 10,
+        "session_top_k": 5,
+        "heat_threshold": 5.0,
+        "ingest_document_token_budget": 28000,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemoryOS",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "memoryos_docqa__graphrag_bench_novel__qwen25-7b__memoryin-aligned-gpu6__20260921_8012",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memoryos_docqa__graphrag_bench_novel__qwen25-7b__memoryin-aligned-gpu6__20260921_8012.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memoryos_docqa__graphrag_bench_novel__qwen25-7b__memoryin-aligned-gpu6__20260921_8012.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memoryos_docqa__graphrag_bench_novel__qwen25-7b__memoryin-aligned-gpu6__20260921_8012.json",
+      "parameters": {
+        "top_k": 5,
+        "short_term_capacity": 1,
+        "mid_term_capacity": 2000,
+        "queue_capacity": 10,
+        "session_top_k": 5,
+        "heat_threshold": 5.0,
+        "ingest_document_token_budget": 28000,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemoryOS",
+      "dataset": "2wikimultihopqa",
+      "run_id": "memoryos_docqa__2wikimultihopqa-dev__qwen25-7b__gpu0__20260921_8009",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memoryos_docqa__2wikimultihopqa-dev__qwen25-7b__gpu0__20260921_8009.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memoryos_docqa__2wikimultihopqa-dev__qwen25-7b__gpu0__20260921_8009.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memoryos_docqa__2wikimultihopqa-dev__qwen25-7b__gpu0__20260921_8009.json",
+      "parameters": {
+        "top_k": 5,
+        "short_term_capacity": 1,
+        "mid_term_capacity": 2000,
+        "queue_capacity": 10,
+        "session_top_k": 5,
+        "heat_threshold": 5.0,
+        "ingest_document_token_budget": 28000,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemoryOS",
+      "dataset": "msrs-story",
+      "run_id": "memoryos_docqa__msrs_story__qwen25-7b__memoryin-aligned-gpu0__20260921_8008",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memoryos_docqa__msrs_story__qwen25-7b__memoryin-aligned-gpu0__20260921_8008.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memoryos_docqa__msrs_story__qwen25-7b__memoryin-aligned-gpu0__20260921_8008.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memoryos_docqa__msrs_story__qwen25-7b__memoryin-aligned-gpu0__20260921_8008.json",
+      "parameters": {
+        "top_k": 5,
+        "short_term_capacity": 1,
+        "mid_term_capacity": 2000,
+        "queue_capacity": 10,
+        "session_top_k": 5,
+        "heat_threshold": 5.0,
+        "ingest_document_token_budget": 28000,
+        "answer_max_tokens": 1024,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemoryOS",
+      "dataset": "locomo",
+      "run_id": "memoryos__locomo__qwen25-7b__memoryin-aligned-gpu5__20260921_8006",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memoryos__locomo__qwen25-7b__memoryin-aligned-gpu5__20260921_8006.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memoryos__locomo__qwen25-7b__memoryin-aligned-gpu5__20260921_8006.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memoryos__locomo__qwen25-7b__memoryin-aligned-gpu5__20260921_8006.json",
+      "parameters": {}
+    },
+    {
+      "method": "MemoryOS",
+      "dataset": "mab-lme",
+      "run_id": "memoryos__mab_lme__qwen25-7b__memoryin-aligned-gpu4__20260921_8009",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memoryos__mab_lme__qwen25-7b__memoryin-aligned-gpu4__20260921_8009.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memoryos__mab_lme__qwen25-7b__memoryin-aligned-gpu4__20260921_8009.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memoryos__mab_lme__qwen25-7b__memoryin-aligned-gpu4__20260921_8009.json",
+      "parameters": {}
+    },
+    {
+      "method": "MemGPT",
+      "dataset": "hotpotqa",
+      "run_id": "letta_docqa__hotpotqa__qwen25-7b__llm8010__page2__serial__20260915",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/letta_docqa__hotpotqa__qwen25-7b__llm8010__page2__serial__20260915.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/letta_docqa__hotpotqa__qwen25-7b__llm8010__page2__serial__20260915.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/letta_docqa__hotpotqa__qwen25-7b__llm8010__page2__serial__20260915.json",
+      "parameters": {
+        "top_k": 5,
+        "answer_mode": "workflow",
+        "max_steps": 10,
+        "tool_return_max_chars": 2000,
+        "workflow_recall_enabled": false,
+        "workflow_fallback_enabled": true,
+        "workflow_curator_enabled": false,
+        "max_archival_tokens": 8192,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemGPT",
+      "dataset": "nq-rear",
+      "run_id": "letta_docqa__nq_rear__qwen25-7b__llm8012__page2__full__20260915",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/letta_docqa__nq_rear__qwen25-7b__llm8012__page2__full__20260915.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/letta_docqa__nq_rear__qwen25-7b__llm8012__page2__full__20260915.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/letta_docqa__nq_rear__qwen25-7b__llm8012__page2__full__20260915.json",
+      "parameters": {
+        "top_k": 5,
+        "answer_mode": "workflow",
+        "max_steps": 10,
+        "tool_return_max_chars": 2000,
+        "workflow_recall_enabled": false,
+        "workflow_fallback_enabled": true,
+        "workflow_curator_enabled": false,
+        "max_archival_tokens": 8192,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemGPT",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "letta_docqa__graphrag_medical__qwen25-7b__llm8006__page2__full__20260915",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/letta_docqa__graphrag_medical__qwen25-7b__llm8006__page2__full__20260915.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/letta_docqa__graphrag_medical__qwen25-7b__llm8006__page2__full__20260915.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/letta_docqa__graphrag_medical__qwen25-7b__llm8006__page2__full__20260915.json",
+      "parameters": {
+        "top_k": 5,
+        "answer_mode": "workflow",
+        "max_steps": 10,
+        "tool_return_max_chars": 2000,
+        "workflow_recall_enabled": false,
+        "workflow_fallback_enabled": true,
+        "workflow_curator_enabled": false,
+        "max_archival_tokens": 8192,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemGPT",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "letta_docqa__graphrag_novel__qwen25-7b__llm8006__page2__serial__20260915",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/letta_docqa__graphrag_novel__qwen25-7b__llm8006__page2__serial__20260915.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/letta_docqa__graphrag_novel__qwen25-7b__llm8006__page2__serial__20260915.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/letta_docqa__graphrag_novel__qwen25-7b__llm8006__page2__serial__20260915.json",
+      "parameters": {
+        "top_k": 5,
+        "answer_mode": "workflow",
+        "max_steps": 10,
+        "tool_return_max_chars": 2000,
+        "workflow_recall_enabled": false,
+        "workflow_fallback_enabled": true,
+        "workflow_curator_enabled": false,
+        "max_archival_tokens": 8192,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemGPT",
+      "dataset": "2wikimultihopqa",
+      "run_id": "letta_docqa__2wiki__qwen25-7b__llm8010__page2__full__20260915",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/letta_docqa__2wiki__qwen25-7b__llm8010__page2__full__20260915.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/letta_docqa__2wiki__qwen25-7b__llm8010__page2__full__20260915.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/letta_docqa__2wiki__qwen25-7b__llm8010__page2__full__20260915.json",
+      "parameters": {
+        "top_k": 5,
+        "answer_mode": "workflow",
+        "max_steps": 10,
+        "tool_return_max_chars": 2000,
+        "workflow_recall_enabled": false,
+        "workflow_fallback_enabled": true,
+        "workflow_curator_enabled": false,
+        "max_archival_tokens": 8192,
+        "answer_max_tokens": 128,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemGPT",
+      "dataset": "msrs-story",
+      "run_id": "letta_docqa__msrs_story__qwen25-7b__llm8011__page2__maxsteps10__full__20260915",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/letta_docqa__msrs_story__qwen25-7b__llm8011__page2__maxsteps10__full__20260915.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/letta_docqa__msrs_story__qwen25-7b__llm8011__page2__maxsteps10__full__20260915.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/letta_docqa__msrs_story__qwen25-7b__llm8011__page2__maxsteps10__full__20260915.json",
+      "parameters": {
+        "top_k": 5,
+        "answer_mode": "agent_loop",
+        "max_steps": 10,
+        "tool_return_max_chars": 2000,
+        "workflow_recall_enabled": false,
+        "workflow_fallback_enabled": true,
+        "workflow_curator_enabled": false,
+        "max_archival_tokens": 8192,
+        "answer_max_tokens": 1024,
+        "temperature": 0.0
+      }
+    },
+    {
+      "method": "MemGPT",
+      "dataset": "locomo",
+      "run_id": "memgpt_letta__locomo__qwen25-7b__llm8011__archival-agentic-qa-full__20260914",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memgpt_letta__locomo__qwen25-7b__llm8011__archival-agentic-qa-full__20260914.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memgpt_letta__locomo__qwen25-7b__llm8011__archival-agentic-qa-full__20260914.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memgpt_letta__locomo__qwen25-7b__llm8011__archival-agentic-qa-full__20260914.json",
+      "parameters": {}
+    },
+    {
+      "method": "MemGPT",
+      "dataset": "mab-lme",
+      "run_id": "memgpt_letta__mab-lme__qwen25-7b__llm8011__archival-agentic-qa-full__20260914",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/memgpt_letta__mab-lme__qwen25-7b__llm8011__archival-agentic-qa-full__20260914.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/memgpt_letta__mab-lme__qwen25-7b__llm8011__archival-agentic-qa-full__20260914.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/memgpt_letta__mab-lme__qwen25-7b__llm8011__archival-agentic-qa-full__20260914.json",
+      "parameters": {}
+    },
+    {
+      "method": "A-Mem",
+      "dataset": "hotpotqa",
+      "run_id": "amem_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/amem_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/amem_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/amem_docqa__hotpotqa__qwen2.5-7b-instruct__n1000__seed42__top5__20260818-1547.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "expand_linked_neighbors": true,
+        "max_linked_neighbors": 10,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "A-Mem",
+      "dataset": "nq-rear",
+      "run_id": "amem_docqa__nq_rear__qwen25-7b__full__8006__20260910",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/amem_docqa__nq_rear__qwen25-7b__full__8006__20260910.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/amem_docqa__nq_rear__qwen25-7b__full__8006__20260910.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/amem_docqa__nq_rear__qwen25-7b__full__8006__20260910.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "expand_linked_neighbors": true,
+        "max_linked_neighbors": 10,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "A-Mem",
+      "dataset": "graphrag-bench-medical",
+      "run_id": "amem_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260822-1759",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/amem_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260822-1759.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/amem_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260822-1759.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/amem_docqa__graphrag_bench_medical__qwen2.5-7b-instruct__n1000__seed42__top5__20260822-1759.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "expand_linked_neighbors": true,
+        "max_linked_neighbors": 10,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "A-Mem",
+      "dataset": "graphrag-bench-novel",
+      "run_id": "amem_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260822-2013",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/amem_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260822-2013.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/amem_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260822-2013.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/amem_docqa__graphrag_bench_novel__qwen2.5-7b-instruct__n1000__seed42__top5__20260822-2013.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "expand_linked_neighbors": true,
+        "max_linked_neighbors": 10,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "A-Mem",
+      "dataset": "2wikimultihopqa",
+      "run_id": "amem_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1728",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/amem_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1728.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/amem_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1728.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/amem_docqa__2wikimultihopqa-dev__qwen2.5-7b-instruct__n1000__seed42__top5__20260820-1728.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "answer_max_tokens": 128,
+        "temperature": 0.0,
+        "expand_linked_neighbors": true,
+        "max_linked_neighbors": 10,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "A-Mem",
+      "dataset": "msrs-story",
+      "run_id": "amem_docqa__msrs_story__qwen25-7b__longform__8006__20260914_gpu7",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/amem_docqa__msrs_story__qwen25-7b__longform__8006__20260914_gpu7.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/amem_docqa__msrs_story__qwen25-7b__longform__8006__20260914_gpu7.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/amem_docqa__msrs_story__qwen25-7b__longform__8006__20260914_gpu7.json",
+      "parameters": {
+        "top_k": 5,
+        "memory_llm_temperature": 0.7,
+        "answer_max_tokens": 1024,
+        "temperature": 0.0,
+        "expand_linked_neighbors": true,
+        "max_linked_neighbors": 10,
+        "ingest_document_token_budget": 28000
+      }
+    },
+    {
+      "method": "A-Mem",
+      "dataset": "locomo",
+      "run_id": "amem__locomo__qwen2.5-7b-instruct__seed42__top10__20260721-0411",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/amem__locomo__qwen2.5-7b-instruct__seed42__top10__20260721-0411.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/amem__locomo__qwen2.5-7b-instruct__seed42__top10__20260721-0411.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/amem__locomo__qwen2.5-7b-instruct__seed42__top10__20260721-0411.json",
+      "parameters": {}
+    },
+    {
+      "method": "A-Mem",
+      "dataset": "mab-lme",
+      "run_id": "amem__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260811-1123",
+      "config_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/logs/amem__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260811-1123.config.json",
+      "trace_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/traces/amem__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260811-1123.jsonl",
+      "metrics_path": "/raid5/zhiyangli/LLM-KnowledgeArena-Results/metrics/amem__mab_lme__qwen2.5-7b-instruct__seed42__top10__20260811-1123.json",
+      "parameters": {}
+    }
+  ]
+}

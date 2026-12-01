@@ -1,0 +1,22 @@
+name: amem_no_link_temporal_snapshot_load__mab_lme__qwen25-7b-instruct
+description: "Reuse A-MEM no-link and temporal sidecar snapshots for the MAB LongMemEval-S run."
+dataset_name: mab_lme
+method:
+  ref: configs/methods/amem_no_link_temporal.yaml
+  overrides:
+    direct_candidate_limit: 32
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/mab_lme/qwen25-7b-instruct-temporal
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8008/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

@@ -1,0 +1,24 @@
+name: memgpt_agentloop__locomo__qwen35-27b
+description: Paper-aligned MemGPT/Letta agent-loop run on LOCOMO with Qwen3.5-27B.
+method:
+  ref: configs/methods/memgpt_letta.yaml
+  overrides:
+    method_name: memgpt_letta
+    answer_mode: agent_loop
+    agent_type: memgpt_agent
+    memory_llm_model: /raid5/zhiyangli/model/Qwen3.5-27B
+    memory_llm_base_url: http://localhost:8013/v1
+    memory_embedding_base_url: http://localhost:7999/v1
+    request_timeout_s: 300.0
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen35-27b-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

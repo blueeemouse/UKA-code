@@ -1,0 +1,17 @@
+name: rat__mab_lme__llama3-70b-instruct
+description: RAT on the MemoryAgentBench LongMemEval-S subset using Meta-Llama-3-70B-Instruct.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/rat.yaml
+  overrides:
+    # Llama 3 70B-Instruct accepts 8192 tokens total. This is the complete
+    # final chat-request input budget after applying its chat template; retain
+    # 128 output tokens plus service margin.
+    final_answer_input_budget_tokens: 7500
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

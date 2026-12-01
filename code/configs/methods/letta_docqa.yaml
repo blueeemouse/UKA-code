@@ -1,0 +1,32 @@
+name: letta_docqa
+description: Letta workflow over per-question QA documents; one source document per archival passage.
+answer_stage: agent_loop
+class: ragbench.methods.memory.letta_document_qa:LettaDocumentQAMethod
+config_class: ragbench.methods.memory.letta_document_qa:LettaDocumentQAConfig
+config:
+  method_name: letta_docqa
+  letta_base_url: http://127.0.0.1:8284
+  letta_token:
+  top_k: 5
+  answer_mode: workflow
+  agent_type: memgpt_agent
+  max_steps: 10
+  delete_agent_on_finish: true
+  request_timeout_s: 120.0
+  tool_return_max_chars: 2000
+  archival_insert_sleep_s: 1.0
+  workflow_recall_enabled: false
+  workflow_fallback_enabled: true
+  workflow_curator_enabled: false
+  answer_request_input_budget_tokens: 32000
+  max_archival_tokens: 8192
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_base_url: http://localhost:8008/v1
+  memory_llm_endpoint_type: openai
+  memory_llm_context_window: 32768
+  memory_embedding_model: all-MiniLM-L6-v2
+  memory_embedding_base_url: http://localhost:7995/v1
+  memory_embedding_endpoint_type: openai
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0

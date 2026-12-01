@@ -1,0 +1,15 @@
+name: mem0_docqa__msrs_story__qwen25-7b-instruct
+description: Mem0 document-QA on MSRS-Story.
+method:
+  ref: configs/methods/mem0_docqa.yaml
+  overrides:
+    answer_max_tokens: 1024
+dataset:
+  ref: configs/datasets/msrs_story.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: msrs_story
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

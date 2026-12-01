@@ -1,0 +1,16 @@
+name: mem0_rerank_truncate__locomo__qwen25-7b__snapshot-load__8008
+description: Direct Mem0 dense top-6 per speaker control for LoCoMo; reuse the existing Mem0 rerank snapshots.
+method:
+  ref: configs/methods/mem0_rerank_truncate.yaml
+  overrides:
+    state_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/mem0_rerank_snapshots/locomo/qwen25-7b-instruct
+dataset: {ref: configs/datasets/locomo.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8008/v1}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 6}
+seed: 42
+include_categories: [1, 2, 3, 4]
+dataset_name: locomo
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

@@ -1,0 +1,27 @@
+name: memoryos
+description: MemoryOS memory method with short/mid/long-term state and heat-driven updates.
+class: ragbench.methods.memory.memoryos:MemoryOSMemoryMethod
+config:
+  top_k: 10
+  method_name: memoryos
+  short_term_capacity: 1
+  mid_term_capacity: 2000
+  retention_policy: lfu
+  queue_capacity: 10
+  session_top_k: 5
+  topic_similarity_threshold: 0.6
+  heat_threshold: 5.0
+  summary_chars: 384
+  keyword_limit: 16
+  segment_threshold: 0.1
+  page_threshold: 0.1
+  knowledge_threshold: 0.1
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8000/v1
+  memory_llm_max_tokens: 512
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  answer_max_tokens: 128
+  temperature: 0.0
+  append_current_time: false
+  show_ingest_progress: true

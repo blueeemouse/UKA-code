@@ -1,0 +1,25 @@
+name: memochat_memoryin
+description: MemoChat Memory-in style variant with one topic memory evidence block per selected topic.
+class: ragbench.methods.memory.memochat_memoryin:MemoChatMemoryInStyleMethod
+config:
+  method_name: memochat_memoryin
+  top_k: 10
+  summary_trigger_chunks: 10
+  summary_word_threshold: 1024
+  keep_recent_chunks: 2
+  max_topics_per_window: 3
+  fallback_summary_chars: 320
+  fallback_keyword_limit: 16
+  fallback_topic_top_k: 4
+  recent_top_k: 2
+  dialogs_per_topic: 2
+  tokenizer_encoding: cl100k_base
+  memory_context_window: 32768
+  memory_llm_temperature: 0.2
+  summary_max_tokens: 512
+  retrieval_max_tokens: 32
+  use_llm_topic_segmentation: true
+  use_llm_topic_selection: true
+  answer_max_tokens: 128
+  temperature: 0.0
+  show_ingest_progress: true

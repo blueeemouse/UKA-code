@@ -1,0 +1,27 @@
+name: memory_r2
+description: Memory-R2 LoGo-GRPO-trained external-memory manager (ahmedehabb/Memory-R2).
+class: ragbench.methods.memory.memory_r2:MemoryR2MemoryMethod
+config_class: ragbench.methods.memory.memory_r2:MemoryR2Config
+config:
+  method_name: memory_r2
+  manager_model: /raid5/lhz/models/Memory-R2
+  manager_base_url: http://localhost:8008/v1
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_device: cuda
+  chunk_turns: 0
+  candidate_per_fact_top_k: 5
+  candidate_top_k: 20
+  operation_similarity_threshold: 0.1
+  operation_candidate_scope: same_speaker
+  memory_dir: ""
+  memory_snapshot_mode: "off"
+  memory_snapshot_dir: ""
+  top_k: 10
+  retrieval_similarity_threshold: 0.0
+  extraction_max_tokens: 2048
+  operation_max_tokens: 1024
+  answer_max_tokens: 128
+  answer_prompt_profile: memory_benchmark
+  temperature: 0.0
+  show_ingest_progress: true
+  context_window_tokens: 32768

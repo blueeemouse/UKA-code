@@ -1,0 +1,20 @@
+name: mem0__longmemeval-sample__qwen25-14b-instruct
+description: Mem0 run on compact sampled LongMemEval_S using local Qwen2.5-14B-Instruct vLLM and local embedding.
+method:
+  ref: configs/methods/mem0_14b.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8008/v1
+dataset:
+  ref: configs/datasets/longmemeval_sample.yaml
+dataset_name: longmemeval-sample100
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8008/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

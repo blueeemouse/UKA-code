@@ -1,0 +1,11 @@
+name: qwen35-27b-vllm
+description: Local vLLM serving Qwen3.5-27B on port 8013.
+client: ragbench.llm.local_vllm:LocalVLLMClient
+config:
+  model: qwen35-27b
+  base_url: http://localhost:8013/v1
+  api_key: EMPTY
+  timeout: 300.0
+  extra_body:
+    chat_template_kwargs:
+      enable_thinking: false

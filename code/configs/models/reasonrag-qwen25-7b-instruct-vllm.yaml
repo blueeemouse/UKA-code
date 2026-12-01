@@ -1,0 +1,9 @@
+name: reasonrag-qwen25-7b-instruct-vllm
+description: Official ReasonRAG Qwen2.5-7B-Instruct full DPO checkpoint.
+client: ragbench.llm.local_vllm:LocalVLLMClient
+config:
+  model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct-ReasonRAG
+  base_url: http://localhost:8000/v1
+  api_key: EMPTY
+  timeout: 120.0
+  endpoint: chat

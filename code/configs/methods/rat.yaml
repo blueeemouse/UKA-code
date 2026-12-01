@@ -1,0 +1,15 @@
+name: rat
+description: Retrieval-Augmented Thoughts adapted for sample-local memory evidence.
+class: ragbench.methods.process.rat:RAT
+config:
+  method_name: rat
+  top_k: 10
+  chunk_mode: paragraph
+  max_steps: 4
+  draft_tokens: 384
+  query_tokens: 64
+  revise_tokens: 512
+  answer_max_tokens: 128
+  final_answer_input_budget_tokens: null
+  temperature: 0.0
+  draft_temperature: 0.2

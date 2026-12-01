@@ -1,0 +1,10 @@
+name: react
+description: ReAct agent over sample-local evidence pool using lexical Search/Lookup/Finish tool loop.
+class: ragbench.methods.agentic.react:ReActRAG
+config:
+  method_name: react
+  max_steps: 6
+  max_tokens_per_step: 128
+  answer_max_tokens: 128
+  temperature: 0.0
+  observation_chars: 900

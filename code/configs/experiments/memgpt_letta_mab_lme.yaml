@@ -1,0 +1,26 @@
+name: letta_retrieval__mab_lme__qwen25-7b-instruct
+description: >-
+  Letta-as-memory (Memory-in style) retrieval mode on the MemoryAgentBench
+  LongMemEval-S subset. Not a MemGPT reproduction; see
+  docs/method_notes/memgpt_letta_alignment_review.md. Historical run ids under
+  `memgpt_letta__mab_lme__...` refer to the same behaviour before the Tier 0
+  identity split.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/letta_retrieval.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8005/v1
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8005/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+include_categories: null
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

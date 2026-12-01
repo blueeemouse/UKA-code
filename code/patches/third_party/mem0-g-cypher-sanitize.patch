@@ -1,0 +1,64 @@
+diff --git a/mem0/memory/graph_memory.py b/mem0/memory/graph_memory.py
+index 2dabc239..2e17683e 100644
+--- a/mem0/memory/graph_memory.py
++++ b/mem0/memory/graph_memory.py
+@@ -422,7 +422,7 @@ class MemoryGraph:
+             # See: https://github.com/mem0ai/mem0/issues/4187
+             cypher = f"""
+             MATCH (n {self.node_label} {{{source_props_str}}})
+-            -[r:{relationship}]->
++            -[r:`{relationship}`]->
+             (m {self.node_label} {{{dest_props_str}}})
+             WHERE r.valid IS NULL OR r.valid = true
+             SET r.valid = false, r.invalidated_at = datetime()
+@@ -490,7 +490,7 @@ class MemoryGraph:
+                 WITH source, destination
+                 CALL db.create.setNodeVectorProperty(destination, 'embedding', $destination_embedding)
+                 WITH source, destination
+-                MERGE (source)-[r:{relationship}]->(destination)
++                MERGE (source)-[r:`{relationship}`]->(destination)
+                 ON CREATE SET
+                     r.created_at = timestamp(),
+                     r.updated_at = timestamp(),
+@@ -539,7 +539,7 @@ class MemoryGraph:
+                 WITH source, destination
+                 CALL db.create.setNodeVectorProperty(source, 'embedding', $source_embedding)
+                 WITH source, destination
+-                MERGE (source)-[r:{relationship}]->(destination)
++                MERGE (source)-[r:`{relationship}`]->(destination)
+                 ON CREATE SET
+                     r.created_at = timestamp(),
+                     r.updated_at = timestamp(),
+@@ -573,7 +573,7 @@ class MemoryGraph:
+                 MATCH (destination)
+                 WHERE elementId(destination) = $destination_id
+                 SET destination.mentions = coalesce(destination.mentions, 0) + 1
+-                MERGE (source)-[r:{relationship}]->(destination)
++                MERGE (source)-[r:`{relationship}`]->(destination)
+                 ON CREATE SET
+                     r.created_at = timestamp(),
+                     r.updated_at = timestamp(),
+@@ -627,7 +627,7 @@ class MemoryGraph:
+                 WITH source, destination
+                 CALL db.create.setNodeVectorProperty(destination, 'embedding', $dest_embedding)
+                 WITH source, destination
+-                MERGE (source)-[r:{relationship}]->(destination)
++                MERGE (source)-[r:`{relationship}`]->(destination)
+                 ON CREATE SET
+                     r.created_at = timestamp(),
+                     r.updated_at = timestamp(),
+diff --git a/mem0/memory/utils.py b/mem0/memory/utils.py
+index e55cf86f..210821a1 100644
+--- a/mem0/memory/utils.py
++++ b/mem0/memory/utils.py
+@@ -256,7 +256,10 @@ def sanitize_relationship_for_cypher(relationship) -> str:
+         "}": "_rbrace_",
+         "<": "_langle_",
+         ">": "_rangle_",
++        "–": "_",
++        "—": "_",
+         "-": "_",
++        ":": "_",
+     }
+ 
+     # Apply replacements and clean up

@@ -1,0 +1,34 @@
+Generate a NEW academic overview figure for a unified external knowledge framework, using the attached GraphRAG overview as a STRONG VISUAL STYLE AND COMPOSITION REFERENCE, not as content to copy. The previous polished rounded-card infographic look is expressly rejected by the user. This must look like the reference: a dense, manually assembled PowerPoint / Illustrator computer-science survey diagram, big flat colored fields, BLACK BOLD LABELS, chunky directional arrows, actual drawn graphs and document stacks, not a grid of UI cards.
+
+Style MATCH requirements:
+- Wide landscape approximately 2.2:1, paper-white exterior, no huge title, almost no outside margins.
+- Large uninterrupted muted light-blue left/center background region and warm pale-yellow right region; muted sage-green lower horizontal inset; selective muted purple frames for algorithms/control, like the reference.
+- Thick dark node-and-edge strokes; graph nodes with pastel fills and one coral-red highlighted seed. Compact tree and stacked document symbols drawn with the same stroke weight.
+- Heavy black sans serif typography (Arial Black / bold Arial), fewer words, some bold italic annotation boxes.
+- Broad block arrows in medium blue with navy outlines for data flow. Purple arrows for Agent feedback. Restrained small dark offset arrow shadows ONLY like PowerPoint, absolutely no gradients, diffuse glow, glass effects, pastel UI cards, repeated equal-sized tiles, or corporate-dashboard aesthetic.
+- Simple mixed illustrative icons: documents, dialogue bubbles, fact tuples, linked notes, magnifying glass, memory stack, generic LLM chip. NO company logos.
+- The composition should feel like the supplied reference figure, with diagrams occupying most of the canvas and labels surrounding those diagrams. Do NOT use an equal-card pipeline, and DO NOT reproduce the previous generated image.
+
+Scientific content and layout:
+Use ONLY the English labels listed below, avoiding long sentences or footer takeaways.
+The large left and central light-blue area is labeled at top left "External Knowledge".
+Far left: a small vertical source cluster, document pages and dialogue bubbles, label "Documents / Dialogue / Tools". A broad blue arrow points right to a small cluster of three records, labeled "K1: Construction", with tiny labels "Raw", "Semantic", "Structured". Make these concrete icons, not cards.
+Center-left: a LARGE combined knowledge illustration labeled "K1: Organization": several independent document chunks, a small branching summary tree, and a larger entity / memory graph, connected visually as alternative organizations, not an obligatory transformation chain. Small labels by the illustrations "Chunks", "Tree", "Graph / Linked Memory". The graph is visually dominant, as in the reference, but all three are clearly visible. Highlight one graph seed node coral-red.
+Directly beneath these knowledge structures, within the blue field, a sage-green horizontal area labeled "K2: Memory Maintenance". Use one compact memory-stack illustration and four concise labels "Merge", "Update", "Version", "Forget". A green two-arrow loop links this area ONLY with the stored knowledge structures above, labeled "Persistent updates". This is persistent maintenance, not a query-time answer-writing loop.
+
+Center: broad blue arrow from stored structures toward a visibly smaller selected collection: a small subgraph PLUS two relevant document slips, labeled "R: Retrieval". Above that arrow a purple-outlined compact annotation reads "Sparse / Dense / Structure-aware". Between the original knowledge structures and this retrieval area, a small query icon labeled "Q: Query" feeds a blue arrow into retrieval, with nearby short italic annotation "Rewrite / Decompose".
+The retrieved mini-subgraph and snippets point right through a broad blue arrow to a short funnel and a selected evidence sheet, labeled "E: Evidence" with short annotation "Rerank / Filter / Fuse". Evidence must be visually distinguishable from storage and retrieval.
+The rightmost ~22 percent is a pale-yellow column separated by a dark line, like the reference. Show evidence flowing into this column to a prompt/document symbol "Context", then downward through a broad yellow arrow to a generic chip labeled "LLM", then another broad yellow arrow to an answer sheet labeled "G: Generation". No model brands, no robot mascots.
+
+Along the lower CENTER, a long lavender/purple outlined band separate from the sage Memory area, labeled "Agent Control". It may extend below retrieval/evidence toward the generation panel but should not cover the storage diagram. Inside it only "Plan / Feedback / Stop".
+Draw a purple arrow FROM generation back DOWN into Agent Control, then a purple arrow FROM Agent Control back UP into Q: Query. Clearly indicate arrowheads. This is the query-time feedback loop. Do NOT connect generation to memory maintenance.
+Add one tiny label by the arrow from stored knowledge to retrieval: "Read-only snapshot". This makes persistence distinct from query-time control without an explanatory paragraph.
+
+Make the whole image fit in one coherent compact panoramic diagram with at most two horizontal tiers, not multiple panels of cards. Labels crisp, correct spelling, strong visual hierarchy, minimal prose. Use actual structural drawings and connected flow rather than filling boxes with lists. The reference image is for its hand-built academic visual language and color zoning; this new figure must explain the user's broader framework, not just GraphRAG.
+
+FINAL CORRECTION:
+Make a minimal precise correction to this figure; preserve its current reference-like PowerPoint academic drawing style, heavy black labels, panoramic layout, colored fields, all icons, and every existing label. Do not redesign it or turn it into cards.
+1. Correct the PURPLE feedback path at bottom right: it must START with a plain line (NO arrowhead pointing up) at the bottom of the G: Generation output, go down, turn left, and end with a SINGLE left-pointing arrowhead entering Agent Control. It is generation -> Agent Control, never Agent Control -> generation. Keep the other purple upward arrow Agent Control -> Q: Query exactly as is.
+2. Add one clear small BLUE right-pointing connector arrow from the K1: Construction records area to the K1: Organization illustrations, located in the gap between them without overlapping any icon or label.
+3. In the sage-green maintenance region, change just the label "Merge" to two stacked short lines "Merge /" and "Resolve", under its existing linked-node icon. Keep the labels Update, Version, Forget and their positions. This includes conflict resolution without adding a new panel.
+Everything else unchanged.

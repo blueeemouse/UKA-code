@@ -1,0 +1,19 @@
+name: memoryos_i10_recency_locomo_pilot
+description: Small I10 paired pilot using recency retention at mid-term capacity.
+dataset_name: locomo
+method:
+  ref: configs/methods/memoryos_i10_recency.yaml
+  overrides:
+    mid_term_capacity: 1
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: results/i10_locomo_pilot

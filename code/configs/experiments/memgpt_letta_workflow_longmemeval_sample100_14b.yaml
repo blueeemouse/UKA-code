@@ -1,0 +1,20 @@
+name: memgpt_letta_wf__longmemeval-100__qwen25-14b-instruct
+description: MemGPT/Letta workflow mode on LongMemEval 100-sample subset.
+method:
+  ref: configs/methods/memgpt_letta_14b.yaml
+  overrides:
+    answer_mode: workflow
+    method_name: memgpt_letta_wf
+dataset:
+  ref: configs/datasets/longmemeval_sample.yaml
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+dataset_name: longmemeval-sample100
+metrics: []
+seed: 42
+include_categories: null
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

@@ -1,0 +1,25 @@
+# Direct runtime packages observed in main's adaptiverag environment.
+# Python: 3.8.20
+# RAPTOR source: parthsarthi03/raptor at 7da1d48a7e1d7dec61a63c9d9aae84e2dfaa5767
+# The torch wheel is hosted on the PyTorch CUDA 11.7 index.
+--extra-index-url https://download.pytorch.org/whl/cu117
+
+numpy==1.24.4
+scipy==1.10.1
+scikit-learn==1.3.2
+umap-learn==0.5.5
+tiktoken==0.7.0
+sentence-transformers==3.2.1
+torch==1.13.1+cu117
+transformers==4.46.3
+openai==2.2.0
+tenacity==9.0.0
+PyYAML==6.0.3
+tqdm==4.67.3
+pandas==2.0.3
+numba==0.58.1
+llvmlite==0.41.1
+tokenizers==0.20.3
+safetensors==0.5.3
+joblib==1.4.2
+threadpoolctl==3.5.0

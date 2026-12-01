@@ -1,0 +1,20 @@
+name: zep_docqa__hotpotqa__qwen25-7b
+description: Zep/Graphiti HotpotQA with Qwen2.5-7B and shared MiniLM embeddings.
+method:
+  ref: configs/methods/zep_docqa.yaml
+  overrides:
+    memory_llm_base_url: http://127.0.0.1:8006/v1
+    memory_embedding_base_url: http://127.0.0.1:8014/v1
+    neo4j_uri: bolt://127.0.0.1:7725
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://127.0.0.1:8006/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results
+name: zep_docqa

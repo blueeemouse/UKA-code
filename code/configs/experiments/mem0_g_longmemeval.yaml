@@ -1,0 +1,19 @@
+name: mem0_g__longmemeval__qwen25-7b-instruct
+description: Mem0G run on LongMemEval using local Qwen2.5-7B-Instruct vLLM and local embedding with Kuzu graph memory.
+method:
+  ref: configs/methods/mem0_g.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8004/v1
+dataset:
+  ref: configs/datasets/longmemeval.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8004/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

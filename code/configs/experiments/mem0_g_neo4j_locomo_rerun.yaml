@@ -1,0 +1,18 @@
+name: mem0_g_neo4j__locomo__qwen25-7b-instruct-rerun
+description: Post-resilience-fix Mem0G Neo4j rerun on LOCOMO with Qwen2.5-7B-Instruct.
+method:
+  ref: configs/methods/mem0_g_neo4j.yaml
+  overrides:
+    method_name: mem0_g_neo4j
+    memory_llm_base_url: http://localhost:8007/v1
+    neo4j_url: bolt://localhost:7693
+dataset: {ref: configs/datasets/locomo.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8007/v1}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

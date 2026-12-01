@@ -1,0 +1,23 @@
+name: amem_no_link_temporal_per_query_snapshot_load__mab_lme__qwen25-7b-instruct
+description: "amem_no_link_temporal_per_query evaluation on mab_lme using existing temporal snapshots."
+method:
+  ref: configs/methods/amem_no_link_temporal_per_query.yaml
+  overrides:
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/mab_lme/qwen25-7b-instruct-temporal
+    direct_candidate_limit: 10
+    candidate_counts_path: /raid5/zhiyangli/LLM-KnowledgeArena-Results/metadata/amem_context_counts_mab_lme.json
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8008/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+seed: 42
+metrics: []
+dataset_name: mab_lme
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

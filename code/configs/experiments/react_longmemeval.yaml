@@ -1,0 +1,14 @@
+name: react__longmemeval__qwen25-7b-instruct
+description: Full ReAct run on LongMemEval using local Qwen2.5-7B-Instruct vLLM.
+dataset_name: longmemeval
+method:
+  ref: configs/methods/react.yaml
+dataset:
+  ref: configs/datasets/longmemeval.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8005/v1
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

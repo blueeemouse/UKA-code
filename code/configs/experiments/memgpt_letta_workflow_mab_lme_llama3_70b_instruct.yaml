@@ -1,0 +1,25 @@
+name: memgpt_letta_wf__mab_lme__llama3-70b-instruct
+description: MemGPT/Letta Memory-in workflow on MAB LongMemEval-S using Meta-Llama-3-70B-Instruct.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/memgpt_letta.yaml
+  overrides:
+    method_name: memgpt_letta_wf
+    agent_name_prefix: memgpt_letta_wf
+    answer_mode: workflow
+    archival_insert_sleep_s: 1.0
+    letta_base_url: http://127.0.0.1:8284
+    memory_llm_model: /raid5/zhiyangli/model/Meta-Llama-3-70B-Instruct
+    memory_llm_base_url: http://localhost:8010/v1
+    memory_llm_context_window: 8192
+    memory_embedding_base_url: http://localhost:7999/v1
+    # Complete Llama chat request input budget, after the chat template.
+    answer_request_input_budget_tokens: 7500
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+include_categories: null
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

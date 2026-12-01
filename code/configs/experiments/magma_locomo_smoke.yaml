@@ -1,0 +1,17 @@
+name: magma__locomo__smoke
+description: Three-turn LoCoMo smoke for MAGMA runtime validation.
+method:
+  ref: configs/methods/magma.yaml
+  overrides:
+    memory_snapshot_mode: save
+    memory_snapshot_dir: /tmp/magma-other-bench-smokes/snapshots/locomo
+dataset: {ref: configs/datasets/locomo_magma_smoke.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8010/v1
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+output_dir: /tmp/magma-other-bench-smokes

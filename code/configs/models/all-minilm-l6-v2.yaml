@@ -1,0 +1,7 @@
+name: all-minilm-l6-v2
+description: SentenceTransformer all-MiniLM-L6-v2 local embedding model.
+class: ragbench.retrievers.dense:DenseRetriever
+config:
+  model_name_or_path: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  normalize: true
+  batch_size: 32

@@ -1,0 +1,9 @@
+name: stepsearch-qwen25-7b-instruct-vllm
+description: Official StepSearch Qwen2.5-7B-Instruct checkpoint.
+client: ragbench.llm.local_vllm:LocalVLLMClient
+config:
+  model: /raid5/zhiyangli/model/StepSearch-7B-Instruct
+  base_url: http://localhost:8000/v1
+  api_key: EMPTY
+  timeout: 120.0
+  endpoint: completions

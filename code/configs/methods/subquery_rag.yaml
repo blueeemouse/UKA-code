@@ -1,0 +1,10 @@
+name: subquery_rag
+description: SubQuery Decomposition RAG baseline for memory benchmarks. Decompose query into sub-questions, retrieve per sub-query, merge, and generate.
+class: ragbench.methods.process.subquery_rag:SubQueryRAG
+config:
+  method_name: subquery_rag
+  top_k: 10
+  rerank_top_k: 10
+  chunk_mode: paragraph
+  max_tokens: 128
+  temperature: 0.0

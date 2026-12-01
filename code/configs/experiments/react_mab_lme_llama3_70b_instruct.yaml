@@ -1,0 +1,9 @@
+name: react__mab_lme__llama3-70b-instruct
+description: ReAct on the MemoryAgentBench LongMemEval-S subset using Meta-Llama-3-70B-Instruct.
+dataset_name: mab_lme
+method: {ref: configs/methods/react.yaml}
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

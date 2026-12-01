@@ -1,0 +1,39 @@
+name: memgpt_agentloop__nq_rear__qwen25-7b
+description: Paper-aligned MemGPT/Letta agent-loop run on NQ-REAR.
+method:
+  ref: configs/methods/letta_docqa.yaml
+  overrides:
+    method_name: memgpt_letta
+    letta_base_url: http://127.0.0.1:8288
+    memory_llm_base_url: http://localhost:8012/v1
+    memory_embedding_base_url: http://localhost:8021/v1
+    answer_mode: agent_loop
+    agent_type: memgpt_agent
+    additional_tools:
+      - archival_memory_search
+    system_prompt_mode: memgpt_paper
+    core_memory_blocks: true
+    agent_loop_user_prefix: >-
+      Search archival memory before replying when the answer depends on the
+      context. Do not modify memory during QA. Use only the retrieved archival
+      context to answer. If the answer is a named entity, date, number, or
+      short phrase, reply with that span only (no extra words, no full
+      sentences). If the context is insufficient, answer with your best guess
+      based on the context.
+    agent_loop_reconstruct_retrieval: true
+    max_steps: 30
+    ingestion_mode: archival_prefill
+    ingestion_granularity: chunk
+    ingestion_chunk_tokens: 2048
+    archival_insert_sleep_s: 0.0
+dataset:
+  ref: configs/datasets/nq_rear.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8012/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: nq_rear
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

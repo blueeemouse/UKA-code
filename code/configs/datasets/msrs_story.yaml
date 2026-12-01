@@ -1,0 +1,13 @@
+name: msrs_story
+description: MSRS-Story shared chapter corpus with multi-source long-form summaries.
+config:
+  loader: msrs_story
+  root: /raid5/zhiyangli/benchmark/MSRS/data
+  split: test
+  n_samples: null
+  corpus_scope: shared
+  # MSRS-Story uses long-form answers. The prompt wording is selected by the
+  # document-QA runner's code-level profile; the generation budget is data-level
+  # configuration so experiments can override it without changing the runner.
+  answer_prompt_profile: msrs_story_long_form
+  answer_max_tokens: 1024

@@ -1,0 +1,18 @@
+name: search_r1__mab_lme__qwen25-7b-it-v0.3-grpo__obs2048
+description: Search-R1 v0.3 MAB-LME observation-length diagnostic with a 2048-token observation budget.
+method:
+  ref: configs/methods/search_r1.yaml
+  overrides:
+    # Diagnostic only; the main MAB-LME result remains max_observation_tokens=500.
+    max_observation_tokens: 2048
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/search-r1-qwen25-7b-it-v0.3-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 3
+seed: 42
+dataset_name: mab_lme
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

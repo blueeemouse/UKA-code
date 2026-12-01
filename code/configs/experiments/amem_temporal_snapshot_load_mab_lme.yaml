@@ -1,0 +1,21 @@
+name: amem_temporal_snapshot_load__mab_lme__qwen25-7b-instruct
+description: "Evaluate baseline A-MEM plus temporal annotations using the existing MAB-LME temporal snapshots."
+dataset_name: mab_lme
+method:
+  ref: configs/methods/amem_temporal.yaml
+  overrides:
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/mab_lme/qwen25-7b-instruct-temporal
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8008/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

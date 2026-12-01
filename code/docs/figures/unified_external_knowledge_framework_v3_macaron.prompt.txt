@@ -1,0 +1,13 @@
+Edit the provided academic diagram ONLY to lighten its colors to a soft pastel macaron palette. Preserve the exact composition, aspect ratio, every label and its spelling, every icon, arrows and their directions, font sizes, black text and dark outlines. Do not rearrange or remove anything. Keep the hand-assembled scientific PowerPoint illustration style; do not turn it into UI cards.
+Color replacements:
+- Main light-blue field -> very pale powder blue (#EAF4FA).
+- Right yellow field -> pale vanilla cream (#FFF5DA).
+- Green maintenance region -> pale pistachio/mint (#E4F0DF), with subdued sage border.
+- Purple boxes and Agent Control band -> pale lavender (#EEE5F7), medium muted lavender borders.
+- Blue arrows -> soft cornflower/periwinkle blue (#A8CBE5), with darker blue outlines.
+- Purple feedback arrows -> soft lilac (#C8ADE5), with deeper purple outlines retaining clear arrowheads.
+- Yellow arrows -> soft butter yellow (#F8DFA0).
+- Green persistent-update arrow -> light sage (#BDD9AC).
+- Graph node fills -> light peach, pale mint, baby blue, lilac and butter yellow, keeping every dark connecting edge.
+- Highlighted seed halos -> soft coral pink, still recognizable.
+Remove the heavy dark offset shadows from arrows and any saturated gradients. Use uniform flat fills. Keep BLACK LETTERING sharp and high-contrast, not faded gray. Canvas white outside the figure. The final result should be noticeably lighter, airy, low saturation, but identical in structure and wording.

@@ -1,0 +1,20 @@
+name: memorybank_forgetting
+description: Isolated MemoryBank Ebbinghaus-forgetting variant for I11; baseline MemoryBank source is unchanged.
+class: ragbench.methods.memory.memorybank_forgetting:MemoryBankForgettingMemoryMethod
+config:
+  top_k: 10
+  method_name: memorybank_forgetting
+  memory_llm_provider: vllm
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8000/v1
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0
+  enable_forgetting: true
+  initial_forget_ratio: 0.10
+  lifetime_forget_ratio: 0.30
+  max_forget_ratio_per_query: 0.01
+  min_active_docs: 10
+  query_interval_days: 1.0

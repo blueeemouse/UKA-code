@@ -1,0 +1,20 @@
+name: reasonrag__docqa__msrs_story__qwen25-7b-instruct-dpo
+description: ReasonRAG DPO policy on MSRS-Story with unified MiniLM retrieval and long-form answers.
+method:
+  ref: configs/methods/reasonrag.yaml
+  overrides:
+    max_generation_tokens: 2048
+    answer_max_tokens: 2048
+    answer_prompt_profile: long_form
+    truncate_answer_at_period: false
+dataset:
+  ref: configs/datasets/msrs_story.yaml
+llm:
+  ref: configs/models/reasonrag-qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 3
+seed: 42
+dataset_name: msrs_story
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

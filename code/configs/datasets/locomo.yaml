@@ -1,0 +1,6 @@
+name: locomo
+description: LOCOMO memory benchmark loaded from raw JSON.
+loader: ragbench.data.loaders.locomo:load_locomo
+config:
+  path: /raid5/zhiyangli/benchmark/locomo/data/locomo10.json
+  n_samples: null

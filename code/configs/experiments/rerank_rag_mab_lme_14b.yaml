@@ -1,0 +1,11 @@
+name: rerank_rag__mab_lme__qwen25-14b-instruct
+dataset_name: mab_lme
+method: {ref: configs/methods/rerank_rag.yaml}
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/qwen25-14b-instruct-vllm.yaml, overrides: {base_url: http://localhost:8006/v1}}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {retrieve_top_k: 20, rerank_top_k: 10}
+reranker: {model_name_or_path: /raid5/zhiyangli/model/bge-reranker-v2-m3, device: cuda:0}
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

@@ -1,0 +1,24 @@
+name: amem_i01_raw_key
+description: "A-MEM I01: retain full notes and links, but embed only note.content for retrieval keys."
+class: ragbench.methods.memory.amem_no_link_read:AMemRawKeyMethod
+config_class: ragbench.methods.memory.amem_no_link_read:AMemRawKeyConfig
+config:
+  top_k: 10
+  retriever_type: dense
+  method_name: amem_i01_raw_key
+  source_path: third_party/a-mem
+  memory_llm_backend: openai
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8000/v1
+  memory_llm_temperature: 0.7
+  memory_llm_max_tokens: 2000
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  answer_max_tokens: 128
+  temperature: 0.0
+  reset_on_init: true
+  expand_linked_neighbors: true
+  max_linked_neighbors: 10
+  suppress_amem_stdout: true
+  memory_snapshot_mode: "off"
+  memory_snapshot_dir: null

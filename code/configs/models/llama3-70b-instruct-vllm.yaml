@@ -1,0 +1,8 @@
+name: llama3-70b-instruct-vllm
+description: Local vLLM serving Meta-Llama-3-70B-Instruct on port 8010.
+client: ragbench.llm.local_vllm:LocalVLLMClient
+config:
+  model: /raid5/zhiyangli/model/Meta-Llama-3-70B-Instruct
+  base_url: http://localhost:8010/v1
+  api_key: EMPTY
+  timeout: 300.0

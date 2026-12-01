@@ -1,0 +1,27 @@
+name: zep_i04_no_entity_summary
+description: "I04 Zep reader ablation: keep retrieved facts and episodes, remove entity summaries."
+config:
+  method_name: zep_no_entity_summary
+  top_k: 10
+  reader_fact_edge_limit: 5
+  reader_episode_limit: null
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8007/v1
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_base_url: http://localhost:7999/v1
+  memory_embedding_api_key: EMPTY
+  memory_embedding_dim: 384
+  falkordb_embedded: false
+  neo4j_enabled: true
+  neo4j_uri: bolt://localhost:7687
+  neo4j_user: neo4j
+  neo4j_password: neo4jneo4j
+  neo4j_database: neo4j
+  reset_on_init: false
+  use_bulk: true
+  skip_community: true
+  memory_llm_temperature: 0.0
+  extraction_input_budget_tokens: null
+  answer_max_tokens: 128
+  temperature: 0.0

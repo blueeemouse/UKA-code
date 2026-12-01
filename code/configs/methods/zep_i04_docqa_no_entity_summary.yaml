@@ -1,0 +1,26 @@
+name: zep_i04_docqa_no_entity_summary
+description: "I04 Zep Document-QA reader ablation: keep facts and episodes, remove entity summaries."
+config:
+  method_name: zep_docqa_no_entity_summary
+  top_k: 5
+  context_edges_limit: 2
+  context_nodes_limit: 2
+  context_episodes_limit: 1
+  context_communities_limit: 0
+  skip_community: true
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_base_url: http://127.0.0.1:8006/v1
+  memory_llm_temperature: 0.0
+  memory_llm_max_tokens: 2048
+  extraction_input_budget_tokens: 28000
+  ingest_document_token_budget: 26000
+  ingest_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_base_url: http://127.0.0.1:8014/v1
+  memory_embedding_dim: 384
+  neo4j_enabled: true
+  neo4j_uri: bolt://127.0.0.1:7725
+  neo4j_user: neo4j
+  neo4j_password: neo4jneo4j
+  neo4j_database: neo4j
+  answer_max_tokens: 128

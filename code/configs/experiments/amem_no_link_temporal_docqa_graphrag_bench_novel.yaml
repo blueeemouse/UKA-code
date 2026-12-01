@@ -1,0 +1,17 @@
+name: amem_no_link_temporal_docqa__graphrag_bench_novel__qwen25-7b-instruct
+description: "A-MEM no-link temporal DocQA on GraphRAG-Bench novel."
+method:
+  ref: configs/methods/amem_no_link_temporal_docqa.yaml
+  overrides:
+    direct_candidate_limit: 21
+    memory_snapshot_mode: "save"
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/graphrag_bench_novel/qwen25-7b-instruct-temporal-docqa
+dataset:
+  ref: configs/datasets/graphrag_bench_novel.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: graphrag_bench_novel
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

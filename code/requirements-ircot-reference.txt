@@ -1,0 +1,4 @@
+# Install into .reference_deps with the existing graphrag Python environment.
+# That environment supplies spaCy 3.8, nltk, tokenizers, jinja2, requests and OpenAI client.
+rapidfuzz==3.14.6
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl

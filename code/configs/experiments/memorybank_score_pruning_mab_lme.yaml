@@ -1,0 +1,19 @@
+name: memorybank_score_pruning__mab_lme__qwen25-7b-instruct
+description: Score-distribution-aware MemoryBank on the MemoryAgentBench LongMemEval-S subset.
+method:
+  ref: configs/methods/memorybank_score_pruning.yaml
+  overrides:
+    top_k: 10
+    raw_top_k: 10
+    min_evidence_k: 1
+    max_evidence_k: 10
+    selection_method: cumulative
+    cumulative_mass: 0.85
+    score_temperature: 0.05
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/qwen25-7b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

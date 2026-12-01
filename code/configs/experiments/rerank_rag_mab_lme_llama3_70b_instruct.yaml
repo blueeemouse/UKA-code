@@ -1,0 +1,14 @@
+name: rerank_rag__mab_lme__llama3-70b-instruct
+description: Rerank RAG on the MemoryAgentBench LongMemEval-S subset using Meta-Llama-3-70B-Instruct.
+dataset_name: mab_lme
+method: {ref: configs/methods/rerank_rag.yaml}
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {retrieve_top_k: 20, rerank_top_k: 10}
+reranker:
+  model_name_or_path: /raid5/zhiyangli/model/bge-reranker-v2-m3
+  device: cpu
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

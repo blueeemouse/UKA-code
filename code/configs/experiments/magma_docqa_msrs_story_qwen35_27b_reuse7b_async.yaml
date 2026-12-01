@@ -1,0 +1,16 @@
+name: magma_docqa__msrs_story__qwen35-27b__reuse-7b-async
+description: MAGMA MSRS-Story with Qwen3.5-27B answers and reused async Qwen2.5-7B memory snapshot.
+dataset_name: msrs_story
+method:
+  ref: configs/methods/magma_docqa.yaml
+  overrides:
+    enable_async: true
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/magma_snapshots/enable_async_20261030/msrs_story
+    memory_llm_model: /raid5/zhiyangli/model/Qwen3.5-27B
+    memory_llm_base_url: http://localhost:8013/v1
+dataset: {ref: configs/datasets/msrs_story.yaml}
+llm: {ref: configs/models/qwen35-27b-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

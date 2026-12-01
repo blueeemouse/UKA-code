@@ -1,0 +1,25 @@
+name: raptor_i03_source_read
+description: "RAPTOR I03: reuse collapsed hits, then replace summary evidence with ranked descendant leaves."
+class: ragbench.methods.structure.raptor:RAPTORSourceRead
+config_class: ragbench.methods.structure.raptor:RAPTORSourceReadConfig
+config:
+  method_name: raptor_i03_source_read
+  source_path: vendor/raptor
+  numba_cache_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/raptor_cache/numba
+  tiktoken_cache_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/raptor_cache/tiktoken
+  tree_cache_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/raptor_cache/trees
+  cache_namespace: null
+  rebuild_trees: false
+  hf_home: /raid5/zhiyangli/model/huggingface-cache
+  top_k: 0
+  retrieval_max_tokens: 2000
+  tree_top_k: 5
+  answer_max_tokens: 128
+  summary_max_tokens: 100
+  tree_max_tokens: 100
+  tree_num_layers: 5
+  tree_threshold: 0.5
+  collapse_tree: true
+  leaf_only: false
+  temperature: 0.0
+  preselect_top_docs: null

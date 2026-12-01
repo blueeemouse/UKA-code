@@ -1,0 +1,9 @@
+name: search-r1-qwen25-7b-it-v0.3-vllm
+description: Search-R1 v0.3 Qwen2.5-7B-Instruct GRPO checkpoint.
+client: ragbench.llm.local_vllm:LocalVLLMClient
+config:
+  model: /raid5/zhiyangli/model/SearchR1-nq_hotpotqa_train-qwen2.5-7b-it-em-grpo-v0.3
+  base_url: http://localhost:8000/v1
+  api_key: EMPTY
+  timeout: 120.0
+  endpoint: completions

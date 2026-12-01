@@ -1,0 +1,22 @@
+name: zep__mab_lme__llama3-70b-instruct
+description: Zep (Graphiti) on MAB LongMemEval-S using Meta-Llama-3-70B-Instruct and isolated Neo4j.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/zep.yaml
+  overrides:
+    memory_llm_model: /raid5/zhiyangli/model/Meta-Llama-3-70B-Instruct
+    memory_llm_base_url: http://localhost:8010/v1
+    # Graphiti's default 16K completion reservation is incompatible with the
+    # Llama service's 8K total context window.
+    memory_llm_max_tokens: 1024
+    # Main Graphiti extraction input only. Preserve each current turn verbatim;
+    # trim oldest previous-message context so 1024 completion tokens still fit.
+    extraction_input_budget_tokens: 7000
+    memory_embedding_base_url: http://localhost:7999/v1
+    neo4j_uri: bolt://localhost:7691
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+metrics: []
+seed: 42
+include_categories: null
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

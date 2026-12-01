@@ -1,0 +1,22 @@
+name: search_r1__docqa__msrs_story__qwen25-7b-it-v0.3-grpo__obs2048
+description: Search-R1 v0.3 MSRS-Story observation-length diagnostic with a 2048-token observation budget.
+method:
+  ref: configs/methods/search_r1.yaml
+  overrides:
+    # Keep the MSRS long-form integrated generation budget.
+    max_generation_tokens: 2048
+    # MSRS long-form answer; retain Search-R1 search and answer tags.
+    prompt_template: >
+      Answer the given question. You must conduct reasoning inside <think> and </think> first every time you get new information. After reasoning, if you find you lack some knowledge, you can call a search engine by <search> query </search> and it will return the top searched results between <information> and </information>. You can search as many times as your want. If you find no further external knowledge needed, provide a complete answer inside <answer> and </answer>. Include the relevant details and relationships needed to answer the question; do not omit important context merely to be brief. Question: {question}
+    # Diagnostic only: expose more of each retrieved chapter observation.
+    # The main Search-R1 result remains the official-aligned 500-token setting.
+    max_observation_tokens: 2048
+dataset:
+  ref: configs/datasets/msrs_story.yaml
+llm:
+  ref: configs/models/search-r1-qwen25-7b-it-v0.3-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: msrs_story
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

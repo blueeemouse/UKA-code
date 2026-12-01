@@ -1,0 +1,26 @@
+diff --git a/raptor/cluster_tree_builder.py b/raptor/cluster_tree_builder.py
+index c41e22a..992840a 100644
+--- a/raptor/cluster_tree_builder.py
++++ b/raptor/cluster_tree_builder.py
+@@ -17,7 +17,7 @@ logging.basicConfig(format="%(asctime)s - %(message)s", level=logging.INFO)
+ class ClusterTreeConfig(TreeBuilderConfig):
+     def __init__(
+         self,
+-        reduction_dimension=10,
++        reduction_dimension=2,
+         clustering_algorithm=RAPTOR_Clustering,  # Default to RAPTOR clustering
+         clustering_params={},  # Pass additional params as a dict
+         *args,
+diff --git a/raptor/cluster_utils.py b/raptor/cluster_utils.py
+index 9b87384..1e351e1 100644
+--- a/raptor/cluster_utils.py
++++ b/raptor/cluster_utils.py
+@@ -27,7 +27,9 @@ def global_cluster_embeddings(
+     metric: str = "cosine",
+ ) -> np.ndarray:
+     if n_neighbors is None:
+-        n_neighbors = int((len(embeddings) - 1) ** 0.5)
++        # UMAP requires n_neighbors > 1. The original heuristic evaluates to
++        # one when a RAPTOR layer contains exactly four nodes.
++        n_neighbors = max(2, int((len(embeddings) - 1) ** 0.5))
+     reduced_embeddings = umap.UMAP(

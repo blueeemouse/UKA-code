@@ -1,0 +1,12 @@
+name: zep__locomo__qwen25-7b-instruct
+description: Zep (Graphiti) run on LOCOMO using local Qwen2.5-7B-Instruct vLLM and local embedding.
+method:
+  ref: configs/methods/zep.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

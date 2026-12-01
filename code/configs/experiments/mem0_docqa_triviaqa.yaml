@@ -1,0 +1,13 @@
+name: mem0_docqa__triviaqa__qwen25-7b-instruct
+description: Mem0 document-QA variant on TriviaQA's per-question search-result corpus.
+method:
+  ref: configs/methods/mem0_docqa.yaml
+dataset:
+  ref: configs/datasets/triviaqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: triviaqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

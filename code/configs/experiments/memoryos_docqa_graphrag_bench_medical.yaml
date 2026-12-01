@@ -1,0 +1,9 @@
+name: memoryos_docqa__graphrag_bench_medical__qwen25-7b-instruct
+description: MemoryOS document-QA adapter on the GraphRAG-Bench medical subset.
+method: {ref: configs/methods/memoryos_docqa.yaml}
+dataset: {ref: configs/datasets/graphrag_bench_medical.yaml}
+llm: {ref: configs/models/qwen25-7b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: graphrag_bench_medical
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

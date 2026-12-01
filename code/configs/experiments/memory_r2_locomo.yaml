@@ -1,0 +1,15 @@
+name: memory_r2__locomo__memory-r2-7b
+description: Memory-R2 manager uses port 8006; the separately trained answer agent uses port 8015 on LoCoMo.
+method:
+  ref: configs/methods/memory_r2.yaml
+  overrides:
+    memory_snapshot_mode: save
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/cache/memory-r2/locomo
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/memory-r2-vllm.yaml
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

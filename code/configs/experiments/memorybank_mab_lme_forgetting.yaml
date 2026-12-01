@@ -1,0 +1,20 @@
+name: memorybank_forgetting__mab_lme__qwen25-7b-instruct
+description: Isolated bounded-permanent MemoryBank-forgetting variant on MAB-LME; run with scripts/run_memorybank_forgetting_mab_lme.py.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/memorybank_forgetting.yaml
+  overrides:
+    memory_llm_base_url: http://localhost:8010/v1
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8010/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

@@ -1,0 +1,19 @@
+name: subquery_rag__longmemeval-sample100__qwen25-14b-instruct
+description: Sampled 100-question LongMemEval run for SubQuery RAG using local Qwen2.5-14B-Instruct vLLM and local embedding.
+dataset_name: longmemeval-sample100
+method:
+  ref: configs/methods/subquery_rag.yaml
+dataset:
+  ref: configs/datasets/longmemeval_sample.yaml
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8008/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+  rerank_top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

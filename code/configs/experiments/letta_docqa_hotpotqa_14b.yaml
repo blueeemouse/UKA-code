@@ -1,0 +1,21 @@
+name: letta_docqa__hotpotqa__qwen25-14b-instruct
+description: Letta workflow Document-QA on HotpotQA with Qwen2.5-14B-Instruct.
+method:
+  ref: configs/methods/letta_docqa.yaml
+  overrides:
+    letta_base_url: http://127.0.0.1:8285
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-14B-Instruct
+    memory_llm_base_url: http://localhost:8007/v1
+    memory_embedding_base_url: http://localhost:8011/v1
+    memory_llm_context_window: 32768
+    answer_request_input_budget_tokens: 32000
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8007/v1}
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

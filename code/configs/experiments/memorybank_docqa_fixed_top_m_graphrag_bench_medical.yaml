@@ -1,0 +1,17 @@
+name: memorybank_docqa_fixed_top_m__graphrag_bench_medical__qwen25-7b-instruct
+description: Fixed top-4 evidence budget, rounded MB-SR mean selected evidence (3.84).
+method:
+  ref: configs/methods/memorybank_docqa_fixed_top_m.yaml
+  overrides:
+    fixed_evidence_k: 4
+    top_k: 5
+    raw_top_k: 5
+    max_evidence_k: 5
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/artifacts/memorybank_score_pruning/graphrag_bench_medical
+dataset: {ref: configs/datasets/graphrag_bench_medical.yaml}
+llm: {ref: configs/models/qwen25-7b-instruct-vllm.yaml}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+seed: 42
+dataset_name: graphrag_bench_medical
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

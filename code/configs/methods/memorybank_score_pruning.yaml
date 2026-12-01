@@ -1,0 +1,25 @@
+name: memorybank_score_pruning
+description: MemoryBank with training-free, score-distribution-aware evidence pruning before answer generation.
+class: ragbench.methods.memory.memorybank_score_pruning:MemoryBankScorePruningMemoryMethod
+config_class: ragbench.methods.memory.memorybank_score_pruning:MemoryBankScorePruningConfig
+config:
+  # top_k is the raw candidate pool.  The selector controls how many are sent.
+  top_k: 10
+  method_name: memorybank_score_pruning
+  raw_top_k: 10
+  min_evidence_k: 1
+  max_evidence_k: 10
+  selection_method: cumulative
+  cumulative_mass: 0.85
+  score_temperature: 0.05
+  memory_snapshot_mode: "off"
+  memory_snapshot_dir: null
+  memory_llm_provider: vllm
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8000/v1
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0
+  enable_forgetting: false

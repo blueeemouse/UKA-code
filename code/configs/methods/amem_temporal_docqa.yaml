@@ -1,0 +1,32 @@
+name: amem_temporal_docqa
+description: "Baseline A-MEM document QA with Zep-style temporal annotations and linked-neighbor retrieval."
+class: ragbench.methods.memory.amem_temporal:AMemTemporalDocumentQAMethod
+config_class: ragbench.methods.memory.amem_temporal:AMemTemporalDocumentQAConfig
+config:
+  # Match the established A-MEM DocQA baseline protocol.
+  top_k: 5
+  retriever_type: dense
+  method_name: amem_temporal_docqa
+  source_path: third_party/a-mem
+  memory_llm_backend: openai
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8000/v1
+  memory_llm_temperature: 0.7
+  memory_llm_max_tokens: 2000
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  answer_max_tokens: 128
+  temperature: 0.0
+  answer_input_budget_tokens: 28000
+  answer_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  reset_on_init: true
+  expand_linked_neighbors: true
+  max_linked_neighbors: 10
+  suppress_amem_stdout: true
+  ingest_document_token_budget: 28000
+  ingest_tokenizer_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  temporal_extraction_enabled: true
+  temporal_extraction_max_tokens: 256
+  temporal_extraction_retries: 1
+  memory_snapshot_mode: "load"
+  memory_snapshot_dir: null

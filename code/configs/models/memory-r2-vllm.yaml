@@ -1,0 +1,8 @@
+name: memory-r2-answer-agent-vllm
+description: Local vLLM serving the released Memory-R2 answer-agent checkpoint on port 8009.
+client: ragbench.llm.local_vllm:LocalVLLMClient
+config:
+  model: /raid5/lhz/models/Memory-R2-answer-agent
+  base_url: http://localhost:8009/v1
+  api_key: EMPTY
+  timeout: 120.0

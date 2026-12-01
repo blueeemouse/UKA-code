@@ -1,0 +1,14 @@
+name: memochat_memoryin__longmemeval__qwen25-7b-instruct
+description: MemoChat Memory-in style run on LongMemEval using local Qwen2.5-7B-Instruct.
+dataset_name: longmemeval
+method:
+  ref: configs/methods/memochat_memoryin.yaml
+dataset:
+  ref: configs/datasets/longmemeval.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

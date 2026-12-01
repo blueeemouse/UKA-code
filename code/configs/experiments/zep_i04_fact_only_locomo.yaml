@@ -1,0 +1,18 @@
+name: zep_i04_fact_only__locomo__qwen25-7b-instruct
+description: I04 Zep Fact-Only on LoCoMo; run with a fixed baseline graph state.
+method:
+  ref: configs/methods/zep_i04_fact_only.yaml
+  overrides:
+    # Match the active Qwen2.5-7B LoCoMo graph service.  Formal I04 runs must
+    # pass --load-graph-state and thereby reuse, rather than mutate, this graph.
+    neo4j_uri: bolt://localhost:7742
+    neo4j_database: neo4j
+    memory_embedding_base_url: http://localhost:7994/v1
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

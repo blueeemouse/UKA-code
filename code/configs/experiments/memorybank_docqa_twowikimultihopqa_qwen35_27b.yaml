@@ -1,0 +1,19 @@
+name: memorybank_docqa__2wikimultihopqa-dev__qwen35-27b
+description: MemoryBank DocQA on 2WikiMultihopQA dev using Qwen3.5-27B.
+method:
+  ref: configs/methods/memorybank_docqa.yaml
+  overrides:
+    memory_llm_model: qwen35-27b
+    memory_llm_base_url: http://localhost:8013/v1
+    memory_llm_extra_body:
+      chat_template_kwargs:
+        enable_thinking: false
+dataset:
+  ref: configs/datasets/twowikimultihopqa.yaml
+llm:
+  ref: configs/models/qwen35-27b-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: 2wikimultihopqa-dev
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

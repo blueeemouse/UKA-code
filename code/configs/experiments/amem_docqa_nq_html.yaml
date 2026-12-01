@@ -1,0 +1,13 @@
+name: amem_docqa__nq_html__qwen25-7b-instruct
+description: A-MEM document-QA configuration for main-aligned NQ-HTML.
+method:
+  ref: configs/methods/amem_docqa.yaml
+dataset:
+  ref: configs/datasets/nq_html.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: nq_html
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

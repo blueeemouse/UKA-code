@@ -1,0 +1,13 @@
+name: memoryos_docqa__frames_localwiki__qwen25-7b-instruct
+description: MemoryOS document-QA variant on the 172 fully cached FRAMES local-wiki questions.
+method:
+  ref: configs/methods/memoryos_docqa.yaml
+dataset:
+  ref: configs/datasets/frames_localwiki.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: frames_localwiki
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

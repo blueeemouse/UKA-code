@@ -1,0 +1,9 @@
+name: naive_rag
+description: Naive dense RAG baseline for memory benchmarks.
+class: ragbench.methods.classic.naive_rag:NaiveRAG
+config:
+  method_name: naive_rag
+  top_k: 10
+  chunk_mode: paragraph
+  max_tokens: 128
+  temperature: 0.0

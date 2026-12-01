@@ -1,0 +1,7 @@
+name: locomo_magma_smoke
+description: Three-turn LoCoMo smoke fixture for MAGMA runtime validation.
+loader: ragbench.data.loaders.locomo:load_locomo
+config:
+  path: /raid5/zhiyangli/benchmark/locomo/data/locomo10.json
+  n_samples: 1
+  max_turns: 3

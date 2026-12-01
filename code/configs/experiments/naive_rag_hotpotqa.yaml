@@ -1,0 +1,17 @@
+name: naive_rag__hotpotqa-distractor__qwen25-7b
+description: Phase-1 smoke test for Naive RAG on HotpotQA distractor validation.
+method:
+  ref: configs/methods/naive_rag.yaml
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+  split: distractor_validation
+  n_samples: 50      # bump to null for full 7405
+llm:
+  ref: configs/models/qwen25-7b-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 5
+metrics: [em, f1]
+seed: 42
+output_dir: results/

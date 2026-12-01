@@ -1,0 +1,13 @@
+name: memochat__locomo__llama3-70b-instruct
+description: MemoChat on LOCOMO using Meta-Llama-3-70B-Instruct with its native 8k context limit.
+method:
+  ref: configs/methods/memochat.yaml
+  overrides:
+    memory_context_window: 8192
+dataset: {ref: configs/datasets/locomo.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

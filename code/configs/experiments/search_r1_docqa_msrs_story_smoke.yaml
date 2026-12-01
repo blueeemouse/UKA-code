@@ -1,0 +1,15 @@
+name: search_r1__docqa__msrs_story__plumbing_smoke
+description: Search-R1 document-QA plumbing smoke using the local Qwen service.
+method:
+  ref: configs/methods/search_r1.yaml
+dataset:
+  ref: configs/datasets/msrs_story.yaml
+llm:
+  ref: configs/models/search-r1-qwen25-7b-it-v0.3-vllm.yaml
+  overrides:
+    base_url: http://127.0.0.1:8007/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: msrs_story
+output_dir: /tmp/search-r1-docqa-smoke

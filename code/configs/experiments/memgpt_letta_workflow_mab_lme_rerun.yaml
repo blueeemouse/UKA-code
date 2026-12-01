@@ -1,0 +1,26 @@
+name: memgpt_letta_wf__mab_lme__qwen25-7b-instruct-rerun
+description: Workflow + answer-input-budget Letta rerun on MAB LongMemEval-S with Qwen2.5-7B-Instruct.
+dataset_name: mab_lme
+method:
+  ref: configs/methods/memgpt_letta.yaml
+  overrides:
+    method_name: memgpt_letta_wf
+    agent_name_prefix: memgpt_letta_wf_7b_rerun
+    answer_mode: workflow
+    archival_insert_sleep_s: 1.0
+    letta_base_url: http://127.0.0.1:8284
+    memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+    memory_llm_base_url: http://localhost:8006/v1
+    memory_llm_context_window: 32768
+    # Dedicated embedding API: the parallel LoCoMo rerun retains 7999.
+    memory_embedding_base_url: http://localhost:7998/v1
+    answer_request_input_budget_tokens: 32000
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8006/v1}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

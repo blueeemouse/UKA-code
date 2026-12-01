@@ -1,0 +1,11 @@
+name: memochat_docqa__triviaqa__qwen25-7b-instruct
+description: MemoChat Document-QA variant on TriviaQA's per-question corpus.
+method:
+  ref: configs/methods/memochat_docqa.yaml
+dataset:
+  ref: configs/datasets/triviaqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+seed: 42
+dataset_name: triviaqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

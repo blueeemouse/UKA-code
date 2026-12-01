@@ -1,0 +1,16 @@
+name: magma_docqa__hotpotqa__qwen25-7b-instruct__async-causal-20261027
+description: MAGMA DocQA with upstream asynchronous LLM causal inference enabled.
+method:
+  ref: configs/methods/magma_docqa.yaml
+  overrides:
+    enable_async: true
+    memory_snapshot_mode: save
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/magma_snapshots/enable_async_20261027/hotpotqa
+dataset: {ref: configs/datasets/hotpotqa.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8006/v1
+seed: 42
+dataset_name: hotpotqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

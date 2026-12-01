@@ -1,0 +1,16 @@
+{
+  "paused_at_utc": "2026-09-10T16:12:04.850149+00:00",
+  "status": "resumed_local_only",
+  "resume_modes": [
+    "local"
+  ],
+  "prediction_counts": {
+    "medical_local": 1000,
+    "medical_global": 1000,
+    "novel_local": 111,
+    "novel_global": 110
+  },
+  "embedding": "Stopped dedicated port 8013 service; restart on physical GPU 7 before resuming.",
+  "resume_script": "scripts/run_graphrag_bench_local_global_20260910.py",
+  "note": "Novel Local resumed; Medical complete and skipped; Global remains stopped."
+}

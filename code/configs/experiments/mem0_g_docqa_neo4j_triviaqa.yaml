@@ -1,0 +1,13 @@
+name: mem0_g_docqa_neo4j__triviaqa
+description: Mem0-G document-QA variant with isolated Neo4j on TriviaQA.
+method:
+  ref: configs/methods/mem0_g_docqa_neo4j.yaml
+dataset:
+  ref: configs/datasets/triviaqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: triviaqa
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

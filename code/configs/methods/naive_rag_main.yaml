@@ -1,0 +1,13 @@
+name: naive_rag
+description: Naive RAG — top-k dense retrieval + concat into prompt, single-shot generation.
+class: ragbench.methods.classic.naive_rag:NaiveRAG
+config:
+  top_k: 5
+  chunk_mode: paragraph    # paragraph | sentence
+  max_tokens: 128
+  temperature: 0.0
+  system_prompt: |
+    You are a precise question-answering assistant. Use ONLY the provided
+    context to answer. If the answer is a named entity, date, number, or short
+    phrase, reply with that span only (no extra words, no full sentences).
+    If the context is insufficient, answer with your best guess based on the context.

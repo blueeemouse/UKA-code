@@ -1,0 +1,12 @@
+name: zep__longmemeval-sample100__qwen25-14b-instruct
+description: Zep (Graphiti) on LongMemEval_S sample100.
+method:
+  ref: configs/methods/zep_14b.yaml
+dataset:
+  ref: configs/datasets/longmemeval_sample.yaml
+llm:
+  ref: configs/models/qwen25-14b-instruct-vllm.yaml
+metrics: []
+seed: 42
+include_categories: null
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

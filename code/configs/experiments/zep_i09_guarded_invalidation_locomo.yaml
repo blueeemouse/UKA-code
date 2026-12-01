@@ -1,0 +1,12 @@
+name: zep_i09_guarded_invalidation__locomo__qwen25-7b-instruct
+description: I09 Zep Guarded-Invalidation on LoCoMo using the paired sequential runner.
+method:
+  ref: configs/methods/zep_i09_guarded_invalidation.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

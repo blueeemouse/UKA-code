@@ -1,0 +1,13 @@
+name: memochat_docqa__nq_rear__qwen25-7b-instruct
+description: MemoChat document-QA configuration for the shared NQ-REAR corpus.
+method:
+  ref: configs/methods/memochat_docqa.yaml
+dataset:
+  ref: configs/datasets/nq_rear.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: nq_rear
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

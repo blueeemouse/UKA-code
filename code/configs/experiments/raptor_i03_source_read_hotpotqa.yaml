@@ -1,0 +1,15 @@
+name: raptor_i03_source_read__hotpotqa__qwen25-7b-instruct
+description: "RAPTOR I03 on HotpotQA: reuse collapsed retrieval and read descendant leaves."
+dataset_name: hotpotqa
+method:
+  ref: configs/methods/raptor_i03_source_read_qa.yaml
+dataset:
+  ref: configs/datasets/hotpotqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8010/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

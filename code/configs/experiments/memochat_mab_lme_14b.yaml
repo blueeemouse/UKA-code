@@ -1,0 +1,11 @@
+name: memochat__mab_lme__qwen25-14b-instruct
+dataset_name: mab_lme
+method:
+  ref: configs/methods/memochat.yaml
+  overrides: {memory_context_window: 32768}
+dataset: {ref: configs/datasets/mab_lme.yaml}
+llm: {ref: configs/models/qwen25-14b-instruct-vllm.yaml, overrides: {base_url: http://localhost:8008/v1}}
+retriever: {top_k: 10}
+metrics: []
+seed: 42
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

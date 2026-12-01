@@ -1,0 +1,27 @@
+name: zep_i09_guarded_invalidation
+description: "I09 Zep: guard native invalidation using entity, relation, and temporal checks."
+class: ragbench.methods.memory.zep:ZepMemoryMethod
+config:
+  top_k: 10
+  method_name: zep_i09_guarded_invalidation
+  maintenance_policy: guarded_invalidation
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8007/v1
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_base_url: http://localhost:7999/v1
+  memory_embedding_api_key: EMPTY
+  memory_embedding_dim: 384
+  falkordb_embedded: false
+  neo4j_enabled: true
+  neo4j_uri: bolt://localhost:7687
+  neo4j_user: neo4j
+  neo4j_password: neo4jneo4j
+  neo4j_database: neo4j
+  reset_on_init: true
+  use_bulk: false
+  skip_community: true
+  memory_llm_temperature: 0.0
+  extraction_input_budget_tokens: null
+  answer_max_tokens: 128
+  temperature: 0.0

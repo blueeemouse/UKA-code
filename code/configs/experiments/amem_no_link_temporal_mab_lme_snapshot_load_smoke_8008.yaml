@@ -1,0 +1,25 @@
+name: amem_no_link_temporal__mab_lme__snapshot-load-smoke__8008
+description: "Smoke reuse of the MAB LongMemEval-S A-MEM no-link and temporal sidecar snapshots via port 8008."
+dataset_name: mab_lme
+method:
+  ref: configs/methods/amem_no_link_temporal.yaml
+  overrides:
+    direct_candidate_limit: 32
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /tmp/amem_no_link_temporal_mab_lme_smoke_8008/snapshots
+dataset:
+  ref: configs/datasets/mab_lme.yaml
+  overrides:
+    n_samples: 1
+    max_turns: 2
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8008/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+output_dir: /tmp/amem_no_link_temporal_mab_lme_snapshot_load_smoke_8008

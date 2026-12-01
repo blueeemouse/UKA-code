@@ -1,0 +1,7 @@
+Answer the question using the provided evidence. Resolve multi-hop relationships when needed.
+Return only the final short answer: a name, entity, date, number, or yes/no as appropriate.
+Do not include explanations, citations, headings, or alternative answers.
+If the evidence does not support an answer, return "unknown".
+
+Evidence:
+{context_data}

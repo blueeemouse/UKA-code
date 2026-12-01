@@ -1,0 +1,11 @@
+name: hotpotqa
+description: HotpotQA multi-hop QA over Wikipedia paragraphs.
+loader: ragbench.data.loaders.hotpotqa:load_hotpotqa
+splits:
+  distractor_validation:
+    parquet: benchmark/HotpotQA/distractor/validation-00000-of-00001.parquet
+    n_samples: null   # null = all 7405
+  fullwiki_validation:
+    parquet: benchmark/HotpotQA/fullwiki/validation-00000-of-00001.parquet
+    n_samples: null
+metrics: [em, f1]

@@ -1,0 +1,71 @@
+name: memorybank_sc
+description: >-
+  MemoryBank self-contained variant. Same MemoryBankMemoryMethod, but the
+  session-summary and personality prompts require each generated memory unit
+  to be contextually self-contained: pronouns/anaphora resolved to explicit
+  entities, relative time converted to absolute time using the session
+  timestamp, and key anchors (speaker, session, date) embedded inline. This
+  tests the "construct-time context self-sufficiency" hypothesis: retrieval
+  returns units that can be interpreted independently of the surrounding
+  dialogue, reducing the "hit gold but cannot interpret" failure.
+class: ragbench.methods.memory.memorybank_sc:MemoryBankSCMemoryMethod
+config:
+  top_k: 10
+  method_name: memorybank_sc
+  memory_llm_provider: vllm
+  memory_llm_model: /raid5/zhiyangli/model/Qwen2.5-7B-Instruct
+  memory_llm_api_key: EMPTY
+  memory_llm_base_url: http://localhost:8000/v1
+  memory_embedding_model: /raid5/zhiyangli/model/all-MiniLM-L6-v2
+  memory_embedding_dim: 384
+  answer_max_tokens: 128
+  temperature: 0.0
+  enable_forgetting: false
+  # Self-contained summary prompt: each summary unit must be interpretable
+  # without the surrounding dialogue.
+  summary_prompt_template: >-
+    Please summarize the following dialogue as concisely as possible, extracting
+    the main themes and key information. If there are multiple key events, you
+    may summarize them separately.
+
+    IMPORTANT REQUIREMENTS for making every summarized statement
+    self-contained and independently interpretable:
+    1. Resolve all pronouns and references (e.g., "it", "they", "he", "she",
+       "that") to explicit entities or names. Never leave a pronoun unresolved.
+    2. Convert relative time expressions (e.g., "yesterday", "last week", "next
+       month", "last year") into concrete dates or time references, using the
+       session timestamp provided below as the anchor.
+    3. Include the key entities, their roles, and necessary context so the
+       statement can be understood WITHOUT reading the original dialogue.
+    4. Keep facts faithful to the dialogue; do not invent information.
+
+    Session timestamp: {session_timestamp}
+
+    Dialogue content:
+
+    {dialogue}
+
+    Summarization:
+  # Self-contained personality prompt: anchor the person being described and
+  # resolve references so the unit is interpretable standalone.
+  personality_prompt_template: >-
+    Based on the following dialogue, please summarize {speaker_a}'s personality
+    traits and emotions, and devise response strategies based on your
+    speculation.
+
+    IMPORTANT REQUIREMENTS for making every statement self-contained and
+    independently interpretable:
+    1. Always refer to {speaker_a} by name (or "the speaker {speaker_a}"), never
+       with unresolved pronouns, so the analysis can be read standalone.
+    2. Convert relative time expressions to concrete dates using the session
+       timestamp below as the anchor.
+    3. Distinguish the speaker's own traits from the other speaker's traits.
+    4. Keep statements faithful to the dialogue; do not invent information.
+
+    Session timestamp: {session_timestamp}
+
+    Dialogue content:
+
+    {dialogue}
+
+    {speaker_a}'s personality traits, emotions, and AI's response strategy are:

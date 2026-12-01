@@ -1,0 +1,20 @@
+name: amem_i02_no_link_read__locomo__smoke__qwen25-7b-instruct__8012
+description: I02 A-MEM LoCoMo smoke with the calibrated direct dense candidate count.
+method:
+  ref: configs/methods/amem_i02_no_link_read.yaml
+  overrides:
+    direct_candidate_limit: 30
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8012/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /tmp/amem_i02_locomo_smoke_8012

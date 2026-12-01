@@ -1,0 +1,18 @@
+name: zep__locomo__llama3-70b-instruct
+description: Zep (Graphiti) on LOCOMO using Meta-Llama-3-70B-Instruct, shared embedding API, and isolated Neo4j.
+method:
+  ref: configs/methods/zep.yaml
+  overrides:
+    memory_llm_model: /raid5/zhiyangli/model/Meta-Llama-3-70B-Instruct
+    memory_llm_base_url: http://localhost:8010/v1
+    # Graphiti otherwise reserves its 16K default completion budget, which is
+    # incompatible with this server's 8K total context window.
+    memory_llm_max_tokens: 1024
+    memory_embedding_base_url: http://localhost:7999/v1
+    neo4j_uri: bolt://localhost:7691
+dataset: {ref: configs/datasets/locomo.yaml}
+llm: {ref: configs/models/llama3-70b-instruct-vllm.yaml}
+metrics: []
+seed: 42
+include_categories: [1, 2, 3, 4]
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

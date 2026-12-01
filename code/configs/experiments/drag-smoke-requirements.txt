@@ -1,0 +1,8 @@
+# Additional packages in a Python 3.12 --system-site-packages venv.
+# Base environment supplies torch, openai, pandas, datasets, numpy, PyYAML,
+# safetensors and tiktoken. Full resolved versions are archived with the run.
+flashrag-dev==0.1.4.dev20250111
+Levenshtein==0.26.1
+rapidfuzz==3.9.7
+transformers==4.48.0
+pyarrow==19.0.1

@@ -1,0 +1,19 @@
+name: amem_i01_raw_key__locomo__qwen25-7b-instruct
+description: "I01 A-MEM LoCoMo: fixed post-evolution snapshots with raw note.content retrieval keys."
+method:
+  ref: configs/methods/amem_i01_raw_key.yaml
+  overrides:
+    memory_snapshot_mode: load
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/locomo/qwen25-7b-instruct
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 10
+seed: 42
+include_categories: [1, 2, 3, 4]
+dataset_name: locomo
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

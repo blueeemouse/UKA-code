@@ -1,0 +1,18 @@
+name: reasonrag__locomo__qwen25-7b-instruct-dpo
+description: ReasonRAG DPO policy on LOCOMO memory benchmark with unified MiniLM retrieval and conversation-turn transfer prompts.
+method:
+  ref: configs/methods/reasonrag.yaml
+dataset:
+  ref: configs/datasets/locomo.yaml
+llm:
+  ref: configs/models/reasonrag-qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+retriever:
+  top_k: 3
+seed: 42
+dataset_name: locomo
+include_categories: [1, 2, 3, 4]
+# LOCOMO can require multi-fact / multi-hop memory answers.
+answer_max_tokens: 256
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

@@ -1,0 +1,17 @@
+name: amem_temporal_docqa__2wikimultihopqa-dev__qwen25-7b-instruct
+description: "Baseline A-MEM plus temporal annotations on 2WikiMultihopQA, reusing the no-link temporal prepare artifact."
+method:
+  ref: configs/methods/amem_temporal_docqa.yaml
+  overrides:
+    memory_snapshot_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results/amem_snapshots/2wikimultihopqa/qwen25-7b-instruct-temporal-docqa
+dataset:
+  ref: configs/datasets/twowikimultihopqa.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://localhost:8008/v1
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: 2wikimultihopqa-dev
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

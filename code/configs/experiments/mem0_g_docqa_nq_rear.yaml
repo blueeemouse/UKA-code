@@ -1,0 +1,17 @@
+name: mem0_g_docqa__nq_rear__qwen25-7b-instruct
+description: Mem0-G document-QA configuration for the shared NQ-REAR corpus.
+method:
+  ref: configs/methods/mem0_g_docqa_neo4j.yaml
+  overrides:
+    method_name: mem0_g_docqa_neo4j
+    neo4j_url: bolt://localhost:7709
+    memory_llm_base_url: http://localhost:8007/v1
+dataset:
+  ref: configs/datasets/nq_rear.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+embedder:
+  ref: configs/models/all-minilm-l6-v2.yaml
+seed: 42
+dataset_name: nq_rear
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

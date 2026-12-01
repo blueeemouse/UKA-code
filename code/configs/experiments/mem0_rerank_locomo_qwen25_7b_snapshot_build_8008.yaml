@@ -1,0 +1,13 @@
+name: mem0_rerank__locomo__qwen25-7b__snapshot-build__8008
+description: Build reusable LoCoMo Mem0 rerank snapshots and evaluate per-speaker dense top-10 to rerank top-6 using Qwen2.5-7B at port 8008.
+method: {ref: configs/methods/mem0_rerank.yaml}
+dataset: {ref: configs/datasets/locomo.yaml}
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides: {base_url: http://localhost:8008/v1}
+embedder: {ref: configs/models/all-minilm-l6-v2.yaml}
+retriever: {top_k: 10}
+seed: 42
+include_categories: [1, 2, 3, 4]
+dataset_name: locomo
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

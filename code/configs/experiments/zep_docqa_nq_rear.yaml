@@ -1,0 +1,18 @@
+name: zep_docqa__nq_rear__qwen25-7b-instruct
+description: Zep/Graphiti document-QA configuration for the shared NQ-REAR corpus.
+method:
+  ref: configs/methods/zep_docqa.yaml
+  overrides:
+    memory_llm_base_url: http://127.0.0.1:8006/v1
+    memory_embedding_base_url: http://127.0.0.1:8016/v1
+    neo4j_uri: bolt://127.0.0.1:7728
+    neo4j_database: neo4j
+dataset:
+  ref: configs/datasets/nq_rear.yaml
+llm:
+  ref: configs/models/qwen25-7b-instruct-vllm.yaml
+  overrides:
+    base_url: http://127.0.0.1:8006/v1
+seed: 42
+dataset_name: nq_rear
+output_dir: /raid5/zhiyangli/LLM-KnowledgeArena-Results

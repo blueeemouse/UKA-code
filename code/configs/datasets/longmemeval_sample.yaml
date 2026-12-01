@@ -1,0 +1,6 @@
+name: longmemeval_sample
+description: Deterministic sampled LongMemEval_S subset for lower-cost memory-method experiments.
+loader: ragbench.data.loaders.longmemeval:load_longmemeval
+config:
+  path: /raid5/zhiyangli/LLM-KnowledgeArena-Results/derived_datasets/longmemeval/longmemeval_s_sample100_seed42.json
+  n_samples: null
